@@ -15,19 +15,19 @@
   "peak_30d_pct": 12.0,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-10-15T20:33:01.800172+00:00",
-  "availability_pct": 0.3,
+  "availability_pct": 0.2,
   "price_stats": {
     "avg": 3.49,
     "min": 3.49,
     "max": 3.49,
     "median": 3.49,
     "std_dev": 0.0,
-    "store_count": 20
+    "store_count": 19
   },
   "histogram": [
     {
       "bucket": "$3.49",
-      "count": 20
+      "count": 19
     }
   ],
   "state_prices": [],
@@ -46,6 +46,13 @@
     "serving_size_g": 85.0485
   },
   "cheapest_stores": [
+    {
+      "store_number": "029019",
+      "name": "Taco Bell",
+      "city": "Johnson City",
+      "state": "TN",
+      "price": 3.49
+    },
     {
       "store_number": "039000",
       "name": "Taco Bell",
@@ -108,16 +115,10 @@
       "city": "Katy",
       "state": "TX",
       "price": 3.49
-    },
-    {
-      "store_number": "027523",
-      "name": "Taco Bell",
-      "city": "San Jose",
-      "state": "CA",
-      "price": 3.49
     }
   ],
   "min_price_store_numbers": [
+    "029019",
     "039000",
     "022348",
     "003897",
@@ -133,13 +134,18 @@
     "037166",
     "002279",
     "003187",
-    "026041",
-    "035412",
     "036033",
-    "022939",
-    "029647"
+    "029647",
+    "036145"
   ],
   "priciest_stores": [
+    {
+      "store_number": "036145",
+      "name": "Taco Bell",
+      "city": "Homosassa",
+      "state": "FL",
+      "price": 3.49
+    },
     {
       "store_number": "029647",
       "name": "Taco Bell",
@@ -148,31 +154,10 @@
       "price": 3.49
     },
     {
-      "store_number": "022939",
-      "name": "Taco Bell",
-      "city": "Angels Camp",
-      "state": "CA",
-      "price": 3.49
-    },
-    {
       "store_number": "036033",
       "name": "Taco Bell",
       "city": "Millsboro",
       "state": "DE",
-      "price": 3.49
-    },
-    {
-      "store_number": "035412",
-      "name": "Taco Bell",
-      "city": "Elkhart",
-      "state": "IN",
-      "price": 3.49
-    },
-    {
-      "store_number": "026041",
-      "name": "Taco Bell",
-      "city": "Wasilla",
-      "state": "AK",
       "price": 3.49
     },
     {
@@ -209,9 +194,73 @@
       "city": "Fort Worth",
       "state": "TX",
       "price": 3.49
+    },
+    {
+      "store_number": "027523",
+      "name": "Taco Bell",
+      "city": "San Jose",
+      "state": "CA",
+      "price": 3.49
+    },
+    {
+      "store_number": "003566",
+      "name": "Taco Bell",
+      "city": "Katy",
+      "state": "TX",
+      "price": 3.49
     }
   ],
   "price_changes": [
+    {
+      "store_number": "036145",
+      "store_name": "Taco Bell",
+      "city": "Homosassa",
+      "state": "FL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.49,
+      "observed_at": "2026-11-29T23:02:32.947562+00:00"
+    },
+    {
+      "store_number": "026041",
+      "store_name": "Taco Bell",
+      "city": "Wasilla",
+      "state": "AK",
+      "change_type": "item_removed",
+      "old_price": 3.49,
+      "new_price": null,
+      "observed_at": "2026-11-29T22:57:53.939135+00:00"
+    },
+    {
+      "store_number": "022939",
+      "store_name": "Taco Bell",
+      "city": "Angels Camp",
+      "state": "CA",
+      "change_type": "item_removed",
+      "old_price": 3.49,
+      "new_price": null,
+      "observed_at": "2026-11-29T22:57:42.212013+00:00"
+    },
+    {
+      "store_number": "029019",
+      "store_name": "Taco Bell",
+      "city": "Johnson City",
+      "state": "TN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.49,
+      "observed_at": "2026-11-29T22:57:41.836695+00:00"
+    },
+    {
+      "store_number": "035412",
+      "store_name": "Taco Bell",
+      "city": "Elkhart",
+      "state": "IN",
+      "change_type": "item_removed",
+      "old_price": 3.49,
+      "new_price": null,
+      "observed_at": "2026-11-29T22:56:17.294718+00:00"
+    },
     {
       "store_number": "016830",
       "store_name": "Taco Bell",
@@ -41914,8 +41963,8 @@
     }
   ],
   "activity_summary": {
-    "added": 2095,
-    "removed": 2075,
+    "added": 2097,
+    "removed": 2078,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -41924,6 +41973,15 @@
   "calories_max": 230,
   "combo_groups": [],
   "map_data": [
+    [
+      "029019",
+      36.33893847119979,
+      -82.37368583679199,
+      3.49,
+      "Taco Bell",
+      "Johnson City",
+      "TN"
+    ],
     [
       "039000",
       42.81166301012327,
@@ -42060,24 +42118,6 @@
       "OR"
     ],
     [
-      "026041",
-      61.576622013887665,
-      -149.4057897627681,
-      3.49,
-      "Taco Bell",
-      "Wasilla",
-      "AK"
-    ],
-    [
-      "035412",
-      41.68728400320837,
-      -86.06096524006716,
-      3.49,
-      "Taco Bell",
-      "Elkhart",
-      "IN"
-    ],
-    [
       "036033",
       38.57071571439871,
       -75.28743783411352,
@@ -42087,15 +42127,6 @@
       "DE"
     ],
     [
-      "022939",
-      38.07992083308512,
-      -120.55579845608918,
-      3.49,
-      "Taco Bell",
-      "Angels Camp",
-      "CA"
-    ],
-    [
       "029647",
       38.750664530000186,
       -90.07257346810547,
@@ -42103,6 +42134,15 @@
       "Taco Bell",
       "Granite City",
       "IL"
+    ],
+    [
+      "036145",
+      28.807439320388507,
+      -82.5758851380622,
+      3.49,
+      "Taco Bell",
+      "Homosassa",
+      "FL"
     ]
   ],
   "retired_at": null,
