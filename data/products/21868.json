@@ -16,27 +16,27 @@
   "first_seen_at": "2026-11-12T22:19:40.451948+00:00",
   "availability_pct": 0.8,
   "price_stats": {
-    "avg": 4.5,
+    "avg": 4.48,
     "min": 3.99,
     "max": 4.99,
-    "median": 4.99,
+    "median": 3.99,
     "std_dev": 0.5,
     "store_count": 65
   },
   "histogram": [
     {
       "bucket": "$3.99",
-      "count": 32
+      "count": 33
     },
     {
       "bucket": "$4.99",
-      "count": 33
+      "count": 32
     }
   ],
   "state_prices": [
     {
       "state": "NC",
-      "avg_price": 4.52,
+      "avg_price": 4.5,
       "store_count": 55
     },
     {
@@ -147,6 +147,7 @@
     "032751",
     "016435",
     "029469",
+    "041484",
     "032754",
     "032748",
     "005671",
@@ -238,6 +239,26 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "041484",
+      "store_name": "Taco Bell",
+      "city": "Denver",
+      "state": "NC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.99,
+      "observed_at": "2026-11-30T21:40:17.125098+00:00"
+    },
+    {
+      "store_number": "004791",
+      "store_name": "Taco Bell",
+      "city": "Morganton",
+      "state": "NC",
+      "change_type": "item_removed",
+      "old_price": 4.99,
+      "new_price": null,
+      "observed_at": "2026-11-30T21:40:15.458323+00:00"
+    },
     {
       "store_number": "022835",
       "store_name": "Taco Bell",
@@ -1310,8 +1331,8 @@
     }
   ],
   "activity_summary": {
-    "added": 86,
-    "removed": 21,
+    "added": 87,
+    "removed": 22,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -1454,6 +1475,15 @@
       "Taco Bell",
       "York",
       "SC"
+    ],
+    [
+      "041484",
+      35.44396178848339,
+      -80.99803842139409,
+      3.99,
+      "Taco Bell",
+      "Denver",
+      "NC"
     ],
     [
       "032754",
@@ -1696,15 +1726,6 @@
       4.99,
       "Taco Bell",
       "Shelby",
-      "NC"
-    ],
-    [
-      "004791",
-      35.715272914956884,
-      -81.69620535803006,
-      4.99,
-      "Taco Bell",
-      "Morganton",
       "NC"
     ],
     [

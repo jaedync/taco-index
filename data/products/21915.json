@@ -21,19 +21,19 @@
     "max": 9.0,
     "median": 9.0,
     "std_dev": 0.0,
-    "store_count": 10
+    "store_count": 11
   },
   "histogram": [
     {
       "bucket": "$9.00",
-      "count": 10
+      "count": 11
     }
   ],
   "state_prices": [
     {
       "state": "CA",
       "avg_price": 9.0,
-      "store_count": 10
+      "store_count": 11
     }
   ],
   "nutrition": {
@@ -87,6 +87,13 @@
       "price": 9.0
     },
     {
+      "store_number": "041359",
+      "name": "Taco Bell",
+      "city": "Manteca",
+      "state": "CA",
+      "price": 9.0
+    },
+    {
       "store_number": "036121",
       "name": "Taco Bell",
       "city": "Auburn",
@@ -113,13 +120,6 @@
       "city": "Patterson",
       "state": "CA",
       "price": 9.0
-    },
-    {
-      "store_number": "035468",
-      "name": "Taco Bell",
-      "city": "Rancho Cordova",
-      "state": "CA",
-      "price": 9.0
     }
   ],
   "min_price_store_numbers": [
@@ -128,6 +128,7 @@
     "034185",
     "034203",
     "028844",
+    "041359",
     "036121",
     "034197",
     "034189",
@@ -171,6 +172,13 @@
       "price": 9.0
     },
     {
+      "store_number": "041359",
+      "name": "Taco Bell",
+      "city": "Manteca",
+      "state": "CA",
+      "price": 9.0
+    },
+    {
       "store_number": "028844",
       "name": "Taco Bell",
       "city": "Woodland",
@@ -197,16 +205,19 @@
       "city": "Fair Oaks",
       "state": "CA",
       "price": 9.0
-    },
-    {
-      "store_number": "034168",
-      "name": "Taco Bell",
-      "city": "Oakdale",
-      "state": "CA",
-      "price": 9.0
     }
   ],
   "price_changes": [
+    {
+      "store_number": "041359",
+      "store_name": "Taco Bell",
+      "city": "Manteca",
+      "state": "CA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 9.0,
+      "observed_at": "2026-11-30T21:41:50.043754+00:00"
+    },
     {
       "store_number": "036121",
       "store_name": "Taco Bell",
@@ -3629,7 +3640,7 @@
     }
   ],
   "activity_summary": {
-    "added": 176,
+    "added": 177,
     "removed": 166,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -3716,6 +3727,15 @@
       "CA"
     ],
     [
+      "041359",
+      37.81885523763969,
+      -121.21870490674587,
+      9.0,
+      "Taco Bell",
+      "Manteca",
+      "CA"
+    ],
+    [
       "036121",
       38.92715598463474,
       -121.08725211272683,
@@ -3762,6 +3782,6 @@
     ]
   ],
   "retired_at": "2026-10-16T21:54:49.119716+00:00",
-  "last_seen_date": "2026-11-29",
+  "last_seen_date": "2026-11-30",
   "peak_availability_pct": 0.9
 }

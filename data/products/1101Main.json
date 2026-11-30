@@ -11,21 +11,21 @@
   "is_meatless": false,
   "is_limited": false,
   "peak_30d_pct": 0.1,
-  "recent_price_change_pct": -0.0212,
+  "recent_price_change_pct": 0.0217,
   "first_seen_at": "2026-03-30T00:40:07.895910+00:00",
   "availability_pct": 0.1,
   "price_stats": {
-    "avg": 2.46,
+    "avg": 2.51,
     "min": 2.19,
     "max": 2.79,
-    "median": 2.39,
+    "median": 2.49,
     "std_dev": 0.28,
-    "store_count": 6
+    "store_count": 5
   },
   "histogram": [
     {
       "bucket": "$2.19",
-      "count": 2
+      "count": 1
     },
     {
       "bucket": "$2.29",
@@ -43,13 +43,6 @@
   "state_prices": [],
   "nutrition": null,
   "cheapest_stores": [
-    {
-      "store_number": "035462",
-      "name": "Taco Bell Cantina",
-      "city": "Orlando",
-      "state": "FL",
-      "price": 2.19
-    },
     {
       "store_number": "037107",
       "name": "Taco Bell",
@@ -87,7 +80,6 @@
     }
   ],
   "min_price_store_numbers": [
-    "035462",
     "037107"
   ],
   "priciest_stores": [
@@ -125,16 +117,19 @@
       "city": "Chicago",
       "state": "IL",
       "price": 2.19
-    },
-    {
-      "store_number": "035462",
-      "name": "Taco Bell Cantina",
-      "city": "Orlando",
-      "state": "FL",
-      "price": 2.19
     }
   ],
   "price_changes": [
+    {
+      "store_number": "035462",
+      "store_name": "Taco Bell Cantina",
+      "city": "Orlando",
+      "state": "FL",
+      "change_type": "item_removed",
+      "old_price": 2.19,
+      "new_price": null,
+      "observed_at": "2026-11-30T21:40:03.390513+00:00"
+    },
     {
       "store_number": "035462",
       "store_name": "Taco Bell Cantina",
@@ -638,7 +633,7 @@
   ],
   "activity_summary": {
     "added": 24,
-    "removed": 26,
+    "removed": 27,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -647,15 +642,6 @@
   "calories_max": 0,
   "combo_groups": [],
   "map_data": [
-    [
-      "035462",
-      28.541891996394657,
-      -81.37876977112303,
-      2.19,
-      "Taco Bell Cantina",
-      "Orlando",
-      "FL"
-    ],
     [
       "037107",
       41.885381169916705,
