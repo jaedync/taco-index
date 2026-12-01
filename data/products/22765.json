@@ -22,12 +22,12 @@
     "max": 0.0,
     "median": 0.0,
     "std_dev": 0.0,
-    "store_count": 7701
+    "store_count": 7702
   },
   "histogram": [
     {
       "bucket": "$0.00",
-      "count": 7701
+      "count": 7702
     }
   ],
   "state_prices": [
@@ -169,7 +169,7 @@
     {
       "state": "MI",
       "avg_price": 0.0,
-      "store_count": 347
+      "store_count": 348
     },
     {
       "state": "ME",
@@ -1373,7 +1373,6 @@
     "042481",
     "042562",
     "042528",
-    "041334",
     "042554",
     "035167",
     "042417",
@@ -5407,6 +5406,7 @@
     "031872",
     "030368",
     "036115",
+    "031472",
     "030560",
     "038906",
     "039851",
@@ -8069,9 +8069,17 @@
     "043513",
     "041385",
     "042530",
-    "043317"
+    "043317",
+    "043328"
   ],
   "priciest_stores": [
+    {
+      "store_number": "043328",
+      "name": "Taco Bell",
+      "city": "East Syracuse",
+      "state": "NY",
+      "price": 0.0
+    },
     {
       "store_number": "043317",
       "name": "Taco Bell",
@@ -8134,16 +8142,39 @@
       "city": "Brookline",
       "state": "MO",
       "price": 0.0
-    },
-    {
-      "store_number": "043081",
-      "name": "Taco Bell",
-      "city": "Marion",
-      "state": "AR",
-      "price": 0.0
     }
   ],
   "price_changes": [
+    {
+      "store_number": "043328",
+      "store_name": "Taco Bell",
+      "city": "East Syracuse",
+      "state": "NY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.0,
+      "observed_at": "2026-12-01T22:58:30.692140+00:00"
+    },
+    {
+      "store_number": "031472",
+      "store_name": "Taco Bell",
+      "city": "Brownstown Township",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.0,
+      "observed_at": "2026-12-01T22:57:25.770573+00:00"
+    },
+    {
+      "store_number": "041334",
+      "store_name": "Taco Bell",
+      "city": "Brooklyn",
+      "state": "NY",
+      "change_type": "item_removed",
+      "old_price": 0.0,
+      "new_price": null,
+      "observed_at": "2026-12-01T22:55:21.441612+00:00"
+    },
     {
       "store_number": "031338",
       "store_name": "Taco Bell",
@@ -22456,8 +22487,8 @@
     }
   ],
   "activity_summary": {
-    "added": 746,
-    "removed": 685,
+    "added": 748,
+    "removed": 686,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -31501,15 +31532,6 @@
       "Taco Bell",
       "Half Moon Bay",
       "CA"
-    ],
-    [
-      "041334",
-      40.69229211177486,
-      -73.99141198374691,
-      0.0,
-      "Taco Bell",
-      "Brooklyn",
-      "NY"
     ],
     [
       "042554",
@@ -67809,6 +67831,15 @@
       "CO"
     ],
     [
+      "031472",
+      42.137699,
+      -83.263041,
+      0.0,
+      "Taco Bell",
+      "Brownstown Township",
+      "MI"
+    ],
+    [
       "030560",
       34.19999852542328,
       -77.92180247607575,
@@ -91774,6 +91805,15 @@
       "Taco Bell",
       "North Tazewell",
       "VA"
+    ],
+    [
+      "043328",
+      43.053982,
+      -76.066944,
+      0.0,
+      "Taco Bell",
+      "East Syracuse",
+      "NY"
     ]
   ],
   "retired_at": null,

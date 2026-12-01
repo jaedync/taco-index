@@ -14,23 +14,23 @@
   "peak_30d_pct": 1.7,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-10-15T20:33:00.966484+00:00",
-  "availability_pct": 0.2,
+  "availability_pct": 0.1,
   "price_stats": {
-    "avg": 5.6,
+    "avg": 5.56,
     "min": 5.49,
     "max": 5.99,
     "median": 5.49,
     "std_dev": 0.16,
-    "store_count": 12
+    "store_count": 10
   },
   "histogram": [
     {
       "bucket": "$5.49",
-      "count": 7
+      "count": 8
     },
     {
       "bucket": "$5.69",
-      "count": 4
+      "count": 1
     },
     {
       "bucket": "$5.99",
@@ -40,8 +40,8 @@
   "state_prices": [
     {
       "state": "TX",
-      "avg_price": 5.6,
-      "store_count": 12
+      "avg_price": 5.56,
+      "store_count": 10
     }
   ],
   "nutrition": {
@@ -102,6 +102,13 @@
       "price": 5.49
     },
     {
+      "store_number": "034586",
+      "name": "Taco Bell",
+      "city": "Weatherford",
+      "state": "TX",
+      "price": 5.49
+    },
+    {
       "store_number": "032187",
       "name": "Taco Bell",
       "city": "Allen",
@@ -109,25 +116,18 @@
       "price": 5.49
     },
     {
-      "store_number": "034950",
+      "store_number": "029914",
       "name": "Taco Bell",
-      "city": "Fort Worth",
+      "city": "Grapevine",
       "state": "TX",
       "price": 5.69
     },
     {
-      "store_number": "020032",
+      "store_number": "032211",
       "name": "Taco Bell",
-      "city": "Midlothian",
+      "city": "Mesquite",
       "state": "TX",
-      "price": 5.69
-    },
-    {
-      "store_number": "031518",
-      "name": "Taco Bell",
-      "city": "Haslet",
-      "state": "TX",
-      "price": 5.69
+      "price": 5.99
     }
   ],
   "min_price_store_numbers": [
@@ -137,6 +137,7 @@
     "035445",
     "035446",
     "034590",
+    "034586",
     "032187"
   ],
   "priciest_stores": [
@@ -155,30 +156,16 @@
       "price": 5.69
     },
     {
-      "store_number": "031518",
-      "name": "Taco Bell",
-      "city": "Haslet",
-      "state": "TX",
-      "price": 5.69
-    },
-    {
-      "store_number": "020032",
-      "name": "Taco Bell",
-      "city": "Midlothian",
-      "state": "TX",
-      "price": 5.69
-    },
-    {
-      "store_number": "034950",
-      "name": "Taco Bell",
-      "city": "Fort Worth",
-      "state": "TX",
-      "price": 5.69
-    },
-    {
       "store_number": "032187",
       "name": "Taco Bell",
       "city": "Allen",
+      "state": "TX",
+      "price": 5.49
+    },
+    {
+      "store_number": "034586",
+      "name": "Taco Bell",
+      "city": "Weatherford",
       "state": "TX",
       "price": 5.49
     },
@@ -209,9 +196,63 @@
       "city": "Red Oak",
       "state": "TX",
       "price": 5.49
+    },
+    {
+      "store_number": "035434",
+      "name": "Taco Bell",
+      "city": "The Colony",
+      "state": "TX",
+      "price": 5.49
+    },
+    {
+      "store_number": "037111",
+      "name": "Taco Bell",
+      "city": "Denton",
+      "state": "TX",
+      "price": 5.49
     }
   ],
   "price_changes": [
+    {
+      "store_number": "031518",
+      "store_name": "Taco Bell",
+      "city": "Haslet",
+      "state": "TX",
+      "change_type": "item_removed",
+      "old_price": 5.69,
+      "new_price": null,
+      "observed_at": "2026-12-01T22:58:01.935233+00:00"
+    },
+    {
+      "store_number": "034586",
+      "store_name": "Taco Bell",
+      "city": "Weatherford",
+      "state": "TX",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 5.49,
+      "observed_at": "2026-12-01T22:57:43.517183+00:00"
+    },
+    {
+      "store_number": "020032",
+      "store_name": "Taco Bell",
+      "city": "Midlothian",
+      "state": "TX",
+      "change_type": "item_removed",
+      "old_price": 5.69,
+      "new_price": null,
+      "observed_at": "2026-12-01T22:56:41.572069+00:00"
+    },
+    {
+      "store_number": "034950",
+      "store_name": "Taco Bell",
+      "city": "Fort Worth",
+      "state": "TX",
+      "change_type": "item_removed",
+      "old_price": 5.69,
+      "new_price": null,
+      "observed_at": "2026-12-01T22:55:07.986233+00:00"
+    },
     {
       "store_number": "033473",
       "store_name": "Taco Bell",
@@ -6034,8 +6075,8 @@
     }
   ],
   "activity_summary": {
-    "added": 297,
-    "removed": 285,
+    "added": 298,
+    "removed": 288,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -6099,39 +6140,21 @@
       "TX"
     ],
     [
+      "034586",
+      32.73394304655296,
+      -97.79443419612605,
+      5.49,
+      "Taco Bell",
+      "Weatherford",
+      "TX"
+    ],
+    [
       "032187",
       33.08614296749472,
       -96.62213951289749,
       5.49,
       "Taco Bell",
       "Allen",
-      "TX"
-    ],
-    [
-      "034950",
-      32.62975618072312,
-      -97.4110991533318,
-      5.69,
-      "Taco Bell",
-      "Fort Worth",
-      "TX"
-    ],
-    [
-      "020032",
-      32.48026045028377,
-      -96.98698676657841,
-      5.69,
-      "Taco Bell",
-      "Midlothian",
-      "TX"
-    ],
-    [
-      "031518",
-      32.96550296815149,
-      -97.41369277238846,
-      5.69,
-      "Taco Bell",
-      "Haslet",
       "TX"
     ],
     [
@@ -6154,6 +6177,6 @@
     ]
   ],
   "retired_at": "2026-10-16T21:54:49.119716+00:00",
-  "last_seen_date": "2026-11-30",
+  "last_seen_date": "2026-12-01",
   "peak_availability_pct": 1.7
 }

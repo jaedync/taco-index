@@ -21,12 +21,12 @@
     "max": 9.0,
     "median": 9.0,
     "std_dev": 0.0,
-    "store_count": 60
+    "store_count": 63
   },
   "histogram": [
     {
       "bucket": "$9.00",
-      "count": 60
+      "count": 63
     }
   ],
   "state_prices": [
@@ -38,7 +38,7 @@
     {
       "state": "NC",
       "avg_price": 9.0,
-      "store_count": 52
+      "store_count": 55
     }
   ],
   "nutrition": {
@@ -74,6 +74,13 @@
       "store_number": "041515",
       "name": "Taco Bell",
       "city": "Sherrills Ford",
+      "state": "NC",
+      "price": 9.0
+    },
+    {
+      "store_number": "032049",
+      "name": "Taco Bell",
+      "city": "Charlotte",
       "state": "NC",
       "price": 9.0
     },
@@ -118,19 +125,13 @@
       "city": "Cherryville",
       "state": "NC",
       "price": 9.0
-    },
-    {
-      "store_number": "009585",
-      "name": "Taco Bell",
-      "city": "Mooresville",
-      "state": "NC",
-      "price": 9.0
     }
   ],
   "min_price_store_numbers": [
     "040582",
     "040640",
     "041515",
+    "032049",
     "036233",
     "035460",
     "041591",
@@ -154,6 +155,7 @@
     "032750",
     "016435",
     "029469",
+    "041484",
     "029528",
     "005500",
     "005349",
@@ -169,6 +171,7 @@
     "009556",
     "031767",
     "032753",
+    "022926",
     "021466",
     "041483",
     "037814",
@@ -262,6 +265,36 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "022926",
+      "store_name": "Taco Bell",
+      "city": "Harrisburg",
+      "state": "NC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 9.0,
+      "observed_at": "2026-12-01T22:55:58.698863+00:00"
+    },
+    {
+      "store_number": "041484",
+      "store_name": "Taco Bell",
+      "city": "Denver",
+      "state": "NC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 9.0,
+      "observed_at": "2026-12-01T22:55:45.039104+00:00"
+    },
+    {
+      "store_number": "032049",
+      "store_name": "Taco Bell",
+      "city": "Charlotte",
+      "state": "NC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 9.0,
+      "observed_at": "2026-12-01T22:55:11.180752+00:00"
+    },
     {
       "store_number": "004791",
       "store_name": "Taco Bell",
@@ -2744,7 +2777,7 @@
     }
   ],
   "activity_summary": {
-    "added": 154,
+    "added": 157,
     "removed": 94,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -2804,6 +2837,15 @@
       9.0,
       "Taco Bell",
       "Sherrills Ford",
+      "NC"
+    ],
+    [
+      "032049",
+      35.32833198169637,
+      -80.94208397588324,
+      9.0,
+      "Taco Bell",
+      "Charlotte",
       "NC"
     ],
     [
@@ -3014,6 +3056,15 @@
       "SC"
     ],
     [
+      "041484",
+      35.44396178848339,
+      -80.99803842139409,
+      9.0,
+      "Taco Bell",
+      "Denver",
+      "NC"
+    ],
+    [
       "029528",
       35.26034014744842,
       -81.21464981700228,
@@ -3146,6 +3197,15 @@
       9.0,
       "Taco Bell",
       "Concord",
+      "NC"
+    ],
+    [
+      "022926",
+      35.32334088342363,
+      -80.64282081556712,
+      9.0,
+      "Taco Bell",
+      "Harrisburg",
       "NC"
     ],
     [
@@ -3321,6 +3381,6 @@
     ]
   ],
   "retired_at": "2026-11-13T21:38:06.835347+00:00",
-  "last_seen_date": "2026-11-30",
+  "last_seen_date": "2026-12-01",
   "peak_availability_pct": 0.9
 }
