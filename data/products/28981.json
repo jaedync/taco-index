@@ -21,12 +21,12 @@
     "max": 5.99,
     "median": 5.99,
     "std_dev": 0.0,
-    "store_count": 4
+    "store_count": 5
   },
   "histogram": [
     {
       "bucket": "$5.99",
-      "count": 4
+      "count": 5
     }
   ],
   "state_prices": [],
@@ -53,6 +53,13 @@
       "price": 5.99
     },
     {
+      "store_number": "029404",
+      "name": "Taco Bell",
+      "city": "Garner",
+      "state": "NC",
+      "price": 5.99
+    },
+    {
       "store_number": "020974",
       "name": "Taco Bell / KFC",
       "city": "King George",
@@ -76,6 +83,7 @@
   ],
   "min_price_store_numbers": [
     "029401",
+    "029404",
     "020974",
     "029411",
     "029412"
@@ -103,6 +111,13 @@
       "price": 5.99
     },
     {
+      "store_number": "029404",
+      "name": "Taco Bell",
+      "city": "Garner",
+      "state": "NC",
+      "price": 5.99
+    },
+    {
       "store_number": "029401",
       "name": "Taco Bell / KFC",
       "city": "South Hill",
@@ -111,6 +126,16 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "029404",
+      "store_name": "Taco Bell",
+      "city": "Garner",
+      "state": "NC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 5.99,
+      "observed_at": "2026-12-02T23:00:02.391387+00:00"
+    },
     {
       "store_number": "020974",
       "store_name": "Taco Bell / KFC",
@@ -1433,7 +1458,7 @@
     }
   ],
   "activity_summary": {
-    "added": 68,
+    "added": 69,
     "removed": 64,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -1451,6 +1476,15 @@
       "Taco Bell / KFC",
       "South Hill",
       "VA"
+    ],
+    [
+      "029404",
+      35.60550043842093,
+      -78.56779754161835,
+      5.99,
+      "Taco Bell",
+      "Garner",
+      "NC"
     ],
     [
       "020974",
@@ -1481,6 +1515,6 @@
     ]
   ],
   "retired_at": "2026-10-16T21:54:49.119716+00:00",
-  "last_seen_date": "2026-12-01",
+  "last_seen_date": "2026-12-02",
   "peak_availability_pct": 0.4
 }

@@ -14,19 +14,19 @@
   "peak_30d_pct": 1.5,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-11-12T22:19:39.590782+00:00",
-  "availability_pct": 1.6,
+  "availability_pct": 1.5,
   "price_stats": {
     "avg": 5.49,
     "min": 5.49,
     "max": 5.49,
     "median": 5.49,
     "std_dev": 0.0,
-    "store_count": 121
+    "store_count": 120
   },
   "histogram": [
     {
       "bucket": "$5.49",
-      "count": 121
+      "count": 120
     }
   ],
   "state_prices": [
@@ -38,12 +38,12 @@
     {
       "state": "TN",
       "avg_price": 5.49,
-      "store_count": 58
+      "store_count": 59
     },
     {
       "state": "MN",
       "avg_price": 5.49,
-      "store_count": 52
+      "store_count": 50
     },
     {
       "state": "KY",
@@ -211,12 +211,11 @@
     "015867",
     "018005",
     "031928",
-    "015905",
     "016351",
     "032573",
     "003314",
-    "030268",
     "036783",
+    "015843",
     "016189",
     "005470",
     "003370",
@@ -230,7 +229,6 @@
     "004900",
     "004039",
     "003371",
-    "005644",
     "030499",
     "003372",
     "023671",
@@ -252,6 +250,7 @@
     "039122",
     "033441",
     "032898",
+    "034441",
     "033635",
     "018101",
     "037830",
@@ -311,6 +310,13 @@
       "price": 5.49
     },
     {
+      "store_number": "034441",
+      "name": "Taco Bell",
+      "city": "Clarksville",
+      "state": "TN",
+      "price": 5.49
+    },
+    {
       "store_number": "032898",
       "name": "Taco Bell",
       "city": "Franklin",
@@ -323,16 +329,59 @@
       "city": "Lakeville",
       "state": "MN",
       "price": 5.49
-    },
-    {
-      "store_number": "039122",
-      "name": "Taco Bell",
-      "city": "Oak Grove",
-      "state": "KY",
-      "price": 5.49
     }
   ],
   "price_changes": [
+    {
+      "store_number": "034441",
+      "store_name": "Taco Bell",
+      "city": "Clarksville",
+      "state": "TN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 5.49,
+      "observed_at": "2026-12-02T23:01:58.521981+00:00"
+    },
+    {
+      "store_number": "005644",
+      "store_name": "Taco Bell",
+      "city": "Eagan",
+      "state": "MN",
+      "change_type": "item_removed",
+      "old_price": 5.49,
+      "new_price": null,
+      "observed_at": "2026-12-02T23:01:11.887620+00:00"
+    },
+    {
+      "store_number": "015843",
+      "store_name": "Taco Bell",
+      "city": "Bemidji",
+      "state": "MN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 5.49,
+      "observed_at": "2026-12-02T23:00:06.049554+00:00"
+    },
+    {
+      "store_number": "030268",
+      "store_name": "Taco Bell",
+      "city": "Faribault",
+      "state": "MN",
+      "change_type": "item_removed",
+      "old_price": 5.49,
+      "new_price": null,
+      "observed_at": "2026-12-02T23:00:05.074787+00:00"
+    },
+    {
+      "store_number": "015905",
+      "store_name": "Taco Bell",
+      "city": "Apple Valley",
+      "state": "MN",
+      "change_type": "item_removed",
+      "old_price": 5.49,
+      "new_price": null,
+      "observed_at": "2026-12-02T22:59:42.260543+00:00"
+    },
     {
       "store_number": "034441",
       "store_name": "Taco Bell",
@@ -1865,8 +1914,8 @@
     }
   ],
   "activity_summary": {
-    "added": 137,
-    "removed": 16,
+    "added": 139,
+    "removed": 19,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -2533,15 +2582,6 @@
       "TN"
     ],
     [
-      "015905",
-      44.732468371854935,
-      -93.22175468977714,
-      5.49,
-      "Taco Bell",
-      "Apple Valley",
-      "MN"
-    ],
-    [
       "016351",
       44.08407278825205,
       -93.24202626943588,
@@ -2569,15 +2609,6 @@
       "MN"
     ],
     [
-      "030268",
-      44.29559856826364,
-      -93.29105101525784,
-      5.49,
-      "Taco Bell",
-      "Faribault",
-      "MN"
-    ],
-    [
       "036783",
       36.55363512997127,
       -86.23635700897522,
@@ -2585,6 +2616,15 @@
       "Taco Bell",
       "Westmoreland",
       "TN"
+    ],
+    [
+      "015843",
+      47.49120241471969,
+      -94.88759462537018,
+      5.49,
+      "Taco Bell",
+      "Bemidji",
+      "MN"
     ],
     [
       "016189",
@@ -2701,15 +2741,6 @@
       5.49,
       "Taco Bell",
       "Minneapolis",
-      "MN"
-    ],
-    [
-      "005644",
-      44.790649039157856,
-      -93.20856839418411,
-      5.49,
-      "Taco Bell",
-      "Eagan",
       "MN"
     ],
     [
@@ -2899,6 +2930,15 @@
       5.49,
       "Taco Bell",
       "Franklin",
+      "TN"
+    ],
+    [
+      "034441",
+      36.6245,
+      -87.3191,
+      5.49,
+      "Taco Bell",
+      "Clarksville",
       "TN"
     ],
     [
