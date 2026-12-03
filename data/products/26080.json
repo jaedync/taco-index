@@ -24,19 +24,19 @@
     "max": 7.0,
     "median": 7.0,
     "std_dev": 0.0,
-    "store_count": 25
+    "store_count": 26
   },
   "histogram": [
     {
       "bucket": "$7.00",
-      "count": 25
+      "count": 26
     }
   ],
   "state_prices": [
     {
       "state": "OK",
       "avg_price": 7.0,
-      "store_count": 25
+      "store_count": 26
     }
   ],
   "nutrition": {
@@ -150,9 +150,17 @@
     "030381",
     "033282",
     "033281",
-    "030395"
+    "030395",
+    "030378"
   ],
   "priciest_stores": [
+    {
+      "store_number": "030378",
+      "name": "Taco Bell",
+      "city": "Oklahoma City",
+      "state": "OK",
+      "price": 7.0
+    },
     {
       "store_number": "030395",
       "name": "Taco Bell",
@@ -215,16 +223,19 @@
       "city": "Elk City",
       "state": "OK",
       "price": 7.0
-    },
-    {
-      "store_number": "039138",
-      "name": "Taco Bell",
-      "city": "Anadarko",
-      "state": "OK",
-      "price": 7.0
     }
   ],
   "price_changes": [
+    {
+      "store_number": "030378",
+      "store_name": "Taco Bell",
+      "city": "Oklahoma City",
+      "state": "OK",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 7.0,
+      "observed_at": "2026-12-03T22:33:05.682148+00:00"
+    },
     {
       "store_number": "030395",
       "store_name": "Taco Bell",
@@ -1167,7 +1178,7 @@
     }
   ],
   "activity_summary": {
-    "added": 56,
+    "added": 57,
     "removed": 38,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -1428,6 +1439,15 @@
       "030395",
       35.462533103230044,
       -97.63590802189951,
+      7.0,
+      "Taco Bell",
+      "Oklahoma City",
+      "OK"
+    ],
+    [
+      "030378",
+      35.39472733256918,
+      -97.56601432850903,
       7.0,
       "Taco Bell",
       "Oklahoma City",

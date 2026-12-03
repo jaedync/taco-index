@@ -21,24 +21,24 @@
     "max": 9.0,
     "median": 9.0,
     "std_dev": 0.0,
-    "store_count": 58
+    "store_count": 56
   },
   "histogram": [
     {
       "bucket": "$9.00",
-      "count": 58
+      "count": 56
     }
   ],
   "state_prices": [
     {
       "state": "SC",
       "avg_price": 9.0,
-      "store_count": 7
+      "store_count": 8
     },
     {
       "state": "NC",
       "avg_price": 9.0,
-      "store_count": 51
+      "store_count": 48
     }
   ],
   "nutrition": {
@@ -144,7 +144,6 @@
     "004795",
     "021282",
     "028249",
-    "020959",
     "041094",
     "029867",
     "025505",
@@ -155,7 +154,6 @@
     "029469",
     "041484",
     "029528",
-    "005500",
     "005349",
     "002426",
     "032754",
@@ -168,7 +166,6 @@
     "009556",
     "031767",
     "032753",
-    "022926",
     "021466",
     "041483",
     "037814",
@@ -185,9 +182,17 @@
     "027434",
     "022180",
     "039118",
-    "032180"
+    "032180",
+    "032751"
   ],
   "priciest_stores": [
+    {
+      "store_number": "032751",
+      "name": "Taco Bell",
+      "city": "Chester",
+      "state": "SC",
+      "price": 9.0
+    },
     {
       "store_number": "032180",
       "name": "Taco Bell",
@@ -250,16 +255,49 @@
       "city": "Kings Mountain",
       "state": "NC",
       "price": 9.0
-    },
-    {
-      "store_number": "002804",
-      "name": "Taco Bell",
-      "city": "Belmont",
-      "state": "NC",
-      "price": 9.0
     }
   ],
   "price_changes": [
+    {
+      "store_number": "022926",
+      "store_name": "Taco Bell",
+      "city": "Harrisburg",
+      "state": "NC",
+      "change_type": "item_removed",
+      "old_price": 9.0,
+      "new_price": null,
+      "observed_at": "2026-12-03T22:24:20.301192+00:00"
+    },
+    {
+      "store_number": "005500",
+      "store_name": "Taco Bell",
+      "city": "Charlotte",
+      "state": "NC",
+      "change_type": "item_removed",
+      "old_price": 9.0,
+      "new_price": null,
+      "observed_at": "2026-12-03T22:23:58.876407+00:00"
+    },
+    {
+      "store_number": "032751",
+      "store_name": "Taco Bell",
+      "city": "Chester",
+      "state": "SC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 9.0,
+      "observed_at": "2026-12-03T22:23:57.823173+00:00"
+    },
+    {
+      "store_number": "020959",
+      "store_name": "Taco Bell",
+      "city": "Hickory",
+      "state": "NC",
+      "change_type": "item_removed",
+      "old_price": 9.0,
+      "new_price": null,
+      "observed_at": "2026-12-03T22:23:46.944913+00:00"
+    },
     {
       "store_number": "039117",
       "store_name": "Taco Bell",
@@ -2822,8 +2860,8 @@
     }
   ],
   "activity_summary": {
-    "added": 157,
-    "removed": 99,
+    "added": 158,
+    "removed": 102,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -3002,15 +3040,6 @@
       "NC"
     ],
     [
-      "020959",
-      35.74665665677179,
-      -81.3656051162593,
-      9.0,
-      "Taco Bell",
-      "Hickory",
-      "NC"
-    ],
-    [
       "041094",
       35.26195649601167,
       -81.15648187232182,
@@ -3098,15 +3127,6 @@
       9.0,
       "Taco Bell",
       "Gastonia",
-      "NC"
-    ],
-    [
-      "005500",
-      35.14080066059183,
-      -80.73398984504365,
-      9.0,
-      "Taco Bell",
-      "Charlotte",
       "NC"
     ],
     [
@@ -3215,15 +3235,6 @@
       9.0,
       "Taco Bell",
       "Concord",
-      "NC"
-    ],
-    [
-      "022926",
-      35.32334088342363,
-      -80.64282081556712,
-      9.0,
-      "Taco Bell",
-      "Harrisburg",
       "NC"
     ],
     [
@@ -3378,9 +3389,18 @@
       "Taco Bell",
       "Troutman",
       "NC"
+    ],
+    [
+      "032751",
+      34.701002,
+      -81.191213,
+      9.0,
+      "Taco Bell",
+      "Chester",
+      "SC"
     ]
   ],
   "retired_at": "2026-11-13T21:38:06.835347+00:00",
-  "last_seen_date": "2026-12-02",
+  "last_seen_date": "2026-12-03",
   "peak_availability_pct": 0.9
 }

@@ -14,19 +14,19 @@
   "peak_30d_pct": 1.5,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-11-12T22:19:39.590782+00:00",
-  "availability_pct": 1.5,
+  "availability_pct": 1.6,
   "price_stats": {
     "avg": 5.49,
     "min": 5.49,
     "max": 5.49,
     "median": 5.49,
     "std_dev": 0.0,
-    "store_count": 120
+    "store_count": 121
   },
   "histogram": [
     {
       "bucket": "$5.49",
-      "count": 120
+      "count": 121
     }
   ],
   "state_prices": [
@@ -43,7 +43,7 @@
     {
       "state": "MN",
       "avg_price": 5.49,
-      "store_count": 50
+      "store_count": 51
     },
     {
       "state": "KY",
@@ -210,7 +210,9 @@
     "031682",
     "015867",
     "018005",
+    "019622",
     "031928",
+    "015905",
     "016351",
     "032573",
     "003314",
@@ -256,17 +258,9 @@
     "037830",
     "034353",
     "002365",
-    "041269",
-    "001398"
+    "041269"
   ],
   "priciest_stores": [
-    {
-      "store_number": "001398",
-      "name": "Taco Bell",
-      "city": "Saint Paul",
-      "state": "MN",
-      "price": 5.49
-    },
     {
       "store_number": "041269",
       "name": "Taco Bell",
@@ -329,9 +323,46 @@
       "city": "Lakeville",
       "state": "MN",
       "price": 5.49
+    },
+    {
+      "store_number": "039122",
+      "name": "Taco Bell",
+      "city": "Oak Grove",
+      "state": "KY",
+      "price": 5.49
     }
   ],
   "price_changes": [
+    {
+      "store_number": "001398",
+      "store_name": "Taco Bell",
+      "city": "Saint Paul",
+      "state": "MN",
+      "change_type": "item_removed",
+      "old_price": 5.49,
+      "new_price": null,
+      "observed_at": "2026-12-03T22:36:38.335629+00:00"
+    },
+    {
+      "store_number": "015905",
+      "store_name": "Taco Bell",
+      "city": "Apple Valley",
+      "state": "MN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 5.49,
+      "observed_at": "2026-12-03T22:30:32.241484+00:00"
+    },
+    {
+      "store_number": "019622",
+      "store_name": "Taco Bell",
+      "city": "Brooklyn Park",
+      "state": "MN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 5.49,
+      "observed_at": "2026-12-03T22:30:10.556941+00:00"
+    },
     {
       "store_number": "034441",
       "store_name": "Taco Bell",
@@ -1914,8 +1945,8 @@
     }
   ],
   "activity_summary": {
-    "added": 139,
-    "removed": 19,
+    "added": 141,
+    "removed": 20,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -2573,6 +2604,15 @@
       "MN"
     ],
     [
+      "019622",
+      45.11028338467758,
+      -93.30249090494362,
+      5.49,
+      "Taco Bell",
+      "Brooklyn Park",
+      "MN"
+    ],
+    [
       "031928",
       36.04294010857889,
       -86.95913363992759,
@@ -2580,6 +2620,15 @@
       "Taco Bell",
       "Nashville",
       "TN"
+    ],
+    [
+      "015905",
+      44.732468371854935,
+      -93.22175468977714,
+      5.49,
+      "Taco Bell",
+      "Apple Valley",
+      "MN"
     ],
     [
       "016351",
@@ -2993,15 +3042,6 @@
       5.49,
       "Taco Bell",
       "Roseville",
-      "MN"
-    ],
-    [
-      "001398",
-      44.9915066090049,
-      -93.10530154736841,
-      5.49,
-      "Taco Bell",
-      "Saint Paul",
       "MN"
     ]
   ],

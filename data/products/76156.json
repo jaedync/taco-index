@@ -16,14 +16,14 @@
   "peak_30d_pct": 0.3,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-03-30T00:43:49.567170+00:00",
-  "availability_pct": 0.3,
+  "availability_pct": 0.4,
   "price_stats": {
-    "avg": 3.61,
+    "avg": 3.62,
     "min": 3.19,
     "max": 4.99,
     "median": 3.59,
-    "std_dev": 0.38,
-    "store_count": 27
+    "std_dev": 0.37,
+    "store_count": 28
   },
   "histogram": [
     {
@@ -52,7 +52,7 @@
     },
     {
       "bucket": "$3.89",
-      "count": 8
+      "count": 9
     },
     {
       "bucket": "$4.99",
@@ -62,8 +62,8 @@
   "state_prices": [
     {
       "state": "NC",
-      "avg_price": 3.83,
-      "store_count": 7
+      "avg_price": 3.84,
+      "store_count": 8
     }
   ],
   "nutrition": {
@@ -173,6 +173,13 @@
       "price": 3.89
     },
     {
+      "store_number": "029483",
+      "name": "Taco Bell",
+      "city": "Cary",
+      "state": "NC",
+      "price": 3.89
+    },
+    {
       "store_number": "029412",
       "name": "Taco Bell",
       "city": "Durham",
@@ -220,16 +227,19 @@
       "city": "Miami",
       "state": "FL",
       "price": 3.89
-    },
-    {
-      "store_number": "029323",
-      "name": "Taco Bell / KFC",
-      "city": "Northampton",
-      "state": "MA",
-      "price": 3.69
     }
   ],
   "price_changes": [
+    {
+      "store_number": "029483",
+      "store_name": "Taco Bell",
+      "city": "Cary",
+      "state": "NC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.89,
+      "observed_at": "2026-12-03T22:37:32.384408+00:00"
+    },
     {
       "store_number": "029404",
       "store_name": "Taco Bell",
@@ -1222,7 +1232,7 @@
     }
   ],
   "activity_summary": {
-    "added": 59,
+    "added": 60,
     "removed": 31,
     "price_changed": 9,
     "since": "2026-03-31T00:00:00+00:00"
@@ -1471,6 +1481,15 @@
       "NC"
     ],
     [
+      "029483",
+      35.80337775917284,
+      -78.78350347280502,
+      3.89,
+      "Taco Bell",
+      "Cary",
+      "NC"
+    ],
+    [
       "029354",
       35.63581374810407,
       -78.83095175027847,
@@ -1490,6 +1509,6 @@
     ]
   ],
   "retired_at": "2026-03-30T21:19:11.403388+00:00",
-  "last_seen_date": "2026-12-02",
+  "last_seen_date": "2026-12-03",
   "peak_availability_pct": 0.3
 }
