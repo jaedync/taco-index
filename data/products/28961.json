@@ -16,12 +16,12 @@
   "first_seen_at": "2026-10-15T20:33:00.966484+00:00",
   "availability_pct": 0.1,
   "price_stats": {
-    "avg": 5.51,
+    "avg": 5.56,
     "min": 5.49,
-    "max": 5.69,
+    "max": 5.99,
     "median": 5.49,
-    "std_dev": 0.07,
-    "store_count": 9
+    "std_dev": 0.16,
+    "store_count": 10
   },
   "histogram": [
     {
@@ -31,13 +31,17 @@
     {
       "bucket": "$5.69",
       "count": 1
+    },
+    {
+      "bucket": "$5.99",
+      "count": 1
     }
   ],
   "state_prices": [
     {
       "state": "TX",
-      "avg_price": 5.51,
-      "store_count": 9
+      "avg_price": 5.56,
+      "store_count": 10
     }
   ],
   "nutrition": {
@@ -117,6 +121,13 @@
       "city": "Grapevine",
       "state": "TX",
       "price": 5.69
+    },
+    {
+      "store_number": "032211",
+      "name": "Taco Bell",
+      "city": "Mesquite",
+      "state": "TX",
+      "price": 5.99
     }
   ],
   "min_price_store_numbers": [
@@ -130,6 +141,13 @@
     "032187"
   ],
   "priciest_stores": [
+    {
+      "store_number": "032211",
+      "name": "Taco Bell",
+      "city": "Mesquite",
+      "state": "TX",
+      "price": 5.99
+    },
     {
       "store_number": "029914",
       "name": "Taco Bell",
@@ -195,6 +213,16 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "032211",
+      "store_name": "Taco Bell",
+      "city": "Mesquite",
+      "state": "TX",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 5.99,
+      "observed_at": "2026-12-04T21:42:51.384576+00:00"
+    },
     {
       "store_number": "032211",
       "store_name": "Taco Bell",
@@ -6067,7 +6095,7 @@
     }
   ],
   "activity_summary": {
-    "added": 298,
+    "added": 299,
     "removed": 289,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -6157,9 +6185,18 @@
       "Taco Bell",
       "Grapevine",
       "TX"
+    ],
+    [
+      "032211",
+      32.768511000008154,
+      -96.62746394660803,
+      5.99,
+      "Taco Bell",
+      "Mesquite",
+      "TX"
     ]
   ],
   "retired_at": "2026-10-16T21:54:49.119716+00:00",
-  "last_seen_date": "2026-12-03",
+  "last_seen_date": "2026-12-04",
   "peak_availability_pct": 1.7
 }

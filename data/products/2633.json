@@ -10,22 +10,22 @@
   "is_vegetarian": true,
   "is_meatless": true,
   "is_limited": false,
-  "peak_30d_pct": 42.2,
+  "peak_30d_pct": 42.1,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-03-30T00:40:06.997009+00:00",
-  "availability_pct": 45.1,
+  "availability_pct": 45.0,
   "price_stats": {
     "avg": 0.0,
     "min": 0.0,
     "max": 0.0,
     "median": 0.0,
     "std_dev": 0.0,
-    "store_count": 3500
+    "store_count": 3499
   },
   "histogram": [
     {
       "bucket": "$0.00",
-      "count": 3500
+      "count": 3499
     }
   ],
   "state_prices": [
@@ -108,11 +108,6 @@
       "state": "NM",
       "avg_price": 0.0,
       "store_count": 29
-    },
-    {
-      "state": "NJ",
-      "avg_price": 0.0,
-      "store_count": 5
     },
     {
       "state": "NE",
@@ -222,12 +217,12 @@
     {
       "state": "CO",
       "avg_price": 0.0,
-      "store_count": 120
+      "store_count": 121
     },
     {
       "state": "CA",
       "avg_price": 0.0,
-      "store_count": 618
+      "store_count": 617
     },
     {
       "state": "AZ",
@@ -819,7 +814,6 @@
     "037365",
     "038804",
     "038843",
-    "037083",
     "038781",
     "037187",
     "038990",
@@ -1692,7 +1686,6 @@
     "005716",
     "003378",
     "037056",
-    "030789",
     "001089",
     "042922",
     "033841",
@@ -3826,9 +3819,17 @@
     "043328",
     "042870",
     "037718",
-    "043121"
+    "043121",
+    "033866"
   ],
   "priciest_stores": [
+    {
+      "store_number": "033866",
+      "name": "Taco Bell",
+      "city": "Boulder",
+      "state": "CO",
+      "price": 0.0
+    },
     {
       "store_number": "043121",
       "name": "Taco Bell",
@@ -3891,16 +3892,39 @@
       "city": "Lewis Center",
       "state": "OH",
       "price": 0.0
-    },
-    {
-      "store_number": "043513",
-      "name": "Taco Bell",
-      "city": "Benicia",
-      "state": "CA",
-      "price": 0.0
     }
   ],
   "price_changes": [
+    {
+      "store_number": "033866",
+      "store_name": "Taco Bell",
+      "city": "Boulder",
+      "state": "CO",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.0,
+      "observed_at": "2026-12-04T21:54:58.151205+00:00"
+    },
+    {
+      "store_number": "030789",
+      "store_name": "Taco Bell",
+      "city": "San Jose",
+      "state": "CA",
+      "change_type": "item_removed",
+      "old_price": 0.0,
+      "new_price": null,
+      "observed_at": "2026-12-04T21:54:16.120179+00:00"
+    },
+    {
+      "store_number": "037083",
+      "store_name": "Taco Bell",
+      "city": "Jackson",
+      "state": "NJ",
+      "change_type": "item_removed",
+      "old_price": 0.0,
+      "new_price": null,
+      "observed_at": "2026-12-04T21:45:20.315698+00:00"
+    },
     {
       "store_number": "043121",
       "store_name": "Taco Bell",
@@ -16953,8 +16977,8 @@
     }
   ],
   "activity_summary": {
-    "added": 629,
-    "removed": 676,
+    "added": 630,
+    "removed": 678,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -21390,15 +21414,6 @@
       "Taco Bell",
       "Vassar",
       "MI"
-    ],
-    [
-      "037083",
-      40.15601946002622,
-      -74.4288479093593,
-      0.0,
-      "Taco Bell",
-      "Jackson",
-      "NJ"
     ],
     [
       "038781",
@@ -29247,15 +29262,6 @@
       "Taco Bell",
       "Cedar Rapids",
       "IA"
-    ],
-    [
-      "030789",
-      37.25353181538971,
-      -121.79807020727542,
-      0.0,
-      "Taco Bell",
-      "San Jose",
-      "CA"
     ],
     [
       "001089",
@@ -48462,6 +48468,15 @@
       "Taco Bell",
       "Spokane",
       "WA"
+    ],
+    [
+      "033866",
+      40.033675,
+      -105.259074,
+      0.0,
+      "Taco Bell",
+      "Boulder",
+      "CO"
     ]
   ],
   "retired_at": null,

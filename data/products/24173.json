@@ -14,14 +14,14 @@
   "peak_30d_pct": 0.9,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-11-12T22:19:40.478659+00:00",
-  "availability_pct": 0.3,
+  "availability_pct": 0.4,
   "price_stats": {
-    "avg": 5.96,
+    "avg": 5.97,
     "min": 5.49,
     "max": 6.49,
     "median": 5.99,
-    "std_dev": 0.23,
-    "store_count": 27
+    "std_dev": 0.24,
+    "store_count": 28
   },
   "histogram": [
     {
@@ -34,7 +34,7 @@
     },
     {
       "bucket": "$6.29",
-      "count": 2
+      "count": 3
     },
     {
       "bucket": "$6.49",
@@ -44,8 +44,8 @@
   "state_prices": [
     {
       "state": "TN",
-      "avg_price": 6.04,
-      "store_count": 16
+      "avg_price": 6.05,
+      "store_count": 17
     },
     {
       "state": "MN",
@@ -154,6 +154,13 @@
       "price": 6.49
     },
     {
+      "store_number": "034425",
+      "name": "Taco Bell",
+      "city": "Nashville",
+      "state": "TN",
+      "price": 6.29
+    },
+    {
       "store_number": "034439",
       "name": "Taco Bell",
       "city": "Hopkinsville",
@@ -208,16 +215,19 @@
       "city": "Saint Paul",
       "state": "MN",
       "price": 5.99
-    },
-    {
-      "store_number": "015843",
-      "name": "Taco Bell",
-      "city": "Bemidji",
-      "state": "MN",
-      "price": 5.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "034425",
+      "store_name": "Taco Bell",
+      "city": "Nashville",
+      "state": "TN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 6.29,
+      "observed_at": "2026-12-04T21:45:48.986641+00:00"
+    },
     {
       "store_number": "034425",
       "store_name": "Taco Bell",
@@ -1510,7 +1520,7 @@
     }
   ],
   "activity_summary": {
-    "added": 78,
+    "added": 79,
     "removed": 51,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -1766,6 +1776,15 @@
       "Taco Bell",
       "Hopkinsville",
       "KY"
+    ],
+    [
+      "034425",
+      36.14736862799868,
+      -86.66598608144655,
+      6.29,
+      "Taco Bell",
+      "Nashville",
+      "TN"
     ],
     [
       "034366",

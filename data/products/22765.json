@@ -22,12 +22,12 @@
     "max": 0.0,
     "median": 0.0,
     "std_dev": 0.0,
-    "store_count": 7706
+    "store_count": 7710
   },
   "histogram": [
     {
       "bucket": "$0.00",
-      "count": 7706
+      "count": 7710
     }
   ],
   "state_prices": [
@@ -89,7 +89,7 @@
     {
       "state": "PA",
       "avg_price": 0.0,
-      "store_count": 205
+      "store_count": 206
     },
     {
       "state": "OR",
@@ -114,7 +114,7 @@
     {
       "state": "NV",
       "avg_price": 0.0,
-      "store_count": 85
+      "store_count": 86
     },
     {
       "state": "NM",
@@ -179,7 +179,7 @@
     {
       "state": "MD",
       "avg_price": 0.0,
-      "store_count": 88
+      "store_count": 89
     },
     {
       "state": "MA",
@@ -234,7 +234,7 @@
     {
       "state": "FL",
       "avg_price": 0.0,
-      "store_count": 449
+      "store_count": 451
     },
     {
       "state": "DE",
@@ -259,7 +259,7 @@
     {
       "state": "CA",
       "avg_price": 0.0,
-      "store_count": 836
+      "store_count": 835
     },
     {
       "state": "AZ",
@@ -3504,6 +3504,7 @@
     "003026",
     "040052",
     "035342",
+    "031865",
     "031463",
     "021193",
     "031335",
@@ -4387,6 +4388,7 @@
     "040073",
     "024283",
     "029268",
+    "042935",
     "031783",
     "035750",
     "030662",
@@ -4585,6 +4587,7 @@
     "029364",
     "033859",
     "042932",
+    "043060",
     "034675",
     "029537",
     "037569",
@@ -5925,7 +5928,6 @@
     "022446",
     "027381",
     "029014",
-    "030745",
     "031277",
     "028708",
     "033009",
@@ -6688,6 +6690,7 @@
     "032347",
     "032030",
     "031983",
+    "020073",
     "022230",
     "042966",
     "016100",
@@ -8074,9 +8077,17 @@
     "042530",
     "043317",
     "043328",
-    "043121"
+    "043121",
+    "042701"
   ],
   "priciest_stores": [
+    {
+      "store_number": "042701",
+      "name": "Taco Bell",
+      "city": "Souderton",
+      "state": "PA",
+      "price": 0.0
+    },
     {
       "store_number": "043121",
       "name": "Taco Bell",
@@ -8139,16 +8150,69 @@
       "city": "Auburn Hills",
       "state": "MI",
       "price": 0.0
-    },
-    {
-      "store_number": "041942",
-      "name": "Taco Bell",
-      "city": "Medford",
-      "state": "NY",
-      "price": 0.0
     }
   ],
   "price_changes": [
+    {
+      "store_number": "042701",
+      "store_name": "Taco Bell",
+      "city": "Souderton",
+      "state": "PA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.0,
+      "observed_at": "2026-12-04T21:56:16.185361+00:00"
+    },
+    {
+      "store_number": "020073",
+      "store_name": "Taco Bell",
+      "city": "Hagerstown",
+      "state": "MD",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.0,
+      "observed_at": "2026-12-04T21:55:48.165165+00:00"
+    },
+    {
+      "store_number": "030745",
+      "store_name": "Taco Bell",
+      "city": "Alameda",
+      "state": "CA",
+      "change_type": "item_removed",
+      "old_price": 0.0,
+      "new_price": null,
+      "observed_at": "2026-12-04T21:55:31.783600+00:00"
+    },
+    {
+      "store_number": "043060",
+      "store_name": "Taco Bell",
+      "city": "Sarasota",
+      "state": "FL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.0,
+      "observed_at": "2026-12-04T21:54:54.752112+00:00"
+    },
+    {
+      "store_number": "042935",
+      "store_name": "Taco Bell",
+      "city": "Lauderdale Lakes",
+      "state": "FL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.0,
+      "observed_at": "2026-12-04T21:54:44.437862+00:00"
+    },
+    {
+      "store_number": "031865",
+      "store_name": "Taco Bell",
+      "city": "Las Vegas",
+      "state": "NV",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.0,
+      "observed_at": "2026-12-04T21:47:42.930301+00:00"
+    },
     {
       "store_number": "043121",
       "store_name": "Taco Bell",
@@ -22611,8 +22675,8 @@
     }
   ],
   "activity_summary": {
-    "added": 756,
-    "removed": 690,
+    "added": 761,
+    "removed": 691,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -50837,6 +50901,15 @@
       "TX"
     ],
     [
+      "031865",
+      36.196183550294315,
+      -115.22690780466291,
+      0.0,
+      "Taco Bell",
+      "Las Vegas",
+      "NV"
+    ],
+    [
       "031463",
       36.879049834421245,
       -76.42300663281048,
@@ -58784,6 +58857,15 @@
       "MA"
     ],
     [
+      "042935",
+      26.16439489479855,
+      -80.2020996704232,
+      0.0,
+      "Taco Bell",
+      "Lauderdale Lakes",
+      "FL"
+    ],
+    [
       "031783",
       33.93812515867621,
       -81.14836558699608,
@@ -60563,6 +60645,15 @@
       0.0,
       "Taco Bell",
       "Ocala",
+      "FL"
+    ],
+    [
+      "043060",
+      27.268817398580257,
+      -82.49869849904512,
+      0.0,
+      "Taco Bell",
+      "Sarasota",
       "FL"
     ],
     [
@@ -72626,15 +72717,6 @@
       "TN"
     ],
     [
-      "030745",
-      37.778574801032626,
-      -122.27637658441382,
-      0.0,
-      "Taco Bell",
-      "Alameda",
-      "CA"
-    ],
-    [
       "031277",
       40.7053026089413,
       -89.44505631923676,
@@ -79491,6 +79573,15 @@
       "Taco Bell",
       "West Allis",
       "WI"
+    ],
+    [
+      "020073",
+      39.688995796507726,
+      -77.73031975903051,
+      0.0,
+      "Taco Bell",
+      "Hagerstown",
+      "MD"
     ],
     [
       "022230",
@@ -91974,6 +92065,15 @@
       "Taco Bell",
       "Spokane",
       "WA"
+    ],
+    [
+      "042701",
+      40.3138215707,
+      -75.3131326497,
+      0.0,
+      "Taco Bell",
+      "Souderton",
+      "PA"
     ]
   ],
   "retired_at": null,
