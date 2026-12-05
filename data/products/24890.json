@@ -20,16 +20,49 @@
     "min": 9.0,
     "max": 9.0,
     "median": 9.0,
-    "std_dev": null,
-    "store_count": 42
+    "std_dev": 0.0,
+    "store_count": 1
   },
-  "histogram": [],
+  "histogram": [
+    {
+      "bucket": "$9.00",
+      "count": 1
+    }
+  ],
   "state_prices": [],
   "nutrition": null,
-  "cheapest_stores": [],
-  "min_price_store_numbers": [],
-  "priciest_stores": [],
+  "cheapest_stores": [
+    {
+      "store_number": "027868",
+      "name": "Taco Bell",
+      "city": "Richardson",
+      "state": "TX",
+      "price": 9.0
+    }
+  ],
+  "min_price_store_numbers": [
+    "027868"
+  ],
+  "priciest_stores": [
+    {
+      "store_number": "027868",
+      "name": "Taco Bell",
+      "city": "Richardson",
+      "state": "TX",
+      "price": 9.0
+    }
+  ],
   "price_changes": [
+    {
+      "store_number": "027868",
+      "store_name": "Taco Bell",
+      "city": "Richardson",
+      "state": "TX",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 9.0,
+      "observed_at": "2026-12-05T21:46:22.603684+00:00"
+    },
     {
       "store_number": "040025",
       "store_name": "Taco Bell",
@@ -1992,14 +2025,14 @@
     }
   ],
   "activity_summary": {
-    "added": 98,
+    "added": 99,
     "removed": 98,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
-  "calories_from_menu": null,
-  "calories_min": 1140,
-  "calories_max": 1420,
+  "calories_from_menu": 1130,
+  "calories_min": 1130,
+  "calories_max": 1410,
   "combo_groups": [
     {
       "group_id": "23",
@@ -2032,8 +2065,18 @@
       "default_product_name": "Cinnamon Twists"
     }
   ],
-  "map_data": [],
+  "map_data": [
+    [
+      "027868",
+      32.961806624747986,
+      -96.73628260265104,
+      9.0,
+      "Taco Bell",
+      "Richardson",
+      "TX"
+    ]
+  ],
   "retired_at": "2026-10-16T21:54:49.119716+00:00",
-  "last_seen_date": "2026-11-11",
+  "last_seen_date": "2026-12-05",
   "peak_availability_pct": 0.6
 }

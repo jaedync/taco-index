@@ -12,21 +12,21 @@
   "is_meatless": false,
   "is_limited": false,
   "peak_30d_pct": 0.1,
-  "recent_price_change_pct": 0.055,
+  "recent_price_change_pct": 0.0471,
   "first_seen_at": "2026-11-12T22:20:55.603295+00:00",
   "availability_pct": 0.1,
   "price_stats": {
-    "avg": 9.5,
+    "avg": 9.42,
     "min": 9.0,
     "max": 9.99,
-    "median": 9.5,
-    "std_dev": 0.54,
-    "store_count": 6
+    "median": 9.0,
+    "std_dev": 0.53,
+    "store_count": 7
   },
   "histogram": [
     {
       "bucket": "$9.00",
-      "count": 3
+      "count": 4
     },
     {
       "bucket": "$9.99",
@@ -53,6 +53,13 @@
       "store_number": "016822",
       "name": "Taco Bell",
       "city": "Saint Cloud",
+      "state": "MN",
+      "price": 9.0
+    },
+    {
+      "store_number": "041269",
+      "name": "Taco Bell",
+      "city": "Roseville",
       "state": "MN",
       "price": 9.0
     },
@@ -94,6 +101,7 @@
   ],
   "min_price_store_numbers": [
     "016822",
+    "041269",
     "036439",
     "019622"
   ],
@@ -134,6 +142,13 @@
       "price": 9.0
     },
     {
+      "store_number": "041269",
+      "name": "Taco Bell",
+      "city": "Roseville",
+      "state": "MN",
+      "price": 9.0
+    },
+    {
       "store_number": "016822",
       "name": "Taco Bell",
       "city": "Saint Cloud",
@@ -142,6 +157,16 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "041269",
+      "store_name": "Taco Bell",
+      "city": "Roseville",
+      "state": "MN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 9.0,
+      "observed_at": "2026-12-05T21:45:02.756798+00:00"
+    },
     {
       "store_number": "019622",
       "store_name": "Taco Bell",
@@ -264,7 +289,7 @@
     }
   ],
   "activity_summary": {
-    "added": 9,
+    "added": 10,
     "removed": 3,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -312,6 +337,15 @@
       9.0,
       "Taco Bell",
       "Saint Cloud",
+      "MN"
+    ],
+    [
+      "041269",
+      45.021568,
+      -93.173593,
+      9.0,
+      "Taco Bell",
+      "Roseville",
       "MN"
     ],
     [

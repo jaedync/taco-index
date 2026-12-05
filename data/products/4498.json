@@ -13,19 +13,19 @@
   "peak_30d_pct": 26.6,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-10-15T20:33:01.800172+00:00",
-  "availability_pct": 1.4,
+  "availability_pct": 1.5,
   "price_stats": {
     "avg": 1.0,
     "min": 0.99,
     "max": 2.29,
     "median": 0.99,
     "std_dev": 0.12,
-    "store_count": 111
+    "store_count": 113
   },
   "histogram": [
     {
       "bucket": "$0.99",
-      "count": 110
+      "count": 112
     },
     {
       "bucket": "$2.29",
@@ -41,12 +41,12 @@
     {
       "state": "TX",
       "avg_price": 0.99,
-      "store_count": 7
+      "store_count": 9
     },
     {
       "state": "GA",
       "avg_price": 0.99,
-      "store_count": 9
+      "store_count": 10
     },
     {
       "state": "FL",
@@ -56,7 +56,7 @@
     {
       "state": "CA",
       "avg_price": 0.99,
-      "store_count": 16
+      "store_count": 15
     }
   ],
   "nutrition": {
@@ -163,6 +163,7 @@
     "040761",
     "029536",
     "032107",
+    "041261",
     "041258",
     "041232",
     "041233",
@@ -189,7 +190,6 @@
     "030969",
     "031454",
     "029834",
-    "002302",
     "030866",
     "043169",
     "035455",
@@ -216,7 +216,6 @@
     "036139",
     "028109",
     "028719",
-    "030938",
     "034597",
     "032361",
     "040384",
@@ -255,7 +254,10 @@
     "034572",
     "027719",
     "037372",
-    "029412"
+    "029412",
+    "002633",
+    "040389",
+    "042609"
   ],
   "priciest_stores": [
     {
@@ -264,6 +266,27 @@
       "city": "New York",
       "state": "NY",
       "price": 2.29
+    },
+    {
+      "store_number": "042609",
+      "name": "Taco Bell",
+      "city": "Odessa",
+      "state": "TX",
+      "price": 0.99
+    },
+    {
+      "store_number": "040389",
+      "name": "Taco Bell",
+      "city": "Goshen",
+      "state": "IN",
+      "price": 0.99
+    },
+    {
+      "store_number": "002633",
+      "name": "Taco Bell",
+      "city": "Fort Worth",
+      "state": "TX",
+      "price": 0.99
     },
     {
       "store_number": "029412",
@@ -306,30 +329,69 @@
       "city": "Memphis",
       "state": "TN",
       "price": 0.99
-    },
-    {
-      "store_number": "039923",
-      "name": "Taco Bell",
-      "city": "Statesboro",
-      "state": "GA",
-      "price": 0.99
-    },
-    {
-      "store_number": "019676",
-      "name": "Taco Bell",
-      "city": "Post Falls",
-      "state": "ID",
-      "price": 0.99
-    },
-    {
-      "store_number": "037356",
-      "name": "Taco Bell",
-      "city": "Brooksville",
-      "state": "FL",
-      "price": 0.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "042609",
+      "store_name": "Taco Bell",
+      "city": "Odessa",
+      "state": "TX",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.99,
+      "observed_at": "2026-12-05T21:47:49.375622+00:00"
+    },
+    {
+      "store_number": "040389",
+      "store_name": "Taco Bell",
+      "city": "Goshen",
+      "state": "IN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.99,
+      "observed_at": "2026-12-05T21:47:42.747079+00:00"
+    },
+    {
+      "store_number": "030938",
+      "store_name": "Taco Bell",
+      "city": "Rohnert Park",
+      "state": "CA",
+      "change_type": "item_removed",
+      "old_price": 0.99,
+      "new_price": null,
+      "observed_at": "2026-12-05T21:47:11.558121+00:00"
+    },
+    {
+      "store_number": "002302",
+      "store_name": "Taco Bell",
+      "city": "Knoxville",
+      "state": "TN",
+      "change_type": "item_removed",
+      "old_price": 0.99,
+      "new_price": null,
+      "observed_at": "2026-12-05T21:46:30.165550+00:00"
+    },
+    {
+      "store_number": "002633",
+      "store_name": "Taco Bell",
+      "city": "Fort Worth",
+      "state": "TX",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.99,
+      "observed_at": "2026-12-05T21:46:15.558696+00:00"
+    },
+    {
+      "store_number": "041261",
+      "store_name": "Taco Bell",
+      "city": "Buford",
+      "state": "GA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.99,
+      "observed_at": "2026-12-05T21:45:38.557238+00:00"
+    },
     {
       "store_number": "027554",
       "store_name": "Taco Bell",
@@ -53752,8 +53814,8 @@
     }
   ],
   "activity_summary": {
-    "added": 2727,
-    "removed": 2615,
+    "added": 2731,
+    "removed": 2617,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -53914,6 +53976,15 @@
       "Taco Bell",
       "Watervliet",
       "MI"
+    ],
+    [
+      "041261",
+      34.103918515573575,
+      -83.97431800962246,
+      0.99,
+      "Taco Bell",
+      "Buford",
+      "GA"
     ],
     [
       "041258",
@@ -54150,15 +54221,6 @@
       "VA"
     ],
     [
-      "002302",
-      35.97311902232418,
-      -83.9845335127915,
-      0.99,
-      "Taco Bell",
-      "Knoxville",
-      "TN"
-    ],
-    [
       "030866",
       42.91819886118449,
       -88.10933836376942,
@@ -54390,15 +54452,6 @@
       0.99,
       "Taco Bell",
       "Mission Viejo",
-      "CA"
-    ],
-    [
-      "030938",
-      38.33571275069874,
-      -122.67768992279339,
-      0.99,
-      "Taco Bell",
-      "Rohnert Park",
       "CA"
     ],
     [
@@ -54751,6 +54804,33 @@
       "Taco Bell",
       "Durham",
       "NC"
+    ],
+    [
+      "002633",
+      32.74571833111253,
+      -97.223239839077,
+      0.99,
+      "Taco Bell",
+      "Fort Worth",
+      "TX"
+    ],
+    [
+      "040389",
+      41.56356852846007,
+      -85.7989286117895,
+      0.99,
+      "Taco Bell",
+      "Goshen",
+      "IN"
+    ],
+    [
+      "042609",
+      31.91607005,
+      -102.30417235,
+      0.99,
+      "Taco Bell",
+      "Odessa",
+      "TX"
     ],
     [
       "042304",
