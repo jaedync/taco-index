@@ -13,19 +13,19 @@
   "peak_30d_pct": 26.6,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-10-15T20:33:01.800172+00:00",
-  "availability_pct": 1.5,
+  "availability_pct": 1.4,
   "price_stats": {
     "avg": 1.0,
     "min": 0.99,
     "max": 2.29,
     "median": 0.99,
     "std_dev": 0.12,
-    "store_count": 113
+    "store_count": 112
   },
   "histogram": [
     {
       "bucket": "$0.99",
-      "count": 112
+      "count": 111
     },
     {
       "bucket": "$2.29",
@@ -124,13 +124,6 @@
       "price": 0.99
     },
     {
-      "store_number": "035400",
-      "name": "Taco Bell",
-      "city": "Fort Wayne",
-      "state": "IN",
-      "price": 0.99
-    },
-    {
       "store_number": "040531",
       "name": "Taco Bell",
       "city": "Chardon",
@@ -143,6 +136,13 @@
       "city": "Ellenwood",
       "state": "GA",
       "price": 0.99
+    },
+    {
+      "store_number": "039998",
+      "name": "Taco Bell",
+      "city": "Lockport",
+      "state": "NY",
+      "price": 0.99
     }
   ],
   "min_price_store_numbers": [
@@ -153,7 +153,6 @@
     "031905",
     "032566",
     "020679",
-    "035400",
     "040531",
     "041223",
     "039998",
@@ -186,7 +185,6 @@
     "033582",
     "034708",
     "042081",
-    "034919",
     "030969",
     "031454",
     "029834",
@@ -204,7 +202,6 @@
     "033861",
     "030801",
     "037075",
-    "039106",
     "017387",
     "030127",
     "041802",
@@ -225,7 +222,6 @@
     "037535",
     "032526",
     "030543",
-    "032491",
     "030788",
     "030445",
     "018131",
@@ -257,7 +253,10 @@
     "029412",
     "002633",
     "040389",
-    "042609"
+    "042609",
+    "034429",
+    "036271",
+    "038934"
   ],
   "priciest_stores": [
     {
@@ -266,6 +265,27 @@
       "city": "New York",
       "state": "NY",
       "price": 2.29
+    },
+    {
+      "store_number": "038934",
+      "name": "Taco Bell",
+      "city": "Laurel",
+      "state": "MT",
+      "price": 0.99
+    },
+    {
+      "store_number": "036271",
+      "name": "Taco Bell",
+      "city": "Stevens Point",
+      "state": "WI",
+      "price": 0.99
+    },
+    {
+      "store_number": "034429",
+      "name": "Taco Bell",
+      "city": "Nashville",
+      "state": "TN",
+      "price": 0.99
     },
     {
       "store_number": "042609",
@@ -308,30 +328,79 @@
       "city": "Purcell",
       "state": "OK",
       "price": 0.99
-    },
-    {
-      "store_number": "034572",
-      "name": "Taco Bell",
-      "city": "Barboursville",
-      "state": "WV",
-      "price": 0.99
-    },
-    {
-      "store_number": "034201",
-      "name": "Taco Bell",
-      "city": "Redding",
-      "state": "CA",
-      "price": 0.99
-    },
-    {
-      "store_number": "035143",
-      "name": "Taco Bell",
-      "city": "Memphis",
-      "state": "TN",
-      "price": 0.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "039106",
+      "store_name": "Taco Bell",
+      "city": "Elizabeth",
+      "state": "NJ",
+      "change_type": "item_removed",
+      "old_price": 0.99,
+      "new_price": null,
+      "observed_at": "2026-12-06T22:45:38.144413+00:00"
+    },
+    {
+      "store_number": "038934",
+      "store_name": "Taco Bell",
+      "city": "Laurel",
+      "state": "MT",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.99,
+      "observed_at": "2026-12-06T22:45:22.366425+00:00"
+    },
+    {
+      "store_number": "032491",
+      "store_name": "Taco Bell",
+      "city": "Valparaiso",
+      "state": "IN",
+      "change_type": "item_removed",
+      "old_price": 0.99,
+      "new_price": null,
+      "observed_at": "2026-12-06T22:44:50.145806+00:00"
+    },
+    {
+      "store_number": "036271",
+      "store_name": "Taco Bell",
+      "city": "Stevens Point",
+      "state": "WI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.99,
+      "observed_at": "2026-12-06T22:44:11.214570+00:00"
+    },
+    {
+      "store_number": "035400",
+      "store_name": "Taco Bell",
+      "city": "Fort Wayne",
+      "state": "IN",
+      "change_type": "item_removed",
+      "old_price": 0.99,
+      "new_price": null,
+      "observed_at": "2026-12-06T22:44:02.402271+00:00"
+    },
+    {
+      "store_number": "034919",
+      "store_name": "Taco Bell",
+      "city": "Bothell",
+      "state": "WA",
+      "change_type": "item_removed",
+      "old_price": 0.99,
+      "new_price": null,
+      "observed_at": "2026-12-06T22:43:40.853259+00:00"
+    },
+    {
+      "store_number": "034429",
+      "store_name": "Taco Bell",
+      "city": "Nashville",
+      "state": "TN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.99,
+      "observed_at": "2026-12-06T22:43:24.450687+00:00"
+    },
     {
       "store_number": "042609",
       "store_name": "Taco Bell",
@@ -53814,8 +53883,8 @@
     }
   ],
   "activity_summary": {
-    "added": 2731,
-    "removed": 2617,
+    "added": 2734,
+    "removed": 2621,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -53886,15 +53955,6 @@
       "Taco Bell",
       "Lindenhurst",
       "NY"
-    ],
-    [
-      "035400",
-      41.055379974183374,
-      -85.22468720378129,
-      0.99,
-      "Taco Bell",
-      "Fort Wayne",
-      "IN"
     ],
     [
       "040531",
@@ -54185,15 +54245,6 @@
       "KY"
     ],
     [
-      "034919",
-      47.834354019312364,
-      -122.21010247217036,
-      0.99,
-      "Taco Bell",
-      "Bothell",
-      "WA"
-    ],
-    [
       "030969",
       34.284120826943976,
       -79.8630040884018,
@@ -54345,15 +54396,6 @@
       "Taco Bell",
       "Cortlandt Manor",
       "NY"
-    ],
-    [
-      "039106",
-      40.673848840710306,
-      -74.2137553450757,
-      0.99,
-      "Taco Bell",
-      "Elizabeth",
-      "NJ"
     ],
     [
       "017387",
@@ -54534,15 +54576,6 @@
       "Taco Bell",
       "Penn Yan",
       "NY"
-    ],
-    [
-      "032491",
-      41.458291287769896,
-      -87.03443632276503,
-      0.99,
-      "Taco Bell",
-      "Valparaiso",
-      "IN"
     ],
     [
       "030788",
@@ -54831,6 +54864,33 @@
       "Taco Bell",
       "Odessa",
       "TX"
+    ],
+    [
+      "034429",
+      36.07649982869039,
+      -86.64148009849214,
+      0.99,
+      "Taco Bell",
+      "Nashville",
+      "TN"
+    ],
+    [
+      "036271",
+      44.5238979878799,
+      -89.51947880003402,
+      0.99,
+      "Taco Bell",
+      "Stevens Point",
+      "WI"
+    ],
+    [
+      "038934",
+      45.66557940213695,
+      -108.77058416604996,
+      0.99,
+      "Taco Bell",
+      "Laurel",
+      "MT"
     ],
     [
       "042304",
