@@ -13,16 +13,16 @@
   "is_meatless": false,
   "is_limited": false,
   "peak_30d_pct": 0.4,
-  "recent_price_change_pct": 0.0223,
+  "recent_price_change_pct": null,
   "first_seen_at": "2026-09-17T21:51:06.559598+00:00",
   "availability_pct": 0.1,
   "price_stats": {
-    "avg": 3.82,
+    "avg": 3.8,
     "min": 3.49,
     "max": 3.99,
     "median": 3.99,
-    "std_dev": 0.25,
-    "store_count": 9
+    "std_dev": 0.26,
+    "store_count": 8
   },
   "histogram": [
     {
@@ -31,14 +31,14 @@
     },
     {
       "bucket": "$3.99",
-      "count": 6
+      "count": 5
     }
   ],
   "state_prices": [
     {
       "state": "NV",
-      "avg_price": 3.82,
-      "store_count": 9
+      "avg_price": 3.8,
+      "store_count": 8
     }
   ],
   "nutrition": {
@@ -80,13 +80,6 @@
     {
       "store_number": "040343",
       "name": "Taco Bell - Live M\u00e1s Caf\u00e9",
-      "city": "Las Vegas",
-      "state": "NV",
-      "price": 3.99
-    },
-    {
-      "store_number": "031876",
-      "name": "Taco Bell",
       "city": "Las Vegas",
       "state": "NV",
       "price": 3.99
@@ -155,13 +148,6 @@
       "price": 3.99
     },
     {
-      "store_number": "031876",
-      "name": "Taco Bell",
-      "city": "Las Vegas",
-      "state": "NV",
-      "price": 3.99
-    },
-    {
       "store_number": "040343",
       "name": "Taco Bell - Live M\u00e1s Caf\u00e9",
       "city": "Las Vegas",
@@ -191,6 +177,16 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "031876",
+      "store_name": "Taco Bell",
+      "city": "Las Vegas",
+      "state": "NV",
+      "change_type": "item_removed",
+      "old_price": 3.99,
+      "new_price": null,
+      "observed_at": "2026-12-07T22:27:19.352228+00:00"
+    },
     {
       "store_number": "031915",
       "store_name": "Taco Bell",
@@ -2384,7 +2380,7 @@
   ],
   "activity_summary": {
     "added": 114,
-    "removed": 105,
+    "removed": 106,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -2426,15 +2422,6 @@
       -115.30858985209709,
       3.99,
       "Taco Bell - Live M\u00e1s Caf\u00e9",
-      "Las Vegas",
-      "NV"
-    ],
-    [
-      "031876",
-      36.20660692859012,
-      -115.30317395925522,
-      3.99,
-      "Taco Bell",
       "Las Vegas",
       "NV"
     ],

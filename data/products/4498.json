@@ -10,22 +10,22 @@
   "is_vegetarian": false,
   "is_meatless": false,
   "is_limited": false,
-  "peak_30d_pct": 26.6,
+  "peak_30d_pct": 26.4,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-10-15T20:33:01.800172+00:00",
-  "availability_pct": 1.4,
+  "availability_pct": 1.5,
   "price_stats": {
     "avg": 1.0,
     "min": 0.99,
     "max": 2.29,
     "median": 0.99,
     "std_dev": 0.12,
-    "store_count": 112
+    "store_count": 113
   },
   "histogram": [
     {
       "bucket": "$0.99",
-      "count": 111
+      "count": 112
     },
     {
       "bucket": "$2.29",
@@ -256,7 +256,8 @@
     "042609",
     "034429",
     "036271",
-    "038934"
+    "038934",
+    "029494"
   ],
   "priciest_stores": [
     {
@@ -265,6 +266,13 @@
       "city": "New York",
       "state": "NY",
       "price": 2.29
+    },
+    {
+      "store_number": "029494",
+      "name": "Taco Bell",
+      "city": "Mesa",
+      "state": "AZ",
+      "price": 0.99
     },
     {
       "store_number": "038934",
@@ -321,16 +329,19 @@
       "city": "Daytona Beach",
       "state": "FL",
       "price": 0.99
-    },
-    {
-      "store_number": "027719",
-      "name": "Taco Bell",
-      "city": "Purcell",
-      "state": "OK",
-      "price": 0.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "029494",
+      "store_name": "Taco Bell",
+      "city": "Mesa",
+      "state": "AZ",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.99,
+      "observed_at": "2026-12-07T22:27:21.430486+00:00"
+    },
     {
       "store_number": "039106",
       "store_name": "Taco Bell",
@@ -53883,7 +53894,7 @@
     }
   ],
   "activity_summary": {
-    "added": 2734,
+    "added": 2735,
     "removed": 2621,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -54891,6 +54902,15 @@
       "Taco Bell",
       "Laurel",
       "MT"
+    ],
+    [
+      "029494",
+      33.43327364315268,
+      -111.87017887652594,
+      0.99,
+      "Taco Bell",
+      "Mesa",
+      "AZ"
     ],
     [
       "042304",
