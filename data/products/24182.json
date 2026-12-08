@@ -21,15 +21,20 @@
     "max": 5.49,
     "median": 5.49,
     "std_dev": 0.0,
-    "store_count": 120
+    "store_count": 118
   },
   "histogram": [
     {
       "bucket": "$5.49",
-      "count": 120
+      "count": 118
     }
   ],
   "state_prices": [
+    {
+      "state": "WI",
+      "avg_price": 5.49,
+      "store_count": 5
+    },
     {
       "state": "TN",
       "avg_price": 5.49,
@@ -38,12 +43,12 @@
     {
       "state": "MN",
       "avg_price": 5.49,
-      "store_count": 51
+      "store_count": 49
     },
     {
       "state": "KY",
       "avg_price": 5.49,
-      "store_count": 6
+      "store_count": 5
     }
   ],
   "nutrition": {
@@ -183,7 +188,6 @@
     "029621",
     "009441",
     "030711",
-    "034439",
     "004386",
     "022251",
     "031701",
@@ -204,7 +208,6 @@
     "031682",
     "015867",
     "018005",
-    "019622",
     "031928",
     "015905",
     "016351",
@@ -235,8 +238,8 @@
     "002395",
     "002384",
     "002396",
-    "003929",
     "009467",
+    "005290",
     "004850",
     "020173",
     "005714",
@@ -327,6 +330,46 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "005290",
+      "store_name": "Taco Bell",
+      "city": "Menomonie",
+      "state": "WI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 5.49,
+      "observed_at": "2026-12-08T22:31:20.409822+00:00"
+    },
+    {
+      "store_number": "003929",
+      "store_name": "Taco Bell",
+      "city": "Burnsville",
+      "state": "MN",
+      "change_type": "item_removed",
+      "old_price": 5.49,
+      "new_price": null,
+      "observed_at": "2026-12-08T22:31:19.504029+00:00"
+    },
+    {
+      "store_number": "019622",
+      "store_name": "Taco Bell",
+      "city": "Brooklyn Park",
+      "state": "MN",
+      "change_type": "item_removed",
+      "old_price": 5.49,
+      "new_price": null,
+      "observed_at": "2026-12-08T22:29:37.068802+00:00"
+    },
+    {
+      "store_number": "034439",
+      "store_name": "Taco Bell",
+      "city": "Hopkinsville",
+      "state": "KY",
+      "change_type": "item_removed",
+      "old_price": 5.49,
+      "new_price": null,
+      "observed_at": "2026-12-08T22:29:22.985082+00:00"
+    },
     {
       "store_number": "005290",
       "store_name": "Taco Bell",
@@ -2029,8 +2072,8 @@
     }
   ],
   "activity_summary": {
-    "added": 145,
-    "removed": 25,
+    "added": 146,
+    "removed": 28,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -2490,15 +2533,6 @@
       "TN"
     ],
     [
-      "034439",
-      36.87077202271862,
-      -87.49937645626233,
-      5.49,
-      "Taco Bell",
-      "Hopkinsville",
-      "KY"
-    ],
-    [
       "004386",
       36.03473712167161,
       -86.79206721024002,
@@ -2673,15 +2707,6 @@
       "018005",
       45.10969538410659,
       -93.39413694572613,
-      5.49,
-      "Taco Bell",
-      "Brooklyn Park",
-      "MN"
-    ],
-    [
-      "019622",
-      45.11028338467758,
-      -93.30249090494362,
       5.49,
       "Taco Bell",
       "Brooklyn Park",
@@ -2958,15 +2983,6 @@
       "MN"
     ],
     [
-      "003929",
-      44.74547603303934,
-      -93.27816775478041,
-      5.49,
-      "Taco Bell",
-      "Burnsville",
-      "MN"
-    ],
-    [
       "009467",
       46.35708087505865,
       -94.24526094467144,
@@ -2974,6 +2990,15 @@
       "Taco Bell",
       "Baxter",
       "MN"
+    ],
+    [
+      "005290",
+      44.89874021097933,
+      -91.93248063325882,
+      5.49,
+      "Taco Bell",
+      "Menomonie",
+      "WI"
     ],
     [
       "004850",

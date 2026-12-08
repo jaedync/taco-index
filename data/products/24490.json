@@ -21,12 +21,12 @@
     "max": 9.0,
     "median": 9.0,
     "std_dev": 0.0,
-    "store_count": 48
+    "store_count": 46
   },
   "histogram": [
     {
       "bucket": "$9.00",
-      "count": 48
+      "count": 46
     }
   ],
   "state_prices": [
@@ -38,7 +38,7 @@
     {
       "state": "NC",
       "avg_price": 9.0,
-      "store_count": 43
+      "store_count": 41
     }
   ],
   "nutrition": {
@@ -78,6 +78,13 @@
       "price": 9.0
     },
     {
+      "store_number": "032049",
+      "name": "Taco Bell",
+      "city": "Charlotte",
+      "state": "NC",
+      "price": 9.0
+    },
+    {
       "store_number": "036233",
       "name": "Taco Bell",
       "city": "Indian Land",
@@ -88,13 +95,6 @@
       "store_number": "041591",
       "name": "Taco Bell",
       "city": "Wesley Chapel",
-      "state": "NC",
-      "price": 9.0
-    },
-    {
-      "store_number": "042054",
-      "name": "Taco Bell",
-      "city": "Hudson",
       "state": "NC",
       "price": 9.0
     },
@@ -131,9 +131,9 @@
     "040582",
     "040640",
     "040518",
+    "032049",
     "036233",
     "041591",
-    "042054",
     "042116",
     "037671",
     "027635",
@@ -146,8 +146,6 @@
     "041094",
     "029867",
     "018280",
-    "026708",
-    "004863",
     "032750",
     "016435",
     "029528",
@@ -250,6 +248,46 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "004863",
+      "store_name": "Taco Bell",
+      "city": "Statesville",
+      "state": "NC",
+      "change_type": "item_removed",
+      "old_price": 9.0,
+      "new_price": null,
+      "observed_at": "2026-12-08T22:29:15.640666+00:00"
+    },
+    {
+      "store_number": "026708",
+      "store_name": "Taco Bell",
+      "city": "Lenoir",
+      "state": "NC",
+      "change_type": "item_removed",
+      "old_price": 9.0,
+      "new_price": null,
+      "observed_at": "2026-12-08T22:29:15.473767+00:00"
+    },
+    {
+      "store_number": "042054",
+      "store_name": "Taco Bell",
+      "city": "Hudson",
+      "state": "NC",
+      "change_type": "item_removed",
+      "old_price": 9.0,
+      "new_price": null,
+      "observed_at": "2026-12-08T22:29:00.428891+00:00"
+    },
+    {
+      "store_number": "032049",
+      "store_name": "Taco Bell",
+      "city": "Charlotte",
+      "state": "NC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 9.0,
+      "observed_at": "2026-12-08T22:28:52.778345+00:00"
+    },
     {
       "store_number": "022180",
       "store_name": "Taco Bell",
@@ -3112,8 +3150,8 @@
     }
   ],
   "activity_summary": {
-    "added": 167,
-    "removed": 119,
+    "added": 168,
+    "removed": 122,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -3175,6 +3213,15 @@
       "NC"
     ],
     [
+      "032049",
+      35.32833198169637,
+      -80.94208397588324,
+      9.0,
+      "Taco Bell",
+      "Charlotte",
+      "NC"
+    ],
+    [
       "036233",
       34.937441566855654,
       -80.83609434416292,
@@ -3190,15 +3237,6 @@
       9.0,
       "Taco Bell",
       "Wesley Chapel",
-      "NC"
-    ],
-    [
-      "042054",
-      35.846089405798544,
-      -81.47252725552252,
-      9.0,
-      "Taco Bell",
-      "Hudson",
       "NC"
     ],
     [
@@ -3307,24 +3345,6 @@
       9.0,
       "Taco Bell",
       "Lincolnton",
-      "NC"
-    ],
-    [
-      "026708",
-      35.916125210348476,
-      -81.52415328382817,
-      9.0,
-      "Taco Bell",
-      "Lenoir",
-      "NC"
-    ],
-    [
-      "004863",
-      35.81170499242083,
-      -80.87526569431576,
-      9.0,
-      "Taco Bell",
-      "Statesville",
       "NC"
     ],
     [
@@ -3581,6 +3601,6 @@
     ]
   ],
   "retired_at": "2026-11-13T21:38:06.835347+00:00",
-  "last_seen_date": "2026-12-07",
+  "last_seen_date": "2026-12-08",
   "peak_availability_pct": 0.9
 }

@@ -21,12 +21,12 @@
     "max": 9.0,
     "median": 9.0,
     "std_dev": 0.0,
-    "store_count": 84
+    "store_count": 82
   },
   "histogram": [
     {
       "bucket": "$9.00",
-      "count": 84
+      "count": 82
     }
   ],
   "state_prices": [
@@ -38,7 +38,7 @@
     {
       "state": "MN",
       "avg_price": 9.0,
-      "store_count": 36
+      "store_count": 34
     }
   ],
   "nutrition": {
@@ -74,13 +74,6 @@
       "store_number": "040891",
       "name": "Taco Bell",
       "city": "Lakeville",
-      "state": "MN",
-      "price": 9.0
-    },
-    {
-      "store_number": "041989",
-      "name": "Taco Bell",
-      "city": "North Saint Paul",
       "state": "MN",
       "price": 9.0
     },
@@ -125,13 +118,19 @@
       "city": "Lebanon",
       "state": "TN",
       "price": 9.0
+    },
+    {
+      "store_number": "038976",
+      "name": "Taco Bell",
+      "city": "Minnetonka",
+      "state": "MN",
+      "price": 9.0
     }
   ],
   "min_price_store_numbers": [
     "040569",
     "041269",
     "040891",
-    "041989",
     "041832",
     "034911",
     "036227",
@@ -182,7 +181,6 @@
     "018005",
     "015905",
     "032573",
-    "003314",
     "036783",
     "015843",
     "016189",
@@ -286,6 +284,26 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "003314",
+      "store_name": "Taco Bell",
+      "city": "Saint Paul",
+      "state": "MN",
+      "change_type": "item_removed",
+      "old_price": 9.0,
+      "new_price": null,
+      "observed_at": "2026-12-08T22:30:02.721704+00:00"
+    },
+    {
+      "store_number": "041989",
+      "store_name": "Taco Bell",
+      "city": "North Saint Paul",
+      "state": "MN",
+      "change_type": "item_removed",
+      "old_price": 9.0,
+      "new_price": null,
+      "observed_at": "2026-12-08T22:28:46.133349+00:00"
+    },
     {
       "store_number": "034429",
       "store_name": "Taco Bell",
@@ -2989,7 +3007,7 @@
   ],
   "activity_summary": {
     "added": 177,
-    "removed": 93,
+    "removed": 95,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -3054,15 +3072,6 @@
       9.0,
       "Taco Bell",
       "Lakeville",
-      "MN"
-    ],
-    [
-      "041989",
-      45.013622308643356,
-      -93.00643226309424,
-      9.0,
-      "Taco Bell",
-      "North Saint Paul",
       "MN"
     ],
     [
@@ -3516,15 +3525,6 @@
       "MN"
     ],
     [
-      "003314",
-      44.95820862540508,
-      -93.16740118140565,
-      9.0,
-      "Taco Bell",
-      "Saint Paul",
-      "MN"
-    ],
-    [
       "036783",
       36.55363512997127,
       -86.23635700897522,
@@ -3787,6 +3787,6 @@
     ]
   ],
   "retired_at": "2026-11-13T21:38:06.835347+00:00",
-  "last_seen_date": "2026-12-07",
+  "last_seen_date": "2026-12-08",
   "peak_availability_pct": 1.0
 }

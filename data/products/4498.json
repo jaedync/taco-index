@@ -10,22 +10,22 @@
   "is_vegetarian": false,
   "is_meatless": false,
   "is_limited": false,
-  "peak_30d_pct": 26.4,
+  "peak_30d_pct": 26.2,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-10-15T20:33:01.800172+00:00",
-  "availability_pct": 1.5,
+  "availability_pct": 1.4,
   "price_stats": {
     "avg": 1.0,
     "min": 0.99,
     "max": 2.29,
     "median": 0.99,
     "std_dev": 0.12,
-    "store_count": 113
+    "store_count": 111
   },
   "histogram": [
     {
       "bucket": "$0.99",
-      "count": 112
+      "count": 110
     },
     {
       "bucket": "$2.29",
@@ -35,8 +35,8 @@
   "state_prices": [
     {
       "state": "NY",
-      "avg_price": 1.18,
-      "store_count": 7
+      "avg_price": 1.15,
+      "store_count": 8
     },
     {
       "state": "TX",
@@ -56,7 +56,7 @@
     {
       "state": "CA",
       "avg_price": 0.99,
-      "store_count": 15
+      "store_count": 14
     }
   ],
   "nutrition": {
@@ -166,7 +166,6 @@
     "041258",
     "041232",
     "041233",
-    "036275",
     "042887",
     "037837",
     "032328",
@@ -181,12 +180,10 @@
     "032031",
     "023160",
     "027494",
-    "040504",
     "033582",
     "034708",
     "042081",
     "030969",
-    "031454",
     "029834",
     "030866",
     "043169",
@@ -197,7 +194,6 @@
     "033180",
     "030135",
     "029992",
-    "031656",
     "035285",
     "033861",
     "030801",
@@ -257,7 +253,9 @@
     "034429",
     "036271",
     "038934",
-    "029494"
+    "029494",
+    "041794",
+    "034826"
   ],
   "priciest_stores": [
     {
@@ -266,6 +264,20 @@
       "city": "New York",
       "state": "NY",
       "price": 2.29
+    },
+    {
+      "store_number": "034826",
+      "name": "Taco Bell",
+      "city": "Oswego",
+      "state": "NY",
+      "price": 0.99
+    },
+    {
+      "store_number": "041794",
+      "name": "Taco Bell",
+      "city": "Champaign",
+      "state": "IL",
+      "price": 0.99
     },
     {
       "store_number": "029494",
@@ -315,23 +327,69 @@
       "city": "Fort Worth",
       "state": "TX",
       "price": 0.99
-    },
-    {
-      "store_number": "029412",
-      "name": "Taco Bell",
-      "city": "Durham",
-      "state": "NC",
-      "price": 0.99
-    },
-    {
-      "store_number": "037372",
-      "name": "Taco Bell",
-      "city": "Daytona Beach",
-      "state": "FL",
-      "price": 0.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "040504",
+      "store_name": "Taco Bell",
+      "city": "Edgewood",
+      "state": "KY",
+      "change_type": "item_removed",
+      "old_price": 0.99,
+      "new_price": null,
+      "observed_at": "2026-12-08T22:31:45.069881+00:00"
+    },
+    {
+      "store_number": "036275",
+      "store_name": "Taco Bell",
+      "city": "Fort Atkinson",
+      "state": "WI",
+      "change_type": "item_removed",
+      "old_price": 0.99,
+      "new_price": null,
+      "observed_at": "2026-12-08T22:31:14.824689+00:00"
+    },
+    {
+      "store_number": "031656",
+      "store_name": "Taco Bell",
+      "city": "Baton Rouge",
+      "state": "LA",
+      "change_type": "item_removed",
+      "old_price": 0.99,
+      "new_price": null,
+      "observed_at": "2026-12-08T22:30:59.209031+00:00"
+    },
+    {
+      "store_number": "031454",
+      "store_name": "Taco Bell",
+      "city": "Sebastopol",
+      "state": "CA",
+      "change_type": "item_removed",
+      "old_price": 0.99,
+      "new_price": null,
+      "observed_at": "2026-12-08T22:29:36.255657+00:00"
+    },
+    {
+      "store_number": "034826",
+      "store_name": "Taco Bell",
+      "city": "Oswego",
+      "state": "NY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.99,
+      "observed_at": "2026-12-08T22:28:54.447921+00:00"
+    },
+    {
+      "store_number": "041794",
+      "store_name": "Taco Bell",
+      "city": "Champaign",
+      "state": "IL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.99,
+      "observed_at": "2026-12-08T22:28:42.779747+00:00"
+    },
     {
       "store_number": "029494",
       "store_name": "Taco Bell",
@@ -53894,8 +53952,8 @@
     }
   ],
   "activity_summary": {
-    "added": 2735,
-    "removed": 2621,
+    "added": 2737,
+    "removed": 2625,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -54085,15 +54143,6 @@
       "GA"
     ],
     [
-      "036275",
-      42.94187268353486,
-      -88.86326370527968,
-      0.99,
-      "Taco Bell",
-      "Fort Atkinson",
-      "WI"
-    ],
-    [
       "042887",
       30.352050404083556,
       -81.59808868220898,
@@ -54220,15 +54269,6 @@
       "AR"
     ],
     [
-      "040504",
-      39.02184703486322,
-      -84.58602633189449,
-      0.99,
-      "Taco Bell",
-      "Edgewood",
-      "KY"
-    ],
-    [
       "033582",
       37.34224726372693,
       -95.25867769444275,
@@ -54263,15 +54303,6 @@
       "Taco Bell",
       "Darlington",
       "SC"
-    ],
-    [
-      "031454",
-      38.409015780259324,
-      -122.84053359927384,
-      0.99,
-      "Taco Bell",
-      "Sebastopol",
-      "CA"
     ],
     [
       "029834",
@@ -54362,15 +54393,6 @@
       "Taco Bell",
       "Davenport",
       "FL"
-    ],
-    [
-      "031656",
-      30.438987545077435,
-      -91.00799433534344,
-      0.99,
-      "Taco Bell",
-      "Baton Rouge",
-      "LA"
     ],
     [
       "035285",
@@ -54911,6 +54933,24 @@
       "Taco Bell",
       "Mesa",
       "AZ"
+    ],
+    [
+      "041794",
+      40.112400700572536,
+      -88.28095051104508,
+      0.99,
+      "Taco Bell",
+      "Champaign",
+      "IL"
+    ],
+    [
+      "034826",
+      43.46133409319033,
+      -76.48476859373505,
+      0.99,
+      "Taco Bell",
+      "Oswego",
+      "NY"
     ],
     [
       "042304",
