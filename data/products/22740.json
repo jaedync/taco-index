@@ -19,10 +19,10 @@
   "price_stats": {
     "avg": 0.98,
     "min": 0.3,
-    "max": 2.19,
+    "max": 2.28,
     "median": 1.0,
     "std_dev": 0.21,
-    "store_count": 7680
+    "store_count": 7682
   },
   "histogram": [
     {
@@ -55,7 +55,7 @@
     },
     {
       "bucket": "$0.60",
-      "count": 188
+      "count": 187
     },
     {
       "bucket": "$0.65",
@@ -83,7 +83,7 @@
     },
     {
       "bucket": "$0.85",
-      "count": 785
+      "count": 784
     },
     {
       "bucket": "$0.86",
@@ -103,7 +103,7 @@
     },
     {
       "bucket": "$0.95",
-      "count": 287
+      "count": 288
     },
     {
       "bucket": "$0.99",
@@ -111,7 +111,7 @@
     },
     {
       "bucket": "$1.00",
-      "count": 2405
+      "count": 2407
     },
     {
       "bucket": "$1.04",
@@ -143,7 +143,7 @@
     },
     {
       "bucket": "$1.20",
-      "count": 343
+      "count": 344
     },
     {
       "bucket": "$1.25",
@@ -219,7 +219,11 @@
     },
     {
       "bucket": "$2.19",
-      "count": 10
+      "count": 9
+    },
+    {
+      "bucket": "$2.28",
+      "count": 1
     }
   ],
   "state_prices": [
@@ -296,7 +300,7 @@
     {
       "state": "GA",
       "avg_price": 1.04,
-      "store_count": 259
+      "store_count": 258
     },
     {
       "state": "FL",
@@ -314,14 +318,14 @@
       "store_count": 163
     },
     {
+      "state": "PA",
+      "avg_price": 1.02,
+      "store_count": 204
+    },
+    {
       "state": "WA",
       "avg_price": 1.02,
       "store_count": 140
-    },
-    {
-      "state": "PA",
-      "avg_price": 1.02,
-      "store_count": 203
     },
     {
       "state": "MI",
@@ -366,7 +370,7 @@
     {
       "state": "MD",
       "avg_price": 0.97,
-      "store_count": 90
+      "store_count": 91
     },
     {
       "state": "IN",
@@ -439,14 +443,14 @@
       "store_count": 126
     },
     {
+      "state": "WI",
+      "avg_price": 0.79,
+      "store_count": 142
+    },
+    {
       "state": "AZ",
       "avg_price": 0.79,
       "store_count": 194
-    },
-    {
-      "state": "WI",
-      "avg_price": 0.79,
-      "store_count": 141
     },
     {
       "state": "ID",
@@ -566,16 +570,16 @@
   ],
   "priciest_stores": [
     {
-      "store_number": "040703",
-      "name": "Taco Bell",
-      "city": "Bronx",
-      "state": "NY",
-      "price": 2.19
-    },
-    {
       "store_number": "027030",
       "name": "Taco Bell",
       "city": "Plattsburgh",
+      "state": "NY",
+      "price": 2.28
+    },
+    {
+      "store_number": "040703",
+      "name": "Taco Bell",
+      "city": "Bronx",
       "state": "NY",
       "price": 2.19
     },
@@ -637,6 +641,76 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "041741",
+      "store_name": "Taco Bell",
+      "city": "Odenton",
+      "state": "MD",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.95,
+      "observed_at": "2026-12-09T22:59:04.206917+00:00"
+    },
+    {
+      "store_number": "031027",
+      "store_name": "Taco Bell",
+      "city": "Milwaukee",
+      "state": "WI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.0,
+      "observed_at": "2026-12-09T22:58:28.984135+00:00"
+    },
+    {
+      "store_number": "027030",
+      "store_name": "Taco Bell",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "change_type": "price_change",
+      "old_price": 2.19,
+      "new_price": 2.28,
+      "observed_at": "2026-12-09T22:57:46.020819+00:00"
+    },
+    {
+      "store_number": "031086",
+      "store_name": "Taco Bell",
+      "city": "Swainsboro",
+      "state": "GA",
+      "change_type": "item_removed",
+      "old_price": 0.6,
+      "new_price": null,
+      "observed_at": "2026-12-09T22:57:40.421779+00:00"
+    },
+    {
+      "store_number": "026114",
+      "store_name": "Taco Bell",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.2,
+      "observed_at": "2026-12-09T22:57:33.057086+00:00"
+    },
+    {
+      "store_number": "030093",
+      "store_name": "Taco Bell",
+      "city": "Montgomery",
+      "state": "TX",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.0,
+      "observed_at": "2026-12-09T22:56:31.839874+00:00"
+    },
+    {
+      "store_number": "041207",
+      "store_name": "Taco Bell",
+      "city": "Houston",
+      "state": "TX",
+      "change_type": "item_removed",
+      "old_price": 0.85,
+      "new_price": null,
+      "observed_at": "2026-12-09T22:55:34.819752+00:00"
+    },
     {
       "store_number": "043165",
       "store_name": "Taco Bell",
@@ -26539,9 +26613,9 @@
     }
   ],
   "activity_summary": {
-    "added": 1034,
-    "removed": 925,
-    "price_changed": 631,
+    "added": 1038,
+    "removed": 927,
+    "price_changed": 632,
     "since": "2026-03-31T00:00:00+00:00"
   },
   "calories_from_menu": 70,
@@ -30121,15 +30195,6 @@
       "Taco Bell",
       "Wichita",
       "KS"
-    ],
-    [
-      "031086",
-      32.58857758270686,
-      -82.32715331023428,
-      0.6,
-      "Taco Bell",
-      "Swainsboro",
-      "GA"
     ],
     [
       "031428",
@@ -40030,15 +40095,6 @@
       "Taco Bell",
       "Little Rock",
       "AR"
-    ],
-    [
-      "041207",
-      29.87121675002337,
-      -95.40327909526695,
-      0.85,
-      "Taco Bell",
-      "Houston",
-      "TX"
     ],
     [
       "042149",
@@ -52459,6 +52515,15 @@
       "Taco Bell",
       "North Tazewell",
       "VA"
+    ],
+    [
+      "041741",
+      39.08344,
+      -76.69325,
+      0.95,
+      "Taco Bell",
+      "Odenton",
+      "MD"
     ],
     [
       "040508",
@@ -69282,6 +69347,15 @@
       "RI"
     ],
     [
+      "031027",
+      42.983842408118605,
+      -87.91389644892661,
+      1.0,
+      "Taco Bell",
+      "Milwaukee",
+      "WI"
+    ],
+    [
       "031916",
       36.019574362261025,
       -115.05094436695799,
@@ -77398,6 +77472,15 @@
       "Taco Bell",
       "Taunton",
       "MA"
+    ],
+    [
+      "030093",
+      30.35657920612865,
+      -95.59300795197487,
+      1.0,
+      "Taco Bell",
+      "Montgomery",
+      "TX"
     ],
     [
       "032954",
@@ -86796,6 +86879,15 @@
       "IA"
     ],
     [
+      "026114",
+      40.52592874892888,
+      -80.00613341710793,
+      1.2,
+      "Taco Bell",
+      "Pittsburgh",
+      "PA"
+    ],
+    [
       "005008",
       43.199561702548884,
       -77.94378503229495,
@@ -95652,21 +95744,21 @@
       "NY"
     ],
     [
-      "027030",
-      44.69667752083952,
-      -73.48421312819836,
-      2.19,
-      "Taco Bell",
-      "Plattsburgh",
-      "NY"
-    ],
-    [
       "040703",
       40.8824,
       -73.88132,
       2.19,
       "Taco Bell",
       "Bronx",
+      "NY"
+    ],
+    [
+      "027030",
+      44.69667752083952,
+      -73.48421312819836,
+      2.28,
+      "Taco Bell",
+      "Plattsburgh",
       "NY"
     ]
   ],

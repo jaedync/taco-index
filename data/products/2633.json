@@ -13,19 +13,19 @@
   "peak_30d_pct": 42.1,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-03-30T00:40:06.997009+00:00",
-  "availability_pct": 45.0,
+  "availability_pct": 45.1,
   "price_stats": {
     "avg": 0.0,
     "min": 0.0,
     "max": 0.0,
     "median": 0.0,
     "std_dev": 0.0,
-    "store_count": 3501
+    "store_count": 3503
   },
   "histogram": [
     {
       "bucket": "$0.00",
-      "count": 3501
+      "count": 3503
     }
   ],
   "state_prices": [
@@ -67,7 +67,7 @@
     {
       "state": "SD",
       "avg_price": 0.0,
-      "store_count": 15
+      "store_count": 16
     },
     {
       "state": "SC",
@@ -147,7 +147,7 @@
     {
       "state": "MI",
       "avg_price": 0.0,
-      "store_count": 197
+      "store_count": 198
     },
     {
       "state": "MD",
@@ -157,7 +157,7 @@
     {
       "state": "MA",
       "avg_price": 0.0,
-      "store_count": 33
+      "store_count": 34
     },
     {
       "state": "KY",
@@ -222,7 +222,7 @@
     {
       "state": "CA",
       "avg_price": 0.0,
-      "store_count": 618
+      "store_count": 617
     },
     {
       "state": "AZ",
@@ -1152,6 +1152,7 @@
     "002749",
     "004721",
     "031457",
+    "032302",
     "031754",
     "023159",
     "003333",
@@ -1948,7 +1949,6 @@
     "024109",
     "031850",
     "032529",
-    "030939",
     "037573",
     "031884",
     "033302",
@@ -3822,9 +3822,25 @@
     "042956",
     "030410",
     "042143",
-    "043165"
+    "043165",
+    "033309",
+    "029254"
   ],
   "priciest_stores": [
+    {
+      "store_number": "029254",
+      "name": "Taco Bell",
+      "city": "Hadley",
+      "state": "MA",
+      "price": 0.0
+    },
+    {
+      "store_number": "033309",
+      "name": "Taco Bell",
+      "city": "Clarkston",
+      "state": "MI",
+      "price": 0.0
+    },
     {
       "store_number": "043165",
       "name": "Taco Bell",
@@ -3880,23 +3896,49 @@
       "city": "Spokane",
       "state": "WA",
       "price": 0.0
-    },
-    {
-      "store_number": "037718",
-      "name": "Taco Bell",
-      "city": "North Plains",
-      "state": "OR",
-      "price": 0.0
-    },
-    {
-      "store_number": "042870",
-      "name": "Taco Bell",
-      "city": "Edmore",
-      "state": "MI",
-      "price": 0.0
     }
   ],
   "price_changes": [
+    {
+      "store_number": "029254",
+      "store_name": "Taco Bell",
+      "city": "Hadley",
+      "state": "MA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.0,
+      "observed_at": "2026-12-09T22:57:47.772043+00:00"
+    },
+    {
+      "store_number": "030939",
+      "store_name": "Taco Bell",
+      "city": "Petaluma",
+      "state": "CA",
+      "change_type": "item_removed",
+      "old_price": 0.0,
+      "new_price": null,
+      "observed_at": "2026-12-09T22:57:41.423554+00:00"
+    },
+    {
+      "store_number": "032302",
+      "store_name": "Taco Bell",
+      "city": "Brookings",
+      "state": "SD",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.0,
+      "observed_at": "2026-12-09T22:56:52.493153+00:00"
+    },
+    {
+      "store_number": "033309",
+      "store_name": "Taco Bell",
+      "city": "Clarkston",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.0,
+      "observed_at": "2026-12-09T22:56:43.132368+00:00"
+    },
     {
       "store_number": "043165",
       "store_name": "Taco Bell",
@@ -17179,8 +17221,8 @@
     }
   ],
   "activity_summary": {
-    "added": 641,
-    "removed": 687,
+    "added": 644,
+    "removed": 688,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -24660,6 +24702,15 @@
       "CA"
     ],
     [
+      "032302",
+      44.3165094626829,
+      -96.76214107575599,
+      0.0,
+      "Taco Bell",
+      "Brookings",
+      "SD"
+    ],
+    [
       "031754",
       43.2121202,
       -77.4619971,
@@ -31821,15 +31872,6 @@
       0.0,
       "Taco Bell",
       "Fresno",
-      "CA"
-    ],
-    [
-      "030939",
-      38.23808321030727,
-      -122.6355636119842,
-      0.0,
-      "Taco Bell",
-      "Petaluma",
       "CA"
     ],
     [
@@ -48697,6 +48739,24 @@
       "Taco Bell",
       "Brigham City",
       "UT"
+    ],
+    [
+      "033309",
+      42.71648404100356,
+      -83.41300829315969,
+      0.0,
+      "Taco Bell",
+      "Clarkston",
+      "MI"
+    ],
+    [
+      "029254",
+      42.3582039105924,
+      -72.55150384095121,
+      0.0,
+      "Taco Bell",
+      "Hadley",
+      "MA"
     ]
   ],
   "retired_at": null,

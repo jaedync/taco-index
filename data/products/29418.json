@@ -14,16 +14,16 @@
   "is_meatless": false,
   "is_limited": true,
   "peak_30d_pct": 0.3,
-  "recent_price_change_pct": null,
+  "recent_price_change_pct": -0.0233,
   "first_seen_at": "2026-03-30T00:43:14.837235+00:00",
   "availability_pct": 0.0,
   "price_stats": {
-    "avg": 10.66,
+    "avg": 10.49,
     "min": 9.99,
     "max": 10.99,
-    "median": 10.99,
-    "std_dev": 0.58,
-    "store_count": 3
+    "median": 10.49,
+    "std_dev": 0.71,
+    "store_count": 2
   },
   "histogram": [
     {
@@ -32,7 +32,7 @@
     },
     {
       "bucket": "$10.99",
-      "count": 2
+      "count": 1
     }
   ],
   "state_prices": [],
@@ -64,26 +64,12 @@
       "city": "South Hill",
       "state": "VA",
       "price": 10.99
-    },
-    {
-      "store_number": "029412",
-      "name": "Taco Bell",
-      "city": "Durham",
-      "state": "NC",
-      "price": 10.99
     }
   ],
   "min_price_store_numbers": [
     "035717"
   ],
   "priciest_stores": [
-    {
-      "store_number": "029412",
-      "name": "Taco Bell",
-      "city": "Durham",
-      "state": "NC",
-      "price": 10.99
-    },
     {
       "store_number": "029401",
       "name": "Taco Bell / KFC",
@@ -100,6 +86,16 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "029412",
+      "store_name": "Taco Bell",
+      "city": "Durham",
+      "state": "NC",
+      "change_type": "item_removed",
+      "old_price": 10.99,
+      "new_price": null,
+      "observed_at": "2026-12-09T22:58:44.764873+00:00"
+    },
     {
       "store_number": "029483",
       "store_name": "Taco Bell",
@@ -2303,7 +2299,7 @@
   ],
   "activity_summary": {
     "added": 87,
-    "removed": 84,
+    "removed": 85,
     "price_changed": 49,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -2366,18 +2362,9 @@
       "Taco Bell / KFC",
       "South Hill",
       "VA"
-    ],
-    [
-      "029412",
-      35.919901991392784,
-      -78.95752345027176,
-      10.99,
-      "Taco Bell",
-      "Durham",
-      "NC"
     ]
   ],
   "retired_at": "2026-03-30T21:19:11.403388+00:00",
-  "last_seen_date": "2026-12-08",
+  "last_seen_date": "2026-12-09",
   "peak_availability_pct": 0.4
 }

@@ -19,7 +19,7 @@
   "price_stats": {
     "avg": 0.3,
     "min": 0.0,
-    "max": 1.0,
+    "max": 1.03,
     "median": 0.25,
     "std_dev": 0.23,
     "store_count": 7735
@@ -27,7 +27,7 @@
   "histogram": [
     {
       "bucket": "$0.00",
-      "count": 2092
+      "count": 2091
     },
     {
       "bucket": "$0.10",
@@ -107,7 +107,7 @@
     },
     {
       "bucket": "$0.60",
-      "count": 526
+      "count": 527
     },
     {
       "bucket": "$0.65",
@@ -155,10 +155,14 @@
     },
     {
       "bucket": "$0.99",
-      "count": 15
+      "count": 14
     },
     {
       "bucket": "$1.00",
+      "count": 1
+    },
+    {
+      "bucket": "$1.03",
       "count": 1
     }
   ],
@@ -225,8 +229,8 @@
     },
     {
       "state": "MD",
-      "avg_price": 0.39,
-      "store_count": 91
+      "avg_price": 0.4,
+      "store_count": 92
     },
     {
       "state": "FL",
@@ -411,7 +415,7 @@
     {
       "state": "ND",
       "avg_price": 0.0,
-      "store_count": 13
+      "store_count": 12
     }
   ],
   "nutrition": {
@@ -2100,7 +2104,6 @@
     "015277",
     "041343",
     "004881",
-    "037582",
     "036274",
     "036787",
     "030096",
@@ -2596,6 +2599,13 @@
   ],
   "priciest_stores": [
     {
+      "store_number": "027030",
+      "name": "Taco Bell",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "price": 1.03
+    },
+    {
       "store_number": "021096",
       "name": "Taco Bell",
       "city": "Yorktown Heights",
@@ -2631,13 +2641,6 @@
       "price": 0.99
     },
     {
-      "store_number": "027030",
-      "name": "Taco Bell",
-      "city": "Plattsburgh",
-      "state": "NY",
-      "price": 0.99
-    },
-    {
       "store_number": "030731",
       "name": "Taco Bell",
       "city": "Brooklyn",
@@ -2667,6 +2670,36 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "041741",
+      "store_name": "Taco Bell",
+      "city": "Odenton",
+      "state": "MD",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.6,
+      "observed_at": "2026-12-09T22:59:04.206917+00:00"
+    },
+    {
+      "store_number": "037582",
+      "store_name": "Taco Bell",
+      "city": "Dickinson",
+      "state": "ND",
+      "change_type": "item_removed",
+      "old_price": 0.0,
+      "new_price": null,
+      "observed_at": "2026-12-09T22:58:26.913937+00:00"
+    },
+    {
+      "store_number": "027030",
+      "store_name": "Taco Bell",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "change_type": "price_change",
+      "old_price": 0.99,
+      "new_price": 1.03,
+      "observed_at": "2026-12-09T22:57:46.020819+00:00"
+    },
     {
       "store_number": "043165",
       "store_name": "Taco Bell",
@@ -8169,9 +8202,9 @@
     }
   ],
   "activity_summary": {
-    "added": 234,
-    "removed": 121,
-    "price_changed": 195,
+    "added": 235,
+    "removed": 122,
+    "price_changed": 196,
     "since": "2026-03-31T00:00:00+00:00"
   },
   "calories_from_menu": 15,
@@ -22569,15 +22602,6 @@
       "Taco Bell",
       "Columbus",
       "OH"
-    ],
-    [
-      "037582",
-      46.90019126278829,
-      -102.78885573148727,
-      0.0,
-      "Taco Bell",
-      "Dickinson",
-      "ND"
     ],
     [
       "036274",
@@ -75455,6 +75479,15 @@
       "UT"
     ],
     [
+      "041741",
+      39.08344,
+      -76.69325,
+      0.6,
+      "Taco Bell",
+      "Odenton",
+      "MD"
+    ],
+    [
       "035849",
       35.28099848891901,
       -119.03144615249516,
@@ -77741,15 +77774,6 @@
       "NY"
     ],
     [
-      "027030",
-      44.69667752083952,
-      -73.48421312819836,
-      0.99,
-      "Taco Bell",
-      "Plattsburgh",
-      "NY"
-    ],
-    [
       "032879",
       40.81773169456624,
       -73.9232563184228,
@@ -77792,6 +77816,15 @@
       1.0,
       "Taco Bell",
       "Yorktown Heights",
+      "NY"
+    ],
+    [
+      "027030",
+      44.69667752083952,
+      -73.48421312819836,
+      1.03,
+      "Taco Bell",
+      "Plattsburgh",
       "NY"
     ]
   ],

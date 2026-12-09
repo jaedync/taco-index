@@ -12,22 +12,22 @@
   "is_vegetarian": false,
   "is_meatless": false,
   "is_limited": false,
-  "peak_30d_pct": 6.5,
+  "peak_30d_pct": 6.1,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-10-15T20:33:01.800172+00:00",
-  "availability_pct": 0.1,
+  "availability_pct": 0.2,
   "price_stats": {
     "avg": 3.49,
     "min": 3.49,
     "max": 3.49,
     "median": 3.49,
     "std_dev": 0.0,
-    "store_count": 11
+    "store_count": 12
   },
   "histogram": [
     {
       "bucket": "$3.49",
-      "count": 11
+      "count": 12
     }
   ],
   "state_prices": [],
@@ -128,9 +128,17 @@
     "003187",
     "036145",
     "009538",
-    "026046"
+    "026046",
+    "032078"
   ],
   "priciest_stores": [
+    {
+      "store_number": "032078",
+      "name": "Taco Bell",
+      "city": "Port Wentworth",
+      "state": "GA",
+      "price": 3.49
+    },
     {
       "store_number": "026046",
       "name": "Taco Bell",
@@ -193,16 +201,19 @@
       "city": "Rincon",
       "state": "GA",
       "price": 3.49
-    },
-    {
-      "store_number": "039791",
-      "name": "Taco Bell",
-      "city": "San Fernando",
-      "state": "CA",
-      "price": 3.49
     }
   ],
   "price_changes": [
+    {
+      "store_number": "032078",
+      "store_name": "Taco Bell",
+      "city": "Port Wentworth",
+      "state": "GA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.49,
+      "observed_at": "2026-12-09T22:57:06.315461+00:00"
+    },
     {
       "store_number": "003897",
       "store_name": "Taco Bell",
@@ -42175,7 +42186,7 @@
     }
   ],
   "activity_summary": {
-    "added": 2104,
+    "added": 2105,
     "removed": 2093,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -42283,6 +42294,15 @@
       "Taco Bell",
       "Artesia",
       "CA"
+    ],
+    [
+      "032078",
+      32.19604107906322,
+      -81.19757740244677,
+      3.49,
+      "Taco Bell",
+      "Port Wentworth",
+      "GA"
     ]
   ],
   "retired_at": null,

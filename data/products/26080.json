@@ -24,19 +24,19 @@
     "max": 7.0,
     "median": 7.0,
     "std_dev": 0.0,
-    "store_count": 24
+    "store_count": 25
   },
   "histogram": [
     {
       "bucket": "$7.00",
-      "count": 24
+      "count": 25
     }
   ],
   "state_prices": [
     {
       "state": "OK",
       "avg_price": 7.0,
-      "store_count": 24
+      "store_count": 25
     }
   ],
   "nutrition": {
@@ -141,6 +141,7 @@
     "030392",
     "030382",
     "039138",
+    "028361",
     "033292",
     "030379",
     "031461",
@@ -216,14 +217,24 @@
       "price": 7.0
     },
     {
-      "store_number": "039138",
+      "store_number": "028361",
       "name": "Taco Bell",
-      "city": "Anadarko",
+      "city": "Elk City",
       "state": "OK",
       "price": 7.0
     }
   ],
   "price_changes": [
+    {
+      "store_number": "028361",
+      "store_name": "Taco Bell",
+      "city": "Elk City",
+      "state": "OK",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 7.0,
+      "observed_at": "2026-12-09T22:58:44.386009+00:00"
+    },
     {
       "store_number": "033292",
       "store_name": "Taco Bell",
@@ -1216,12 +1227,12 @@
     }
   ],
   "activity_summary": {
-    "added": 58,
+    "added": 59,
     "removed": 41,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
-  "calories_from_menu": 920,
+  "calories_from_menu": 0,
   "calories_min": 920,
   "calories_max": 1200,
   "combo_groups": [
@@ -1390,6 +1401,15 @@
       7.0,
       "Taco Bell",
       "Anadarko",
+      "OK"
+    ],
+    [
+      "028361",
+      35.411995466212105,
+      -99.41793618921909,
+      7.0,
+      "Taco Bell",
+      "Elk City",
       "OK"
     ],
     [

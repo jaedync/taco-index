@@ -14,14 +14,14 @@
   "peak_30d_pct": 0.4,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-09-17T21:51:02.939004+00:00",
-  "availability_pct": 0.4,
+  "availability_pct": 0.3,
   "price_stats": {
     "avg": 2.08,
     "min": 1.89,
     "max": 2.79,
     "median": 1.99,
-    "std_dev": 0.19,
-    "store_count": 32
+    "std_dev": 0.2,
+    "store_count": 25
   },
   "histogram": [
     {
@@ -30,15 +30,15 @@
     },
     {
       "bucket": "$1.99",
-      "count": 22
+      "count": 17
     },
     {
       "bucket": "$2.19",
-      "count": 5
+      "count": 4
     },
     {
       "bucket": "$2.39",
-      "count": 3
+      "count": 2
     },
     {
       "bucket": "$2.79",
@@ -48,8 +48,8 @@
   "state_prices": [
     {
       "state": "MI",
-      "avg_price": 2.06,
-      "store_count": 31
+      "avg_price": 2.05,
+      "store_count": 24
     }
   ],
   "nutrition": null,
@@ -97,13 +97,6 @@
       "price": 1.99
     },
     {
-      "store_number": "034923",
-      "name": "Taco Bell",
-      "city": "Davison",
-      "state": "MI",
-      "price": 1.99
-    },
-    {
       "store_number": "036013",
       "name": "Taco Bell",
       "city": "Midland",
@@ -121,6 +114,13 @@
       "store_number": "038843",
       "name": "Taco Bell",
       "city": "Vassar",
+      "state": "MI",
+      "price": 1.99
+    },
+    {
+      "store_number": "039123",
+      "name": "Taco Bell",
+      "city": "Flint",
       "state": "MI",
       "price": 1.99
     }
@@ -149,20 +149,6 @@
       "city": "Bay City",
       "state": "MI",
       "price": 2.39
-    },
-    {
-      "store_number": "020292",
-      "name": "Taco Bell",
-      "city": "Flint",
-      "state": "MI",
-      "price": 2.39
-    },
-    {
-      "store_number": "003192",
-      "name": "Taco Bell",
-      "city": "Davison",
-      "state": "MI",
-      "price": 2.19
     },
     {
       "store_number": "021032",
@@ -198,9 +184,93 @@
       "city": "Grand Blanc",
       "state": "MI",
       "price": 1.99
+    },
+    {
+      "store_number": "034020",
+      "name": "Taco Bell",
+      "city": "Linden",
+      "state": "MI",
+      "price": 1.99
+    },
+    {
+      "store_number": "042652",
+      "name": "Taco Bell",
+      "city": "Mount Pleasant",
+      "state": "MI",
+      "price": 1.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "003192",
+      "store_name": "Taco Bell",
+      "city": "Davison",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 2.19,
+      "new_price": null,
+      "observed_at": "2026-12-09T22:58:42.581731+00:00"
+    },
+    {
+      "store_number": "002780",
+      "store_name": "Taco Bell",
+      "city": "Burton",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 1.99,
+      "new_price": null,
+      "observed_at": "2026-12-09T22:58:41.566281+00:00"
+    },
+    {
+      "store_number": "029864",
+      "store_name": "Taco Bell",
+      "city": "Freeland",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 1.99,
+      "new_price": null,
+      "observed_at": "2026-12-09T22:58:33.346795+00:00"
+    },
+    {
+      "store_number": "033302",
+      "store_name": "Taco Bell",
+      "city": "Burton",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 1.99,
+      "new_price": null,
+      "observed_at": "2026-12-09T22:57:41.276683+00:00"
+    },
+    {
+      "store_number": "003386",
+      "store_name": "Taco Bell",
+      "city": "Clio",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 1.99,
+      "new_price": null,
+      "observed_at": "2026-12-09T22:57:37.937545+00:00"
+    },
+    {
+      "store_number": "020292",
+      "store_name": "Taco Bell",
+      "city": "Flint",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 2.39,
+      "new_price": null,
+      "observed_at": "2026-12-09T22:57:31.623667+00:00"
+    },
+    {
+      "store_number": "034923",
+      "store_name": "Taco Bell",
+      "city": "Davison",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 1.99,
+      "new_price": null,
+      "observed_at": "2026-12-09T22:56:04.381315+00:00"
+    },
     {
       "store_number": "001288",
       "store_name": "Taco Bell",
@@ -1894,7 +1964,7 @@
   ],
   "activity_summary": {
     "added": 101,
-    "removed": 68,
+    "removed": 75,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -1958,15 +2028,6 @@
       "MI"
     ],
     [
-      "034923",
-      43.01229017863664,
-      -83.55615991668844,
-      1.99,
-      "Taco Bell",
-      "Davison",
-      "MI"
-    ],
-    [
       "036013",
       43.66408092848554,
       -84.24677869075664,
@@ -2012,15 +2073,6 @@
       "MI"
     ],
     [
-      "003386",
-      43.17695944035133,
-      -83.76686006784439,
-      1.99,
-      "Taco Bell",
-      "Clio",
-      "MI"
-    ],
-    [
       "033318",
       42.96431496278244,
       -83.8102031165676,
@@ -2039,15 +2091,6 @@
       "MI"
     ],
     [
-      "033302",
-      43.03346388268723,
-      -83.63298811023924,
-      1.99,
-      "Taco Bell",
-      "Burton",
-      "MI"
-    ],
-    [
       "033306",
       43.0025989132295,
       -83.73376190503772,
@@ -2063,24 +2106,6 @@
       1.99,
       "Taco Bell",
       "Flint",
-      "MI"
-    ],
-    [
-      "029864",
-      43.52402877447658,
-      -84.12308156490326,
-      1.99,
-      "Taco Bell",
-      "Freeland",
-      "MI"
-    ],
-    [
-      "002780",
-      43.02412168648309,
-      -83.5948446393013,
-      1.99,
-      "Taco Bell",
-      "Burton",
       "MI"
     ],
     [
@@ -2147,24 +2172,6 @@
       "MI"
     ],
     [
-      "003192",
-      43.015628753383794,
-      -83.51706017555443,
-      2.19,
-      "Taco Bell",
-      "Davison",
-      "MI"
-    ],
-    [
-      "020292",
-      42.978966183555215,
-      -83.69260767105516,
-      2.39,
-      "Taco Bell",
-      "Flint",
-      "MI"
-    ],
-    [
       "031824",
       43.59285788522184,
       -83.88822938773149,
@@ -2193,7 +2200,7 @@
     ]
   ],
   "retired_at": "2026-09-18T21:22:43.140768+00:00",
-  "last_seen_date": "2026-12-08",
+  "last_seen_date": "2026-12-09",
   "peak_availability_pct": 0.6,
   "drink_sizes": [
     {

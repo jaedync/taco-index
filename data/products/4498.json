@@ -10,7 +10,7 @@
   "is_vegetarian": false,
   "is_meatless": false,
   "is_limited": false,
-  "peak_30d_pct": 26.2,
+  "peak_30d_pct": 25.9,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-10-15T20:33:01.800172+00:00",
   "availability_pct": 1.4,
@@ -20,12 +20,12 @@
     "max": 2.29,
     "median": 0.99,
     "std_dev": 0.12,
-    "store_count": 111
+    "store_count": 112
   },
   "histogram": [
     {
       "bucket": "$0.99",
-      "count": 110
+      "count": 111
     },
     {
       "bucket": "$2.29",
@@ -56,7 +56,7 @@
     {
       "state": "CA",
       "avg_price": 0.99,
-      "store_count": 14
+      "store_count": 15
     }
   ],
   "nutrition": {
@@ -168,7 +168,6 @@
     "041233",
     "042887",
     "037837",
-    "032328",
     "042134",
     "039051",
     "016224",
@@ -181,7 +180,6 @@
     "023160",
     "027494",
     "033582",
-    "034708",
     "042081",
     "030969",
     "029834",
@@ -234,7 +232,6 @@
     "042942",
     "033635",
     "040963",
-    "040463",
     "039918",
     "031434",
     "042266",
@@ -255,7 +252,11 @@
     "038934",
     "029494",
     "041794",
-    "034826"
+    "034826",
+    "035323",
+    "039684",
+    "031327",
+    "034215"
   ],
   "priciest_stores": [
     {
@@ -264,6 +265,34 @@
       "city": "New York",
       "state": "NY",
       "price": 2.29
+    },
+    {
+      "store_number": "034215",
+      "name": "Taco Bell",
+      "city": "Turlock",
+      "state": "CA",
+      "price": 0.99
+    },
+    {
+      "store_number": "031327",
+      "name": "Taco Bell",
+      "city": "Fife",
+      "state": "WA",
+      "price": 0.99
+    },
+    {
+      "store_number": "039684",
+      "name": "Taco Bell",
+      "city": "Springdale",
+      "state": "AR",
+      "price": 0.99
+    },
+    {
+      "store_number": "035323",
+      "name": "Taco Bell",
+      "city": "Elburn",
+      "state": "IL",
+      "price": 0.99
     },
     {
       "store_number": "034826",
@@ -299,37 +328,79 @@
       "city": "Stevens Point",
       "state": "WI",
       "price": 0.99
-    },
-    {
-      "store_number": "034429",
-      "name": "Taco Bell",
-      "city": "Nashville",
-      "state": "TN",
-      "price": 0.99
-    },
-    {
-      "store_number": "042609",
-      "name": "Taco Bell",
-      "city": "Odessa",
-      "state": "TX",
-      "price": 0.99
-    },
-    {
-      "store_number": "040389",
-      "name": "Taco Bell",
-      "city": "Goshen",
-      "state": "IN",
-      "price": 0.99
-    },
-    {
-      "store_number": "002633",
-      "name": "Taco Bell",
-      "city": "Fort Worth",
-      "state": "TX",
-      "price": 0.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "034708",
+      "store_name": "Taco Bell",
+      "city": "Vancouver",
+      "state": "WA",
+      "change_type": "item_removed",
+      "old_price": 0.99,
+      "new_price": null,
+      "observed_at": "2026-12-09T22:59:02.162601+00:00"
+    },
+    {
+      "store_number": "034215",
+      "store_name": "Taco Bell",
+      "city": "Turlock",
+      "state": "CA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.99,
+      "observed_at": "2026-12-09T22:57:46.049072+00:00"
+    },
+    {
+      "store_number": "031327",
+      "store_name": "Taco Bell",
+      "city": "Fife",
+      "state": "WA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.99,
+      "observed_at": "2026-12-09T22:57:27.725820+00:00"
+    },
+    {
+      "store_number": "032328",
+      "store_name": "Taco Bell",
+      "city": "Memphis",
+      "state": "TN",
+      "change_type": "item_removed",
+      "old_price": 0.99,
+      "new_price": null,
+      "observed_at": "2026-12-09T22:57:26.489077+00:00"
+    },
+    {
+      "store_number": "039684",
+      "store_name": "Taco Bell",
+      "city": "Springdale",
+      "state": "AR",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.99,
+      "observed_at": "2026-12-09T22:56:26.415196+00:00"
+    },
+    {
+      "store_number": "035323",
+      "store_name": "Taco Bell",
+      "city": "Elburn",
+      "state": "IL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.99,
+      "observed_at": "2026-12-09T22:56:02.509994+00:00"
+    },
+    {
+      "store_number": "040463",
+      "store_name": "Taco Bell",
+      "city": "Trenton",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 0.99,
+      "new_price": null,
+      "observed_at": "2026-12-09T22:55:28.974300+00:00"
+    },
     {
       "store_number": "040504",
       "store_name": "Taco Bell",
@@ -53952,8 +54023,8 @@
     }
   ],
   "activity_summary": {
-    "added": 2737,
-    "removed": 2625,
+    "added": 2741,
+    "removed": 2628,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -54161,15 +54232,6 @@
       "PA"
     ],
     [
-      "032328",
-      35.0622858873671,
-      -89.88636277151272,
-      0.99,
-      "Taco Bell",
-      "Memphis",
-      "TN"
-    ],
-    [
       "042134",
       30.4188928735492,
       -86.65260408820359,
@@ -54276,15 +54338,6 @@
       "Taco Bell",
       "Parsons",
       "KS"
-    ],
-    [
-      "034708",
-      45.68464910517399,
-      -122.60184063463842,
-      0.99,
-      "Taco Bell",
-      "Vancouver",
-      "WA"
     ],
     [
       "042081",
@@ -54755,15 +54808,6 @@
       "NC"
     ],
     [
-      "040463",
-      42.12725380858466,
-      -83.20273352527417,
-      0.99,
-      "Taco Bell",
-      "Trenton",
-      "MI"
-    ],
-    [
       "039918",
       32.00469835086927,
       -81.11383080482483,
@@ -54951,6 +54995,42 @@
       "Taco Bell",
       "Oswego",
       "NY"
+    ],
+    [
+      "035323",
+      41.90436672338177,
+      -88.47159777716452,
+      0.99,
+      "Taco Bell",
+      "Elburn",
+      "IL"
+    ],
+    [
+      "039684",
+      36.19286097283382,
+      -94.17625887336578,
+      0.99,
+      "Taco Bell",
+      "Springdale",
+      "AR"
+    ],
+    [
+      "031327",
+      47.24275914362729,
+      -122.36008733510971,
+      0.99,
+      "Taco Bell",
+      "Fife",
+      "WA"
+    ],
+    [
+      "034215",
+      37.5258368237468,
+      -120.88136939099059,
+      0.99,
+      "Taco Bell",
+      "Turlock",
+      "CA"
     ],
     [
       "042304",

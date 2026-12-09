@@ -19,10 +19,10 @@
   "price_stats": {
     "avg": 0.6,
     "min": 0.2,
-    "max": 1.1,
+    "max": 1.13,
     "median": 0.6,
     "std_dev": 0.16,
-    "store_count": 7521
+    "store_count": 7523
   },
   "histogram": [
     {
@@ -35,7 +35,7 @@
     },
     {
       "bucket": "$0.30",
-      "count": 479
+      "count": 480
     },
     {
       "bucket": "$0.35",
@@ -99,7 +99,7 @@
     },
     {
       "bucket": "$0.75",
-      "count": 560
+      "count": 561
     },
     {
       "bucket": "$0.79",
@@ -150,12 +150,12 @@
       "count": 6
     },
     {
-      "bucket": "$1.09",
-      "count": 1
-    },
-    {
       "bucket": "$1.10",
       "count": 2
+    },
+    {
+      "bucket": "$1.13",
+      "count": 1
     }
   ],
   "state_prices": [
@@ -192,7 +192,7 @@
     {
       "state": "MD",
       "avg_price": 0.71,
-      "store_count": 87
+      "store_count": 88
     },
     {
       "state": "DE",
@@ -312,7 +312,7 @@
     {
       "state": "SC",
       "avg_price": 0.57,
-      "store_count": 110
+      "store_count": 111
     },
     {
       "state": "WI",
@@ -504,6 +504,13 @@
   ],
   "priciest_stores": [
     {
+      "store_number": "027030",
+      "name": "Taco Bell",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "price": 1.13
+    },
+    {
       "store_number": "015851",
       "name": "Taco Bell",
       "city": "Weed",
@@ -516,13 +523,6 @@
       "city": "Susanville",
       "state": "CA",
       "price": 1.1
-    },
-    {
-      "store_number": "027030",
-      "name": "Taco Bell",
-      "city": "Plattsburgh",
-      "state": "NY",
-      "price": 1.09
     },
     {
       "store_number": "039949",
@@ -575,6 +575,36 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "041741",
+      "store_name": "Taco Bell",
+      "city": "Odenton",
+      "state": "MD",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.75,
+      "observed_at": "2026-12-09T22:59:04.206917+00:00"
+    },
+    {
+      "store_number": "027030",
+      "store_name": "Taco Bell",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "change_type": "price_change",
+      "old_price": 1.09,
+      "new_price": 1.13,
+      "observed_at": "2026-12-09T22:57:46.020819+00:00"
+    },
+    {
+      "store_number": "004186",
+      "store_name": "Taco Bell",
+      "city": "North Charleston",
+      "state": "SC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.3,
+      "observed_at": "2026-12-09T22:56:57.493797+00:00"
+    },
     {
       "store_number": "043165",
       "store_name": "Taco Bell",
@@ -27977,9 +28007,9 @@
     }
   ],
   "activity_summary": {
-    "added": 1255,
+    "added": 1257,
     "removed": 1207,
-    "price_changed": 278,
+    "price_changed": 279,
     "since": "2026-03-31T00:00:00+00:00"
   },
   "calories_from_menu": 200,
@@ -29156,6 +29186,15 @@
       "Taco Bell",
       "Eden Prairie",
       "MN"
+    ],
+    [
+      "004186",
+      32.91534624709771,
+      -80.1086980551645,
+      0.3,
+      "Taco Bell",
+      "North Charleston",
+      "SC"
     ],
     [
       "041192",
@@ -84490,6 +84529,15 @@
       "UT"
     ],
     [
+      "041741",
+      39.08344,
+      -76.69325,
+      0.75,
+      "Taco Bell",
+      "Odenton",
+      "MD"
+    ],
+    [
       "040567",
       40.543093502016724,
       -74.17403694939259,
@@ -95650,15 +95698,6 @@
       "NY"
     ],
     [
-      "027030",
-      44.69667752083952,
-      -73.48421312819836,
-      1.09,
-      "Taco Bell",
-      "Plattsburgh",
-      "NY"
-    ],
-    [
       "003991",
       40.405731305744325,
       -120.6333485870065,
@@ -95675,6 +95714,15 @@
       "Taco Bell",
       "Weed",
       "CA"
+    ],
+    [
+      "027030",
+      44.69667752083952,
+      -73.48421312819836,
+      1.13,
+      "Taco Bell",
+      "Plattsburgh",
+      "NY"
     ]
   ],
   "retired_at": null,

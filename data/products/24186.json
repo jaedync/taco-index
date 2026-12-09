@@ -12,28 +12,34 @@
   "is_meatless": false,
   "is_limited": false,
   "peak_30d_pct": 0.1,
-  "recent_price_change_pct": 0.0471,
+  "recent_price_change_pct": 0.0412,
   "first_seen_at": "2026-11-12T22:20:55.603295+00:00",
   "availability_pct": 0.1,
   "price_stats": {
-    "avg": 9.42,
+    "avg": 9.37,
     "min": 9.0,
     "max": 9.99,
     "median": 9.0,
-    "std_dev": 0.53,
-    "store_count": 7
+    "std_dev": 0.51,
+    "store_count": 8
   },
   "histogram": [
     {
       "bucket": "$9.00",
-      "count": 4
+      "count": 5
     },
     {
       "bucket": "$9.99",
       "count": 3
     }
   ],
-  "state_prices": [],
+  "state_prices": [
+    {
+      "state": "MN",
+      "avg_price": 9.0,
+      "store_count": 5
+    }
+  ],
   "nutrition": {
     "calories": 183.0992,
     "total_fat_g": 8.3175,
@@ -78,6 +84,13 @@
       "price": 9.0
     },
     {
+      "store_number": "030499",
+      "name": "Taco Bell",
+      "city": "Willmar",
+      "state": "MN",
+      "price": 9.0
+    },
+    {
       "store_number": "034439",
       "name": "Taco Bell",
       "city": "Hopkinsville",
@@ -103,7 +116,8 @@
     "016822",
     "041269",
     "036439",
-    "019622"
+    "019622",
+    "030499"
   ],
   "priciest_stores": [
     {
@@ -126,6 +140,13 @@
       "city": "Hopkinsville",
       "state": "KY",
       "price": 9.99
+    },
+    {
+      "store_number": "030499",
+      "name": "Taco Bell",
+      "city": "Willmar",
+      "state": "MN",
+      "price": 9.0
     },
     {
       "store_number": "019622",
@@ -157,6 +178,16 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "030499",
+      "store_name": "Taco Bell",
+      "city": "Willmar",
+      "state": "MN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 9.0,
+      "observed_at": "2026-12-09T22:58:15.110551+00:00"
+    },
     {
       "store_number": "041269",
       "store_name": "Taco Bell",
@@ -289,7 +320,7 @@
     }
   ],
   "activity_summary": {
-    "added": 10,
+    "added": 11,
     "removed": 3,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -364,6 +395,15 @@
       9.0,
       "Taco Bell",
       "Brooklyn Park",
+      "MN"
+    ],
+    [
+      "030499",
+      45.09886088468268,
+      -95.03916128422134,
+      9.0,
+      "Taco Bell",
+      "Willmar",
       "MN"
     ],
     [
