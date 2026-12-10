@@ -18,11 +18,11 @@
   "first_seen_at": "2026-03-30T00:43:49.567170+00:00",
   "availability_pct": 0.4,
   "price_stats": {
-    "avg": 3.62,
+    "avg": 3.63,
     "min": 3.19,
     "max": 4.99,
     "median": 3.59,
-    "std_dev": 0.37,
+    "std_dev": 0.38,
     "store_count": 28
   },
   "histogram": [
@@ -44,7 +44,7 @@
     },
     {
       "bucket": "$3.59",
-      "count": 5
+      "count": 4
     },
     {
       "bucket": "$3.69",
@@ -52,7 +52,7 @@
     },
     {
       "bucket": "$3.89",
-      "count": 9
+      "count": 10
     },
     {
       "bucket": "$4.99",
@@ -62,8 +62,8 @@
   "state_prices": [
     {
       "state": "NC",
-      "avg_price": 3.84,
-      "store_count": 8
+      "avg_price": 3.85,
+      "store_count": 9
     }
   ],
   "nutrition": {
@@ -201,6 +201,13 @@
       "price": 3.89
     },
     {
+      "store_number": "029406",
+      "name": "Taco Bell",
+      "city": "Durham",
+      "state": "NC",
+      "price": 3.89
+    },
+    {
       "store_number": "041398",
       "name": "Taco Bell",
       "city": "Oxford",
@@ -220,16 +227,29 @@
       "city": "South Hill",
       "state": "VA",
       "price": 3.89
-    },
-    {
-      "store_number": "029536",
-      "name": "Taco Bell / KFC",
-      "city": "Miami",
-      "state": "FL",
-      "price": 3.89
     }
   ],
   "price_changes": [
+    {
+      "store_number": "031389",
+      "store_name": "Taco Bell / KFC",
+      "city": "Locust Grove",
+      "state": "GA",
+      "change_type": "item_removed",
+      "old_price": 3.59,
+      "new_price": null,
+      "observed_at": "2026-12-10T22:03:21.858892+00:00"
+    },
+    {
+      "store_number": "029406",
+      "store_name": "Taco Bell",
+      "city": "Durham",
+      "state": "NC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.89,
+      "observed_at": "2026-12-10T22:03:14.014931+00:00"
+    },
     {
       "store_number": "029483",
       "store_name": "Taco Bell",
@@ -1232,8 +1252,8 @@
     }
   ],
   "activity_summary": {
-    "added": 60,
-    "removed": 31,
+    "added": 61,
+    "removed": 32,
     "price_changed": 9,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -1391,15 +1411,6 @@
       "NM"
     ],
     [
-      "031389",
-      33.352032936024656,
-      -84.120770439522,
-      3.59,
-      "Taco Bell / KFC",
-      "Locust Grove",
-      "GA"
-    ],
-    [
       "017415",
       35.00966699999999,
       -106.06256782209016,
@@ -1451,6 +1462,15 @@
       3.89,
       "Taco Bell",
       "Oxford",
+      "NC"
+    ],
+    [
+      "029406",
+      36.022485677062306,
+      -78.95267031623126,
+      3.89,
+      "Taco Bell",
+      "Durham",
       "NC"
     ],
     [
@@ -1509,6 +1529,6 @@
     ]
   ],
   "retired_at": "2026-03-30T21:19:11.403388+00:00",
-  "last_seen_date": "2026-12-09",
+  "last_seen_date": "2026-12-10",
   "peak_availability_pct": 0.3
 }

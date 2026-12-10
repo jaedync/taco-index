@@ -20,12 +20,12 @@
     "max": 0.49,
     "median": 0.49,
     "std_dev": 0.0,
-    "store_count": 261
+    "store_count": 263
   },
   "histogram": [
     {
       "bucket": "$0.49",
-      "count": 261
+      "count": 263
     }
   ],
   "state_prices": [
@@ -42,17 +42,17 @@
     {
       "state": "TN",
       "avg_price": 0.49,
-      "store_count": 57
+      "store_count": 58
+    },
+    {
+      "state": "MN",
+      "avg_price": 0.49,
+      "store_count": 50
     },
     {
       "state": "KY",
       "avg_price": 0.49,
       "store_count": 6
-    },
-    {
-      "state": "MN",
-      "avg_price": 0.49,
-      "store_count": 49
     }
   ],
   "nutrition": {
@@ -289,6 +289,7 @@
     "040569",
     "041269",
     "040891",
+    "041989",
     "032624",
     "041832",
     "034911",
@@ -402,9 +403,17 @@
     "037830",
     "034353",
     "002365",
-    "001398"
+    "001398",
+    "034360"
   ],
   "priciest_stores": [
+    {
+      "store_number": "034360",
+      "name": "Taco Bell",
+      "city": "Lebanon",
+      "state": "TN",
+      "price": 0.49
+    },
     {
       "store_number": "001398",
       "name": "Taco Bell",
@@ -467,16 +476,29 @@
       "city": "Lakeville",
       "state": "MN",
       "price": 0.49
-    },
-    {
-      "store_number": "039122",
-      "name": "Taco Bell",
-      "city": "Oak Grove",
-      "state": "KY",
-      "price": 0.49
     }
   ],
   "price_changes": [
+    {
+      "store_number": "034360",
+      "store_name": "Taco Bell",
+      "city": "Lebanon",
+      "state": "TN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.49,
+      "observed_at": "2026-12-10T22:02:10.978266+00:00"
+    },
+    {
+      "store_number": "041989",
+      "store_name": "Taco Bell",
+      "city": "North Saint Paul",
+      "state": "MN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.49,
+      "observed_at": "2026-12-10T21:59:41.025714+00:00"
+    },
     {
       "store_number": "041989",
       "store_name": "Taco Bell",
@@ -3469,7 +3491,7 @@
     }
   ],
   "activity_summary": {
-    "added": 280,
+    "added": 282,
     "removed": 19,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -4803,6 +4825,15 @@
       "MN"
     ],
     [
+      "041989",
+      45.013622308643356,
+      -93.00643226309424,
+      0.49,
+      "Taco Bell",
+      "North Saint Paul",
+      "MN"
+    ],
+    [
       "032624",
       36.31934571730939,
       -86.8663104522365,
@@ -5827,6 +5858,15 @@
       "Taco Bell",
       "Saint Paul",
       "MN"
+    ],
+    [
+      "034360",
+      36.18399148877603,
+      -86.29749468998403,
+      0.49,
+      "Taco Bell",
+      "Lebanon",
+      "TN"
     ]
   ],
   "retired_at": null,

@@ -14,24 +14,20 @@
   "is_meatless": false,
   "is_limited": true,
   "peak_30d_pct": 0.3,
-  "recent_price_change_pct": -0.0233,
+  "recent_price_change_pct": -0.0698,
   "first_seen_at": "2026-03-30T00:43:14.837235+00:00",
   "availability_pct": 0.0,
   "price_stats": {
-    "avg": 10.49,
+    "avg": 9.99,
     "min": 9.99,
-    "max": 10.99,
-    "median": 10.49,
-    "std_dev": 0.71,
-    "store_count": 2
+    "max": 9.99,
+    "median": 9.99,
+    "std_dev": 0.0,
+    "store_count": 1
   },
   "histogram": [
     {
       "bucket": "$9.99",
-      "count": 1
-    },
-    {
-      "bucket": "$10.99",
       "count": 1
     }
   ],
@@ -57,26 +53,12 @@
       "city": "Cypress",
       "state": "TX",
       "price": 9.99
-    },
-    {
-      "store_number": "029401",
-      "name": "Taco Bell / KFC",
-      "city": "South Hill",
-      "state": "VA",
-      "price": 10.99
     }
   ],
   "min_price_store_numbers": [
     "035717"
   ],
   "priciest_stores": [
-    {
-      "store_number": "029401",
-      "name": "Taco Bell / KFC",
-      "city": "South Hill",
-      "state": "VA",
-      "price": 10.99
-    },
     {
       "store_number": "035717",
       "name": "Taco Bell / KFC",
@@ -86,6 +68,16 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "029401",
+      "store_name": "Taco Bell / KFC",
+      "city": "South Hill",
+      "state": "VA",
+      "change_type": "item_removed",
+      "old_price": 10.99,
+      "new_price": null,
+      "observed_at": "2026-12-10T22:02:40.573821+00:00"
+    },
     {
       "store_number": "029412",
       "store_name": "Taco Bell",
@@ -2299,7 +2291,7 @@
   ],
   "activity_summary": {
     "added": 87,
-    "removed": 85,
+    "removed": 86,
     "price_changed": 49,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -2353,18 +2345,9 @@
       "Taco Bell / KFC",
       "Cypress",
       "TX"
-    ],
-    [
-      "029401",
-      36.72095995536841,
-      -78.11828226665455,
-      10.99,
-      "Taco Bell / KFC",
-      "South Hill",
-      "VA"
     ]
   ],
   "retired_at": "2026-03-30T21:19:11.403388+00:00",
-  "last_seen_date": "2026-12-09",
+  "last_seen_date": "2026-12-10",
   "peak_availability_pct": 0.4
 }

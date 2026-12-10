@@ -22,12 +22,12 @@
     "max": 2.79,
     "median": 2.79,
     "std_dev": 0.0,
-    "store_count": 2
+    "store_count": 1
   },
   "histogram": [
     {
       "bucket": "$2.79",
-      "count": 2
+      "count": 1
     }
   ],
   "state_prices": [],
@@ -52,27 +52,12 @@
       "city": "Houston",
       "state": "TX",
       "price": 2.79
-    },
-    {
-      "store_number": "009485",
-      "name": "Taco Bell",
-      "city": "Houston",
-      "state": "TX",
-      "price": 2.79
     }
   ],
   "min_price_store_numbers": [
-    "005169",
-    "009485"
+    "005169"
   ],
   "priciest_stores": [
-    {
-      "store_number": "009485",
-      "name": "Taco Bell",
-      "city": "Houston",
-      "state": "TX",
-      "price": 2.79
-    },
     {
       "store_number": "005169",
       "name": "Taco Bell",
@@ -82,6 +67,16 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "009485",
+      "store_name": "Taco Bell",
+      "city": "Houston",
+      "state": "TX",
+      "change_type": "item_removed",
+      "old_price": 2.79,
+      "new_price": null,
+      "observed_at": "2026-12-10T22:02:09.785872+00:00"
+    },
     {
       "store_number": "035736",
       "store_name": "Taco Bell",
@@ -645,7 +640,7 @@
   ],
   "activity_summary": {
     "added": 29,
-    "removed": 27,
+    "removed": 28,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -658,15 +653,6 @@
       "005169",
       29.994786351658092,
       -95.48507988452911,
-      2.79,
-      "Taco Bell",
-      "Houston",
-      "TX"
-    ],
-    [
-      "009485",
-      29.886782637649915,
-      -95.64334856895925,
       2.79,
       "Taco Bell",
       "Houston",

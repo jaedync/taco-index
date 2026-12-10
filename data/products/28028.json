@@ -22,12 +22,12 @@
     "max": 2.29,
     "median": 2.29,
     "std_dev": 0.0,
-    "store_count": 286
+    "store_count": 287
   },
   "histogram": [
     {
       "bucket": "$2.29",
-      "count": 286
+      "count": 287
     }
   ],
   "state_prices": [
@@ -39,7 +39,7 @@
     {
       "state": "TN",
       "avg_price": 2.29,
-      "store_count": 59
+      "store_count": 60
     },
     {
       "state": "KY",
@@ -252,7 +252,6 @@
     "020488",
     "034586",
     "032187",
-    "034583",
     "029912",
     "029887",
     "018558",
@@ -384,6 +383,7 @@
     "002886",
     "034426",
     "003566",
+    "027806",
     "020950",
     "015281",
     "016400",
@@ -419,9 +419,17 @@
     "041183",
     "034701",
     "037830",
-    "034353"
+    "034353",
+    "034360"
   ],
   "priciest_stores": [
+    {
+      "store_number": "034360",
+      "name": "Taco Bell",
+      "city": "Lebanon",
+      "state": "TN",
+      "price": 2.29
+    },
     {
       "store_number": "034353",
       "name": "Taco Bell",
@@ -484,16 +492,39 @@
       "city": "Katy",
       "state": "TX",
       "price": 2.29
-    },
-    {
-      "store_number": "022614",
-      "name": "Taco Bell",
-      "city": "Cypress",
-      "state": "TX",
-      "price": 2.29
     }
   ],
   "price_changes": [
+    {
+      "store_number": "034583",
+      "store_name": "Taco Bell",
+      "city": "Kaufman",
+      "state": "TX",
+      "change_type": "item_removed",
+      "old_price": 2.29,
+      "new_price": null,
+      "observed_at": "2026-12-10T22:03:58.314185+00:00"
+    },
+    {
+      "store_number": "034360",
+      "store_name": "Taco Bell",
+      "city": "Lebanon",
+      "state": "TN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.29,
+      "observed_at": "2026-12-10T22:02:10.978266+00:00"
+    },
+    {
+      "store_number": "027806",
+      "store_name": "Taco Bell",
+      "city": "Katy",
+      "state": "TX",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.29,
+      "observed_at": "2026-12-10T22:02:06.457911+00:00"
+    },
     {
       "store_number": "029390",
       "store_name": "Taco Bell",
@@ -4576,8 +4607,8 @@
     }
   ],
   "activity_summary": {
-    "added": 347,
-    "removed": 61,
+    "added": 349,
+    "removed": 62,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -5646,15 +5677,6 @@
       2.29,
       "Taco Bell",
       "Allen",
-      "TX"
-    ],
-    [
-      "034583",
-      32.577181434983224,
-      -96.30944893164873,
-      2.29,
-      "Taco Bell",
-      "Kaufman",
       "TX"
     ],
     [
@@ -6837,6 +6859,15 @@
       "TX"
     ],
     [
+      "027806",
+      29.862730741083368,
+      -95.72105272594534,
+      2.29,
+      "Taco Bell",
+      "Katy",
+      "TX"
+    ],
+    [
       "020950",
       36.0389708889102,
       -86.74397192430888,
@@ -7158,6 +7189,15 @@
       2.29,
       "Taco Bell",
       "Murfreesboro",
+      "TN"
+    ],
+    [
+      "034360",
+      36.18399148877603,
+      -86.29749468998403,
+      2.29,
+      "Taco Bell",
+      "Lebanon",
       "TN"
     ]
   ],

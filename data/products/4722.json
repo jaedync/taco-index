@@ -20,12 +20,12 @@
     "max": 0.49,
     "median": 0.49,
     "std_dev": 0.0,
-    "store_count": 263
+    "store_count": 264
   },
   "histogram": [
     {
       "bucket": "$0.49",
-      "count": 263
+      "count": 264
     }
   ],
   "state_prices": [
@@ -42,7 +42,7 @@
     {
       "state": "TN",
       "avg_price": 0.49,
-      "store_count": 59
+      "store_count": 60
     },
     {
       "state": "MN",
@@ -404,9 +404,17 @@
     "037830",
     "034353",
     "002365",
-    "001398"
+    "001398",
+    "034360"
   ],
   "priciest_stores": [
+    {
+      "store_number": "034360",
+      "name": "Taco Bell",
+      "city": "Lebanon",
+      "state": "TN",
+      "price": 0.49
+    },
     {
       "store_number": "001398",
       "name": "Taco Bell",
@@ -469,16 +477,19 @@
       "city": "Lakeville",
       "state": "MN",
       "price": 0.49
-    },
-    {
-      "store_number": "039122",
-      "name": "Taco Bell",
-      "city": "Oak Grove",
-      "state": "KY",
-      "price": 0.49
     }
   ],
   "price_changes": [
+    {
+      "store_number": "034360",
+      "store_name": "Taco Bell",
+      "city": "Lebanon",
+      "state": "TN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.49,
+      "observed_at": "2026-12-10T22:02:10.978266+00:00"
+    },
     {
       "store_number": "002582",
       "store_name": "Taco Bell",
@@ -3451,7 +3462,7 @@
     }
   ],
   "activity_summary": {
-    "added": 280,
+    "added": 281,
     "removed": 17,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -5827,6 +5838,15 @@
       "Taco Bell",
       "Saint Paul",
       "MN"
+    ],
+    [
+      "034360",
+      36.18399148877603,
+      -86.29749468998403,
+      0.49,
+      "Taco Bell",
+      "Lebanon",
+      "TN"
     ]
   ],
   "retired_at": null,

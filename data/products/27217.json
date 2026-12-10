@@ -25,12 +25,12 @@
     "max": 3.19,
     "median": 2.99,
     "std_dev": 0.05,
-    "store_count": 18
+    "store_count": 17
   },
   "histogram": [
     {
       "bucket": "$2.99",
-      "count": 17
+      "count": 16
     },
     {
       "bucket": "$3.19",
@@ -141,7 +141,6 @@
     "042920",
     "042909",
     "042893",
-    "042945",
     "042913",
     "042966",
     "042853",
@@ -200,13 +199,6 @@
       "price": 2.99
     },
     {
-      "store_number": "042945",
-      "name": "Taco Bell",
-      "city": "Lavonia",
-      "state": "GA",
-      "price": 2.99
-    },
-    {
       "store_number": "042893",
       "name": "Taco Bell",
       "city": "Jensen Beach",
@@ -219,9 +211,26 @@
       "city": "Miami",
       "state": "FL",
       "price": 2.99
+    },
+    {
+      "store_number": "042920",
+      "name": "Taco Bell",
+      "city": "Palatka",
+      "state": "FL",
+      "price": 2.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "042945",
+      "store_name": "Taco Bell",
+      "city": "Lavonia",
+      "state": "GA",
+      "change_type": "item_removed",
+      "old_price": 2.99,
+      "new_price": null,
+      "observed_at": "2026-12-10T22:04:18.753695+00:00"
+    },
     {
       "store_number": "031333",
       "store_name": "Taco Bell",
@@ -2635,7 +2644,7 @@
   ],
   "activity_summary": {
     "added": 87,
-    "removed": 127,
+    "removed": 128,
     "price_changed": 27,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -2735,15 +2744,6 @@
       "FL"
     ],
     [
-      "042945",
-      34.44515828481069,
-      -83.11913877725601,
-      2.99,
-      "Taco Bell",
-      "Lavonia",
-      "GA"
-    ],
-    [
       "042913",
       30.287224649054764,
       -81.45668677520916,
@@ -2808,6 +2808,6 @@
     ]
   ],
   "retired_at": "2026-09-17T21:58:01.992326+00:00",
-  "last_seen_date": "2026-12-09",
+  "last_seen_date": "2026-12-10",
   "peak_availability_pct": 1.1
 }

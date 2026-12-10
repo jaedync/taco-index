@@ -15,14 +15,14 @@
   "peak_30d_pct": 0.2,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-05-21T21:03:57.254711+00:00",
-  "availability_pct": 0.2,
+  "availability_pct": 0.1,
   "price_stats": {
-    "avg": 8.49,
+    "avg": 8.45,
     "min": 7.99,
-    "max": 8.69,
+    "max": 8.59,
     "median": 8.59,
-    "std_dev": 0.2,
-    "store_count": 13
+    "std_dev": 0.25,
+    "store_count": 7
   },
   "histogram": [
     {
@@ -34,23 +34,15 @@
       "count": 1
     },
     {
-      "bucket": "$8.39",
-      "count": 2
-    },
-    {
       "bucket": "$8.59",
-      "count": 8
-    },
-    {
-      "bucket": "$8.69",
-      "count": 1
+      "count": 5
     }
   ],
   "state_prices": [
     {
       "state": "MO",
-      "avg_price": 8.5,
-      "store_count": 10
+      "avg_price": 8.42,
+      "store_count": 6
     }
   ],
   "nutrition": {
@@ -83,20 +75,6 @@
       "price": 8.19
     },
     {
-      "store_number": "018366",
-      "name": "Taco Bell",
-      "city": "Troy",
-      "state": "IL",
-      "price": 8.39
-    },
-    {
-      "store_number": "018367",
-      "name": "Taco Bell",
-      "city": "Columbia",
-      "state": "IL",
-      "price": 8.39
-    },
-    {
       "store_number": "029657",
       "name": "Taco Bell",
       "city": "Arnold",
@@ -107,13 +85,6 @@
       "store_number": "031700",
       "name": "Taco Bell",
       "city": "Hazelwood",
-      "state": "MO",
-      "price": 8.59
-    },
-    {
-      "store_number": "029650",
-      "name": "Taco Bell",
-      "city": "Saint Peters",
       "state": "MO",
       "price": 8.59
     },
@@ -132,9 +103,9 @@
       "price": 8.59
     },
     {
-      "store_number": "029661",
+      "store_number": "029656",
       "name": "Taco Bell",
-      "city": "Saint Peters",
+      "city": "Ballwin",
       "state": "MO",
       "price": 8.59
     }
@@ -144,30 +115,9 @@
   ],
   "priciest_stores": [
     {
-      "store_number": "029626",
-      "name": "Taco Bell",
-      "city": "Saint Louis",
-      "state": "MO",
-      "price": 8.69
-    },
-    {
-      "store_number": "029649",
-      "name": "Taco Bell",
-      "city": "Saint Louis",
-      "state": "MO",
-      "price": 8.59
-    },
-    {
       "store_number": "029656",
       "name": "Taco Bell",
       "city": "Ballwin",
-      "state": "MO",
-      "price": 8.59
-    },
-    {
-      "store_number": "029661",
-      "name": "Taco Bell",
-      "city": "Saint Peters",
       "state": "MO",
       "price": 8.59
     },
@@ -186,13 +136,6 @@
       "price": 8.59
     },
     {
-      "store_number": "029650",
-      "name": "Taco Bell",
-      "city": "Saint Peters",
-      "state": "MO",
-      "price": 8.59
-    },
-    {
       "store_number": "031700",
       "name": "Taco Bell",
       "city": "Hazelwood",
@@ -207,14 +150,81 @@
       "price": 8.59
     },
     {
-      "store_number": "018367",
+      "store_number": "020142",
       "name": "Taco Bell",
-      "city": "Columbia",
-      "state": "IL",
-      "price": 8.39
+      "city": "Saint Clair",
+      "state": "MO",
+      "price": 8.19
+    },
+    {
+      "store_number": "029659",
+      "name": "Taco Bell",
+      "city": "Byrnes Mill",
+      "state": "MO",
+      "price": 7.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "029626",
+      "store_name": "Taco Bell",
+      "city": "Saint Louis",
+      "state": "MO",
+      "change_type": "item_removed",
+      "old_price": 8.69,
+      "new_price": null,
+      "observed_at": "2026-12-10T22:04:21.435096+00:00"
+    },
+    {
+      "store_number": "029661",
+      "store_name": "Taco Bell",
+      "city": "Saint Peters",
+      "state": "MO",
+      "change_type": "item_removed",
+      "old_price": 8.59,
+      "new_price": null,
+      "observed_at": "2026-12-10T22:04:09.028851+00:00"
+    },
+    {
+      "store_number": "018367",
+      "store_name": "Taco Bell",
+      "city": "Columbia",
+      "state": "IL",
+      "change_type": "item_removed",
+      "old_price": 8.39,
+      "new_price": null,
+      "observed_at": "2026-12-10T22:03:49.995846+00:00"
+    },
+    {
+      "store_number": "029650",
+      "store_name": "Taco Bell",
+      "city": "Saint Peters",
+      "state": "MO",
+      "change_type": "item_removed",
+      "old_price": 8.59,
+      "new_price": null,
+      "observed_at": "2026-12-10T22:03:07.478559+00:00"
+    },
+    {
+      "store_number": "018366",
+      "store_name": "Taco Bell",
+      "city": "Troy",
+      "state": "IL",
+      "change_type": "item_removed",
+      "old_price": 8.39,
+      "new_price": null,
+      "observed_at": "2026-12-10T22:02:26.088914+00:00"
+    },
+    {
+      "store_number": "029649",
+      "store_name": "Taco Bell",
+      "city": "Saint Louis",
+      "state": "MO",
+      "change_type": "item_removed",
+      "old_price": 8.59,
+      "new_price": null,
+      "observed_at": "2026-12-10T22:02:18.259434+00:00"
+    },
     {
       "store_number": "029659",
       "store_name": "Taco Bell",
@@ -3748,7 +3758,7 @@
   ],
   "activity_summary": {
     "added": 183,
-    "removed": 170,
+    "removed": 176,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -3783,24 +3793,6 @@
       "MO"
     ],
     [
-      "018366",
-      38.73344817763037,
-      -89.91594336932394,
-      8.39,
-      "Taco Bell",
-      "Troy",
-      "IL"
-    ],
-    [
-      "018367",
-      38.44643662631198,
-      -90.2194704828137,
-      8.39,
-      "Taco Bell",
-      "Columbia",
-      "IL"
-    ],
-    [
       "029657",
       38.446207278127844,
       -90.3723657131195,
@@ -3816,15 +3808,6 @@
       8.59,
       "Taco Bell",
       "Hazelwood",
-      "MO"
-    ],
-    [
-      "029650",
-      38.7916778356872,
-      -90.57457745075226,
-      8.59,
-      "Taco Bell",
-      "Saint Peters",
       "MO"
     ],
     [
@@ -3846,15 +3829,6 @@
       "IL"
     ],
     [
-      "029661",
-      38.797203263688786,
-      -90.62123139202185,
-      8.59,
-      "Taco Bell",
-      "Saint Peters",
-      "MO"
-    ],
-    [
       "029656",
       38.59328130298637,
       -90.5558052495067,
@@ -3862,27 +3836,9 @@
       "Taco Bell",
       "Ballwin",
       "MO"
-    ],
-    [
-      "029649",
-      38.74778159924776,
-      -90.28012194264893,
-      8.59,
-      "Taco Bell",
-      "Saint Louis",
-      "MO"
-    ],
-    [
-      "029626",
-      38.62593379754423,
-      -90.28742852504365,
-      8.69,
-      "Taco Bell",
-      "Saint Louis",
-      "MO"
     ]
   ],
   "retired_at": "2026-05-22T21:46:22.117822+00:00",
-  "last_seen_date": "2026-12-09",
+  "last_seen_date": "2026-12-10",
   "peak_availability_pct": 1.0
 }
