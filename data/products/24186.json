@@ -12,18 +12,23 @@
   "is_meatless": false,
   "is_limited": false,
   "peak_30d_pct": 0.1,
-  "recent_price_change_pct": 0.0412,
+  "recent_price_change_pct": 0.11,
   "first_seen_at": "2026-11-12T22:20:55.603295+00:00",
   "availability_pct": 0.0,
   "price_stats": {
-    "avg": 9.37,
-    "min": 9.0,
+    "avg": 9.99,
+    "min": 9.99,
     "max": 9.99,
-    "median": 9.0,
-    "std_dev": null,
-    "store_count": 8
+    "median": 9.99,
+    "std_dev": 0.0,
+    "store_count": 1
   },
-  "histogram": [],
+  "histogram": [
+    {
+      "bucket": "$9.99",
+      "count": 1
+    }
+  ],
   "state_prices": [],
   "nutrition": {
     "calories": 183.0992,
@@ -39,10 +44,38 @@
     "protein_g": 8.7145,
     "serving_size_g": 92.1358
   },
-  "cheapest_stores": [],
-  "min_price_store_numbers": [],
-  "priciest_stores": [],
+  "cheapest_stores": [
+    {
+      "store_number": "034431",
+      "name": "Taco Bell",
+      "city": "Clarksville",
+      "state": "TN",
+      "price": 9.99
+    }
+  ],
+  "min_price_store_numbers": [
+    "034431"
+  ],
+  "priciest_stores": [
+    {
+      "store_number": "034431",
+      "name": "Taco Bell",
+      "city": "Clarksville",
+      "state": "TN",
+      "price": 9.99
+    }
+  ],
   "price_changes": [
+    {
+      "store_number": "034431",
+      "store_name": "Taco Bell",
+      "city": "Clarksville",
+      "state": "TN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 9.99,
+      "observed_at": "2026-12-11T22:52:20.271492+00:00"
+    },
     {
       "store_number": "016822",
       "store_name": "Taco Bell",
@@ -265,12 +298,12 @@
     }
   ],
   "activity_summary": {
-    "added": 11,
+    "added": 12,
     "removed": 11,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
-  "calories_from_menu": null,
+  "calories_from_menu": 1280,
   "calories_min": 1280,
   "calories_max": 1560,
   "combo_groups": [
@@ -305,8 +338,18 @@
       "default_product_name": "Chips and Nacho Cheese Sauce"
     }
   ],
-  "map_data": [],
+  "map_data": [
+    [
+      "034431",
+      36.578875122954585,
+      -87.40993014344402,
+      9.99,
+      "Taco Bell",
+      "Clarksville",
+      "TN"
+    ]
+  ],
   "retired_at": "2026-12-10T22:06:18.101605+00:00",
-  "last_seen_date": "2026-12-09",
+  "last_seen_date": "2026-12-11",
   "peak_availability_pct": 0.1
 }
