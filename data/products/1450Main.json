@@ -15,11 +15,11 @@
   "first_seen_at": "2026-03-30T00:40:07.824257+00:00",
   "availability_pct": 8.1,
   "price_stats": {
-    "avg": 1.22,
+    "avg": 1.21,
     "min": 0.69,
     "max": 7.99,
     "median": 1.07,
-    "std_dev": 0.53,
+    "std_dev": 0.46,
     "store_count": 628
   },
   "histogram": [
@@ -85,7 +85,7 @@
     },
     {
       "bucket": "$1.79",
-      "count": 10
+      "count": 11
     },
     {
       "bucket": "$1.89",
@@ -117,19 +117,19 @@
     },
     {
       "bucket": "$7.99",
-      "count": 2
+      "count": 1
     }
   ],
   "state_prices": [
     {
-      "state": "MO",
-      "avg_price": 2.38,
-      "store_count": 10
-    },
-    {
       "state": "ID",
       "avg_price": 1.89,
       "store_count": 6
+    },
+    {
+      "state": "MO",
+      "avg_price": 1.76,
+      "store_count": 9
     },
     {
       "state": "MT",
@@ -138,7 +138,7 @@
     },
     {
       "state": "WA",
-      "avg_price": 1.41,
+      "avg_price": 1.42,
       "store_count": 99
     },
     {
@@ -194,7 +194,7 @@
     {
       "state": "KS",
       "avg_price": 0.99,
-      "store_count": 25
+      "store_count": 26
     },
     {
       "state": "ND",
@@ -273,13 +273,6 @@
       "price": 0.79
     },
     {
-      "store_number": "034948",
-      "name": "Taco Bell",
-      "city": "Blaine",
-      "state": "MN",
-      "price": 0.79
-    },
-    {
       "store_number": "035897",
       "name": "Taco Bell",
       "city": "Crystal",
@@ -306,19 +299,19 @@
       "city": "Duluth",
       "state": "MN",
       "price": 0.79
+    },
+    {
+      "store_number": "036419",
+      "name": "Taco Bell",
+      "city": "Fairmont",
+      "state": "MN",
+      "price": 0.79
     }
   ],
   "min_price_store_numbers": [
     "028497"
   ],
   "priciest_stores": [
-    {
-      "store_number": "034384",
-      "name": "Taco Bell",
-      "city": "Kansas City",
-      "state": "MO",
-      "price": 7.99
-    },
     {
       "store_number": "034405",
       "name": "Taco Bell",
@@ -381,9 +374,76 @@
       "city": "Merced",
       "state": "CA",
       "price": 2.09
+    },
+    {
+      "store_number": "040476",
+      "name": "Taco Bell",
+      "city": "Glendale",
+      "state": "AZ",
+      "price": 2.09
     }
   ],
   "price_changes": [
+    {
+      "store_number": "035320",
+      "store_name": "Taco Bell",
+      "city": "Tacoma",
+      "state": "WA",
+      "change_type": "item_removed",
+      "old_price": 0.99,
+      "new_price": null,
+      "observed_at": "2026-12-13T22:16:03.145342+00:00"
+    },
+    {
+      "store_number": "034384",
+      "store_name": "Taco Bell",
+      "city": "Kansas City",
+      "state": "MO",
+      "change_type": "item_removed",
+      "old_price": 7.99,
+      "new_price": null,
+      "observed_at": "2026-12-13T22:15:36.661105+00:00"
+    },
+    {
+      "store_number": "022605",
+      "store_name": "Taco Bell",
+      "city": "Lake Stevens",
+      "state": "WA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.79,
+      "observed_at": "2026-12-13T22:14:48.344151+00:00"
+    },
+    {
+      "store_number": "023152",
+      "store_name": "Taco Bell",
+      "city": "Maize",
+      "state": "KS",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.99,
+      "observed_at": "2026-12-13T22:14:33.755180+00:00"
+    },
+    {
+      "store_number": "021459",
+      "store_name": "Taco Bell",
+      "city": "Blaine",
+      "state": "MN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.79,
+      "observed_at": "2026-12-13T22:14:31.157792+00:00"
+    },
+    {
+      "store_number": "034948",
+      "store_name": "Taco Bell",
+      "city": "Blaine",
+      "state": "MN",
+      "change_type": "item_removed",
+      "old_price": 0.79,
+      "new_price": null,
+      "observed_at": "2026-12-13T22:12:56.943812+00:00"
+    },
     {
       "store_number": "023152",
       "store_name": "Taco Bell",
@@ -7116,8 +7176,8 @@
     }
   ],
   "activity_summary": {
-    "added": 330,
-    "removed": 330,
+    "added": 333,
+    "removed": 333,
     "price_changed": 13,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -7170,15 +7230,6 @@
       "Taco Bell",
       "Saint Croix Falls",
       "WI"
-    ],
-    [
-      "034948",
-      45.1826,
-      -93.2369,
-      0.79,
-      "Taco Bell",
-      "Blaine",
-      "MN"
     ],
     [
       "035897",
@@ -7674,6 +7725,15 @@
       "Taco Bell",
       "Rapid City",
       "SD"
+    ],
+    [
+      "021459",
+      45.161730681880705,
+      -93.16198545492543,
+      0.79,
+      "Taco Bell",
+      "Blaine",
+      "MN"
     ],
     [
       "031959",
@@ -8873,6 +8933,15 @@
       "ND"
     ],
     [
+      "023152",
+      37.75570855455105,
+      -97.46239364147186,
+      0.99,
+      "Taco Bell",
+      "Maize",
+      "KS"
+    ],
+    [
       "004430",
       37.007242148027316,
       -85.92450020347258,
@@ -9671,15 +9740,6 @@
       0.99,
       "Taco Bell",
       "Silverdale",
-      "WA"
-    ],
-    [
-      "035320",
-      47.09585058787434,
-      -122.35877305269241,
-      0.99,
-      "Taco Bell",
-      "Tacoma",
       "WA"
     ],
     [
@@ -12194,6 +12254,15 @@
       "WA"
     ],
     [
+      "022605",
+      47.998161514148876,
+      -122.10805786011883,
+      1.79,
+      "Taco Bell",
+      "Lake Stevens",
+      "WA"
+    ],
+    [
       "003881",
       44.24882764927901,
       -84.22466313700662,
@@ -12764,15 +12833,6 @@
       "034405",
       39.104590732244084,
       -94.51143799116835,
-      7.99,
-      "Taco Bell",
-      "Kansas City",
-      "MO"
-    ],
-    [
-      "034384",
-      39.04184918100511,
-      -94.56985719882601,
       7.99,
       "Taco Bell",
       "Kansas City",

@@ -18,21 +18,25 @@
   "first_seen_at": "2026-03-30T00:40:09.997470+00:00",
   "availability_pct": 0.5,
   "price_stats": {
-    "avg": 8.01,
+    "avg": 8.0,
     "min": 6.49,
     "max": 11.99,
     "median": 7.49,
-    "std_dev": 1.53,
-    "store_count": 40
+    "std_dev": 1.51,
+    "store_count": 41
   },
   "histogram": [
     {
       "bucket": "$6.49",
-      "count": 3
+      "count": 2
     },
     {
       "bucket": "$6.59",
       "count": 2
+    },
+    {
+      "bucket": "$6.79",
+      "count": 1
     },
     {
       "bucket": "$6.99",
@@ -40,7 +44,7 @@
     },
     {
       "bucket": "$7.19",
-      "count": 6
+      "count": 7
     },
     {
       "bucket": "$7.39",
@@ -86,8 +90,8 @@
   "state_prices": [
     {
       "state": "NY",
-      "avg_price": 7.85,
-      "store_count": 23
+      "avg_price": 7.91,
+      "store_count": 22
     }
   ],
   "nutrition": {
@@ -120,13 +124,6 @@
       "price": 6.49
     },
     {
-      "store_number": "037094",
-      "name": "Taco Bell",
-      "city": "Bronx",
-      "state": "NY",
-      "price": 6.49
-    },
-    {
       "store_number": "040515",
       "name": "Taco Bell Cantina",
       "city": "Arlington",
@@ -139,6 +136,13 @@
       "city": "Bloomington",
       "state": "IN",
       "price": 6.59
+    },
+    {
+      "store_number": "040994",
+      "name": "Taco Bell Cantina Cantina",
+      "city": "Washington",
+      "state": "DC",
+      "price": 6.79
     },
     {
       "store_number": "040573",
@@ -178,8 +182,7 @@
   ],
   "min_price_store_numbers": [
     "040572",
-    "035325",
-    "037094"
+    "035325"
   ],
   "priciest_stores": [
     {
@@ -254,6 +257,56 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "037094",
+      "store_name": "Taco Bell",
+      "city": "Bronx",
+      "state": "NY",
+      "change_type": "item_removed",
+      "old_price": 6.49,
+      "new_price": null,
+      "observed_at": "2026-12-13T22:13:36.746316+00:00"
+    },
+    {
+      "store_number": "037832",
+      "store_name": "Taco Bell",
+      "city": "Brooklyn",
+      "state": "NY",
+      "change_type": "item_removed",
+      "old_price": 7.89,
+      "new_price": null,
+      "observed_at": "2026-12-13T22:13:35.933662+00:00"
+    },
+    {
+      "store_number": "036466",
+      "store_name": "Taco Bell Cantina Cantina",
+      "city": "Nashville",
+      "state": "TN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 7.19,
+      "observed_at": "2026-12-13T22:13:16.178109+00:00"
+    },
+    {
+      "store_number": "035336",
+      "store_name": "Taco Bell",
+      "city": "New York",
+      "state": "NY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 7.89,
+      "observed_at": "2026-12-13T22:13:01.516244+00:00"
+    },
+    {
+      "store_number": "040994",
+      "store_name": "Taco Bell Cantina Cantina",
+      "city": "Washington",
+      "state": "DC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 6.79,
+      "observed_at": "2026-12-13T22:12:55.766809+00:00"
+    },
     {
       "store_number": "042688",
       "store_name": "Taco Bell",
@@ -31686,8 +31739,8 @@
     }
   ],
   "activity_summary": {
-    "added": 1559,
-    "removed": 1571,
+    "added": 1562,
+    "removed": 1573,
     "price_changed": 13,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -31715,15 +31768,6 @@
       "NY"
     ],
     [
-      "037094",
-      40.89282138313724,
-      -73.85743711239971,
-      6.49,
-      "Taco Bell",
-      "Bronx",
-      "NY"
-    ],
-    [
       "040515",
       38.89210337025643,
       -77.08379329828544,
@@ -31740,6 +31784,15 @@
       "Taco Bell Cantina Cantina",
       "Bloomington",
       "IN"
+    ],
+    [
+      "040994",
+      38.8997,
+      -76.9974,
+      6.79,
+      "Taco Bell Cantina Cantina",
+      "Washington",
+      "DC"
     ],
     [
       "040573",
@@ -31859,6 +31912,15 @@
       "NY"
     ],
     [
+      "036466",
+      36.16270553537048,
+      -86.77604333068848,
+      7.19,
+      "Taco Bell Cantina Cantina",
+      "Nashville",
+      "TN"
+    ],
+    [
       "034273",
       40.7624,
       -73.9854,
@@ -31958,12 +32020,12 @@
       "NY"
     ],
     [
-      "037832",
-      40.70879208796513,
-      -73.95847624080733,
+      "035336",
+      40.70847127284533,
+      -74.00504528587913,
       7.89,
       "Taco Bell",
-      "Brooklyn",
+      "New York",
       "NY"
     ],
     [

@@ -13,37 +13,37 @@
   "is_meatless": false,
   "is_limited": false,
   "peak_30d_pct": 0.9,
-  "recent_price_change_pct": -0.0501,
+  "recent_price_change_pct": -0.0505,
   "first_seen_at": "2026-09-17T21:51:06.559598+00:00",
-  "availability_pct": 0.7,
+  "availability_pct": 0.6,
   "price_stats": {
     "avg": 3.55,
     "min": 3.49,
     "max": 3.99,
     "median": 3.49,
     "std_dev": 0.17,
-    "store_count": 56
+    "store_count": 49
   },
   "histogram": [
     {
       "bucket": "$3.49",
-      "count": 49
+      "count": 43
     },
     {
       "bucket": "$3.99",
-      "count": 7
+      "count": 6
     }
   ],
   "state_prices": [
     {
       "state": "NV",
-      "avg_price": 3.78,
-      "store_count": 12
+      "avg_price": 3.79,
+      "store_count": 10
     },
     {
       "state": "MI",
       "avg_price": 3.49,
-      "store_count": 43
+      "store_count": 38
     }
   ],
   "nutrition": {
@@ -63,13 +63,6 @@
   "cheapest_stores": [
     {
       "store_number": "036523",
-      "name": "Taco Bell",
-      "city": "Las Vegas",
-      "state": "NV",
-      "price": 3.49
-    },
-    {
-      "store_number": "031914",
       "name": "Taco Bell",
       "city": "Las Vegas",
       "state": "NV",
@@ -130,11 +123,17 @@
       "city": "Hemlock",
       "state": "MI",
       "price": 3.49
+    },
+    {
+      "store_number": "042230",
+      "name": "Taco Bell",
+      "city": "Sanford",
+      "state": "MI",
+      "price": 3.49
     }
   ],
   "min_price_store_numbers": [
     "036523",
-    "031914",
     "031915",
     "031880",
     "032897",
@@ -147,10 +146,8 @@
     "042637",
     "036386",
     "034923",
-    "036013",
     "042225",
     "042647",
-    "038843",
     "038763",
     "039555",
     "039123",
@@ -158,18 +155,14 @@
     "042650",
     "024657",
     "042630",
-    "042646",
     "001288",
     "024659",
     "020292",
-    "033304",
     "003386",
     "033318",
     "024656",
     "033305",
-    "042635",
     "023362",
-    "031824",
     "015733",
     "002883",
     "003620",
@@ -177,6 +170,7 @@
     "042645",
     "029864",
     "002780",
+    "003192",
     "042651",
     "042652",
     "033999",
@@ -188,13 +182,6 @@
       "store_number": "032295",
       "name": "Taco Bell",
       "city": "Las Vegas",
-      "state": "NV",
-      "price": 3.99
-    },
-    {
-      "store_number": "031890",
-      "name": "Taco Bell",
-      "city": "Henderson",
       "state": "NV",
       "price": 3.99
     },
@@ -253,9 +240,106 @@
       "city": "Grand Blanc",
       "state": "MI",
       "price": 3.49
+    },
+    {
+      "store_number": "042652",
+      "name": "Taco Bell",
+      "city": "Mount Pleasant",
+      "state": "MI",
+      "price": 3.49
     }
   ],
   "price_changes": [
+    {
+      "store_number": "003192",
+      "store_name": "Taco Bell",
+      "city": "Davison",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.49,
+      "observed_at": "2026-12-13T22:15:45.225790+00:00"
+    },
+    {
+      "store_number": "031890",
+      "store_name": "Taco Bell",
+      "city": "Henderson",
+      "state": "NV",
+      "change_type": "item_removed",
+      "old_price": 3.99,
+      "new_price": null,
+      "observed_at": "2026-12-13T22:15:38.256580+00:00"
+    },
+    {
+      "store_number": "031824",
+      "store_name": "Taco Bell",
+      "city": "Bay City",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 3.49,
+      "new_price": null,
+      "observed_at": "2026-12-13T22:14:56.921145+00:00"
+    },
+    {
+      "store_number": "042635",
+      "store_name": "Taco Bell",
+      "city": "Saginaw",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 3.49,
+      "new_price": null,
+      "observed_at": "2026-12-13T22:14:44.146736+00:00"
+    },
+    {
+      "store_number": "033304",
+      "store_name": "Taco Bell",
+      "city": "Flint",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 3.49,
+      "new_price": null,
+      "observed_at": "2026-12-13T22:14:27.594049+00:00"
+    },
+    {
+      "store_number": "042646",
+      "store_name": "Taco Bell",
+      "city": "Bridgeport",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 3.49,
+      "new_price": null,
+      "observed_at": "2026-12-13T22:14:02.343750+00:00"
+    },
+    {
+      "store_number": "031914",
+      "store_name": "Taco Bell",
+      "city": "Las Vegas",
+      "state": "NV",
+      "change_type": "item_removed",
+      "old_price": 3.49,
+      "new_price": null,
+      "observed_at": "2026-12-13T22:13:56.190332+00:00"
+    },
+    {
+      "store_number": "038843",
+      "store_name": "Taco Bell",
+      "city": "Vassar",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 3.49,
+      "new_price": null,
+      "observed_at": "2026-12-13T22:13:19.620757+00:00"
+    },
+    {
+      "store_number": "036013",
+      "store_name": "Taco Bell",
+      "city": "Midland",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 3.49,
+      "new_price": null,
+      "observed_at": "2026-12-13T22:13:03.678109+00:00"
+    },
     {
       "store_number": "033999",
       "store_name": "Taco Bell",
@@ -3198,8 +3282,8 @@
     }
   ],
   "activity_summary": {
-    "added": 175,
-    "removed": 119,
+    "added": 176,
+    "removed": 127,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -3212,15 +3296,6 @@
       "036523",
       36.17972182498449,
       -115.17859928477014,
-      3.49,
-      "Taco Bell",
-      "Las Vegas",
-      "NV"
-    ],
-    [
-      "031914",
-      36.06094979157661,
-      -115.2242824847434,
       3.49,
       "Taco Bell",
       "Las Vegas",
@@ -3335,15 +3410,6 @@
       "MI"
     ],
     [
-      "036013",
-      43.66408092848554,
-      -84.24677869075664,
-      3.49,
-      "Taco Bell",
-      "Midland",
-      "MI"
-    ],
-    [
       "042225",
       43.598942386388,
       -84.08900399582775,
@@ -3359,15 +3425,6 @@
       3.49,
       "Taco Bell",
       "Gladwin",
-      "MI"
-    ],
-    [
-      "038843",
-      43.37466193132385,
-      -83.59434868902433,
-      3.49,
-      "Taco Bell",
-      "Vassar",
       "MI"
     ],
     [
@@ -3434,15 +3491,6 @@
       "MI"
     ],
     [
-      "042646",
-      43.3537135212091,
-      -83.8700284762399,
-      3.49,
-      "Taco Bell",
-      "Bridgeport",
-      "MI"
-    ],
-    [
       "001288",
       43.43724058123171,
       -84.01602655649185,
@@ -3464,15 +3512,6 @@
       "020292",
       42.978966183555215,
       -83.69260767105516,
-      3.49,
-      "Taco Bell",
-      "Flint",
-      "MI"
-    ],
-    [
-      "033304",
-      43.060967521639306,
-      -83.76767657702658,
       3.49,
       "Taco Bell",
       "Flint",
@@ -3515,30 +3554,12 @@
       "MI"
     ],
     [
-      "042635",
-      43.4144304748598,
-      -83.89958649873728,
-      3.49,
-      "Taco Bell",
-      "Saginaw",
-      "MI"
-    ],
-    [
       "023362",
       42.835950413677665,
       -84.21738092602936,
       3.49,
       "Taco Bell",
       "Perry",
-      "MI"
-    ],
-    [
-      "031824",
-      43.59285788522184,
-      -83.88822938773149,
-      3.49,
-      "Taco Bell",
-      "Bay City",
       "MI"
     ],
     [
@@ -3602,6 +3623,15 @@
       3.49,
       "Taco Bell",
       "Burton",
+      "MI"
+    ],
+    [
+      "003192",
+      43.015628753383794,
+      -83.51706017555443,
+      3.49,
+      "Taco Bell",
+      "Davison",
       "MI"
     ],
     [
@@ -3692,15 +3722,6 @@
       3.99,
       "Taco Bell",
       "North Las Vegas",
-      "NV"
-    ],
-    [
-      "031890",
-      36.0567125484561,
-      -115.04115164279938,
-      3.99,
-      "Taco Bell",
-      "Henderson",
       "NV"
     ],
     [

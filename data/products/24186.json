@@ -12,18 +12,22 @@
   "is_meatless": false,
   "is_limited": false,
   "peak_30d_pct": 0.1,
-  "recent_price_change_pct": 0.11,
+  "recent_price_change_pct": 0.055,
   "first_seen_at": "2026-11-12T22:20:55.603295+00:00",
   "availability_pct": 0.0,
   "price_stats": {
-    "avg": 9.99,
-    "min": 9.99,
+    "avg": 9.5,
+    "min": 9.0,
     "max": 9.99,
-    "median": 9.99,
-    "std_dev": 0.0,
-    "store_count": 1
+    "median": 9.5,
+    "std_dev": 0.7,
+    "store_count": 2
   },
   "histogram": [
+    {
+      "bucket": "$9.00",
+      "count": 1
+    },
     {
       "bucket": "$9.99",
       "count": 1
@@ -46,17 +50,12 @@
   },
   "cheapest_stores": [
     {
-      "store_number": "034431",
+      "store_number": "015843",
       "name": "Taco Bell",
-      "city": "Clarksville",
-      "state": "TN",
-      "price": 9.99
-    }
-  ],
-  "min_price_store_numbers": [
-    "034431"
-  ],
-  "priciest_stores": [
+      "city": "Bemidji",
+      "state": "MN",
+      "price": 9.0
+    },
     {
       "store_number": "034431",
       "name": "Taco Bell",
@@ -65,7 +64,36 @@
       "price": 9.99
     }
   ],
+  "min_price_store_numbers": [
+    "015843"
+  ],
+  "priciest_stores": [
+    {
+      "store_number": "034431",
+      "name": "Taco Bell",
+      "city": "Clarksville",
+      "state": "TN",
+      "price": 9.99
+    },
+    {
+      "store_number": "015843",
+      "name": "Taco Bell",
+      "city": "Bemidji",
+      "state": "MN",
+      "price": 9.0
+    }
+  ],
   "price_changes": [
+    {
+      "store_number": "015843",
+      "store_name": "Taco Bell",
+      "city": "Bemidji",
+      "state": "MN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 9.0,
+      "observed_at": "2026-12-13T22:14:17.517820+00:00"
+    },
     {
       "store_number": "034431",
       "store_name": "Taco Bell",
@@ -298,7 +326,7 @@
     }
   ],
   "activity_summary": {
-    "added": 12,
+    "added": 13,
     "removed": 11,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -340,6 +368,15 @@
   ],
   "map_data": [
     [
+      "015843",
+      47.49120241471969,
+      -94.88759462537018,
+      9.0,
+      "Taco Bell",
+      "Bemidji",
+      "MN"
+    ],
+    [
       "034431",
       36.578875122954585,
       -87.40993014344402,
@@ -350,6 +387,6 @@
     ]
   ],
   "retired_at": "2026-12-10T22:06:18.101605+00:00",
-  "last_seen_date": "2026-12-12",
+  "last_seen_date": "2026-12-13",
   "peak_availability_pct": 0.1
 }
