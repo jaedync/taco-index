@@ -16,14 +16,14 @@
   "peak_30d_pct": 0.3,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-03-30T00:43:49.567170+00:00",
-  "availability_pct": 0.4,
+  "availability_pct": 0.3,
   "price_stats": {
-    "avg": 3.63,
+    "avg": 3.62,
     "min": 3.19,
     "max": 4.99,
     "median": 3.59,
     "std_dev": 0.38,
-    "store_count": 28
+    "store_count": 27
   },
   "histogram": [
     {
@@ -52,7 +52,7 @@
     },
     {
       "bucket": "$3.89",
-      "count": 10
+      "count": 9
     },
     {
       "bucket": "$4.99",
@@ -62,8 +62,8 @@
   "state_prices": [
     {
       "state": "NC",
-      "avg_price": 3.85,
-      "store_count": 9
+      "avg_price": 3.84,
+      "store_count": 8
     }
   ],
   "nutrition": {
@@ -215,21 +215,31 @@
       "price": 3.89
     },
     {
-      "store_number": "029404",
-      "name": "Taco Bell",
-      "city": "Garner",
-      "state": "NC",
-      "price": 3.89
-    },
-    {
       "store_number": "029401",
       "name": "Taco Bell / KFC",
       "city": "South Hill",
       "state": "VA",
       "price": 3.89
+    },
+    {
+      "store_number": "029536",
+      "name": "Taco Bell / KFC",
+      "city": "Miami",
+      "state": "FL",
+      "price": 3.89
     }
   ],
   "price_changes": [
+    {
+      "store_number": "029404",
+      "store_name": "Taco Bell",
+      "city": "Garner",
+      "state": "NC",
+      "change_type": "item_removed",
+      "old_price": 3.89,
+      "new_price": null,
+      "observed_at": "2026-12-14T22:32:24.967089+00:00"
+    },
     {
       "store_number": "031389",
       "store_name": "Taco Bell / KFC",
@@ -1253,7 +1263,7 @@
   ],
   "activity_summary": {
     "added": 61,
-    "removed": 32,
+    "removed": 33,
     "price_changed": 9,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -1447,15 +1457,6 @@
       "VA"
     ],
     [
-      "029404",
-      35.60550043842093,
-      -78.56779754161835,
-      3.89,
-      "Taco Bell",
-      "Garner",
-      "NC"
-    ],
-    [
       "041398",
       36.29845084379178,
       -78.58481152503262,
@@ -1529,6 +1530,6 @@
     ]
   ],
   "retired_at": "2026-03-30T21:19:11.403388+00:00",
-  "last_seen_date": "2026-12-13",
+  "last_seen_date": "2026-12-14",
   "peak_availability_pct": 0.3
 }

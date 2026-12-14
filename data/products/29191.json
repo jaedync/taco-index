@@ -16,30 +16,24 @@
   "first_seen_at": "2026-04-16T21:07:40.032903+00:00",
   "availability_pct": 0.1,
   "price_stats": {
-    "avg": 8.31,
+    "avg": 8.39,
     "min": 7.99,
     "max": 8.79,
-    "median": 7.99,
-    "std_dev": 0.44,
-    "store_count": 5
+    "median": 8.39,
+    "std_dev": 0.46,
+    "store_count": 4
   },
   "histogram": [
     {
       "bucket": "$7.99",
-      "count": 3
+      "count": 2
     },
     {
       "bucket": "$8.79",
       "count": 2
     }
   ],
-  "state_prices": [
-    {
-      "state": "TX",
-      "avg_price": 8.31,
-      "store_count": 5
-    }
-  ],
+  "state_prices": [],
   "nutrition": null,
   "cheapest_stores": [
     {
@@ -51,13 +45,6 @@
     },
     {
       "store_number": "030114",
-      "name": "Taco Bell",
-      "city": "Austin",
-      "state": "TX",
-      "price": 7.99
-    },
-    {
-      "store_number": "030140",
       "name": "Taco Bell",
       "city": "Austin",
       "state": "TX",
@@ -80,8 +67,7 @@
   ],
   "min_price_store_numbers": [
     "030153",
-    "030114",
-    "030140"
+    "030114"
   ],
   "priciest_stores": [
     {
@@ -99,13 +85,6 @@
       "price": 8.79
     },
     {
-      "store_number": "030140",
-      "name": "Taco Bell",
-      "city": "Austin",
-      "state": "TX",
-      "price": 7.99
-    },
-    {
       "store_number": "030114",
       "name": "Taco Bell",
       "city": "Austin",
@@ -121,6 +100,16 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "030140",
+      "store_name": "Taco Bell",
+      "city": "Austin",
+      "state": "TX",
+      "change_type": "item_removed",
+      "old_price": 7.99,
+      "new_price": null,
+      "observed_at": "2026-12-14T22:33:09.950506+00:00"
+    },
     {
       "store_number": "030129",
       "store_name": "Taco Bell",
@@ -2094,7 +2083,7 @@
   ],
   "activity_summary": {
     "added": 101,
-    "removed": 96,
+    "removed": 97,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -2122,15 +2111,6 @@
       "TX"
     ],
     [
-      "030140",
-      30.237776115287026,
-      -97.75250043592057,
-      7.99,
-      "Taco Bell",
-      "Austin",
-      "TX"
-    ],
-    [
       "030144",
       30.212929645321346,
       -97.82951523363181,
@@ -2150,6 +2130,6 @@
     ]
   ],
   "retired_at": "2026-04-17T21:06:31.710449+00:00",
-  "last_seen_date": "2026-12-13",
+  "last_seen_date": "2026-12-14",
   "peak_availability_pct": 0.6
 }
