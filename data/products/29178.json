@@ -24,12 +24,12 @@
     "max": 10.99,
     "median": 10.99,
     "std_dev": 0.0,
-    "store_count": 3
+    "store_count": 2
   },
   "histogram": [
     {
       "bucket": "$10.99",
-      "count": 3
+      "count": 2
     }
   ],
   "state_prices": [],
@@ -49,13 +49,6 @@
   },
   "cheapest_stores": [
     {
-      "store_number": "027978",
-      "name": "Taco Bell",
-      "city": "Orlando",
-      "state": "FL",
-      "price": 10.99
-    },
-    {
       "store_number": "023291",
       "name": "Taco Bell",
       "city": "Satellite Beach",
@@ -71,7 +64,6 @@
     }
   ],
   "min_price_store_numbers": [
-    "027978",
     "023291",
     "032354"
   ],
@@ -89,16 +81,19 @@
       "city": "Satellite Beach",
       "state": "FL",
       "price": 10.99
-    },
-    {
-      "store_number": "027978",
-      "name": "Taco Bell",
-      "city": "Orlando",
-      "state": "FL",
-      "price": 10.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "027978",
+      "store_name": "Taco Bell",
+      "city": "Orlando",
+      "state": "FL",
+      "change_type": "item_removed",
+      "old_price": 10.99,
+      "new_price": null,
+      "observed_at": "2026-12-15T21:49:15.166935+00:00"
+    },
     {
       "store_number": "042928",
       "store_name": "Taco Bell",
@@ -2112,7 +2107,7 @@
   ],
   "activity_summary": {
     "added": 102,
-    "removed": 99,
+    "removed": 100,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -2153,15 +2148,6 @@
   ],
   "map_data": [
     [
-      "027978",
-      28.552565072072,
-      -81.47350690794156,
-      10.99,
-      "Taco Bell",
-      "Orlando",
-      "FL"
-    ],
-    [
       "023291",
       28.186290819898744,
       -80.59330917430088,
@@ -2181,6 +2167,6 @@
     ]
   ],
   "retired_at": "2026-04-17T21:06:31.710449+00:00",
-  "last_seen_date": "2026-12-14",
+  "last_seen_date": "2026-12-16",
   "peak_availability_pct": 0.4
 }

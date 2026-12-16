@@ -21,12 +21,12 @@
     "max": 9.0,
     "median": 9.0,
     "std_dev": 0.0,
-    "store_count": 1
+    "store_count": 2
   },
   "histogram": [
     {
       "bucket": "$9.00",
-      "count": 1
+      "count": 2
     }
   ],
   "state_prices": [],
@@ -38,12 +38,27 @@
       "city": "Plano",
       "state": "TX",
       "price": 9.0
+    },
+    {
+      "store_number": "029890",
+      "name": "Taco Bell",
+      "city": "Dallas",
+      "state": "TX",
+      "price": 9.0
     }
   ],
   "min_price_store_numbers": [
-    "027872"
+    "027872",
+    "029890"
   ],
   "priciest_stores": [
+    {
+      "store_number": "029890",
+      "name": "Taco Bell",
+      "city": "Dallas",
+      "state": "TX",
+      "price": 9.0
+    },
     {
       "store_number": "027872",
       "name": "Taco Bell",
@@ -53,6 +68,16 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "029890",
+      "store_name": "Taco Bell",
+      "city": "Dallas",
+      "state": "TX",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 9.0,
+      "observed_at": "2026-12-15T21:49:43.750314+00:00"
+    },
     {
       "store_number": "027872",
       "store_name": "Taco Bell",
@@ -2045,7 +2070,7 @@
     }
   ],
   "activity_summary": {
-    "added": 100,
+    "added": 101,
     "removed": 99,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -2088,9 +2113,18 @@
       "Taco Bell",
       "Plano",
       "TX"
+    ],
+    [
+      "029890",
+      32.90913210118904,
+      -96.85649674364089,
+      9.0,
+      "Taco Bell",
+      "Dallas",
+      "TX"
     ]
   ],
   "retired_at": "2026-10-16T21:54:49.119716+00:00",
-  "last_seen_date": "2026-12-14",
+  "last_seen_date": "2026-12-16",
   "peak_availability_pct": 0.6
 }

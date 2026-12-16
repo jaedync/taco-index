@@ -21,12 +21,12 @@
     "max": 3.69,
     "median": 3.19,
     "std_dev": 0.22,
-    "store_count": 736
+    "store_count": 737
   },
   "histogram": [
     {
       "bucket": "$2.49",
-      "count": 25
+      "count": 26
     },
     {
       "bucket": "$2.59",
@@ -38,7 +38,7 @@
     },
     {
       "bucket": "$2.79",
-      "count": 63
+      "count": 62
     },
     {
       "bucket": "$2.89",
@@ -46,7 +46,7 @@
     },
     {
       "bucket": "$2.99",
-      "count": 168
+      "count": 167
     },
     {
       "bucket": "$3.09",
@@ -58,7 +58,7 @@
     },
     {
       "bucket": "$3.29",
-      "count": 271
+      "count": 272
     },
     {
       "bucket": "$3.39",
@@ -74,10 +74,15 @@
     },
     {
       "bucket": "$3.69",
-      "count": 1
+      "count": 2
     }
   ],
   "state_prices": [
+    {
+      "state": "CA",
+      "avg_price": 3.39,
+      "store_count": 5
+    },
     {
       "state": "MO",
       "avg_price": 3.31,
@@ -91,7 +96,7 @@
     {
       "state": "OK",
       "avg_price": 3.24,
-      "store_count": 119
+      "store_count": 121
     },
     {
       "state": "LA",
@@ -101,12 +106,12 @@
     {
       "state": "TX",
       "avg_price": 3.03,
-      "store_count": 455
+      "store_count": 454
     },
     {
       "state": "GA",
       "avg_price": 2.97,
-      "store_count": 6
+      "store_count": 5
     },
     {
       "state": "NM",
@@ -203,6 +208,7 @@
     "028019",
     "002427",
     "028278",
+    "028280",
     "028282",
     "028284",
     "028277",
@@ -215,6 +221,13 @@
     "041588"
   ],
   "priciest_stores": [
+    {
+      "store_number": "031685",
+      "name": "Taco Bell Cantina Cantina",
+      "city": "San Francisco",
+      "state": "CA",
+      "price": 3.69
+    },
     {
       "store_number": "039034",
       "name": "Taco Bell",
@@ -277,16 +290,179 @@
       "city": "Kansas City",
       "state": "MO",
       "price": 3.39
-    },
-    {
-      "store_number": "035232",
-      "name": "Taco Bell",
-      "city": "Liberty",
-      "state": "MO",
-      "price": 3.39
     }
   ],
   "price_changes": [
+    {
+      "store_number": "038751",
+      "store_name": "Taco Bell",
+      "city": "Mountain Home",
+      "state": "ID",
+      "change_type": "item_removed",
+      "old_price": 2.99,
+      "new_price": null,
+      "observed_at": "2026-12-16T22:09:33.503308+00:00"
+    },
+    {
+      "store_number": "043129",
+      "store_name": "Taco Bell",
+      "city": "Aiken",
+      "state": "SC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.19,
+      "observed_at": "2026-12-16T22:09:09.455572+00:00"
+    },
+    {
+      "store_number": "039042",
+      "store_name": "Taco Bell",
+      "city": "Woodbridge",
+      "state": "VA",
+      "change_type": "item_removed",
+      "old_price": 3.69,
+      "new_price": null,
+      "observed_at": "2026-12-16T22:09:00.956831+00:00"
+    },
+    {
+      "store_number": "026113",
+      "store_name": "Taco Bell",
+      "city": "West Mifflin",
+      "state": "PA",
+      "change_type": "item_removed",
+      "old_price": 3.29,
+      "new_price": null,
+      "observed_at": "2026-12-16T22:08:57.992330+00:00"
+    },
+    {
+      "store_number": "033771",
+      "store_name": "Taco Bell",
+      "city": "Columbus",
+      "state": "OH",
+      "change_type": "item_removed",
+      "old_price": 2.79,
+      "new_price": null,
+      "observed_at": "2026-12-16T22:08:48.732108+00:00"
+    },
+    {
+      "store_number": "031491",
+      "store_name": "Taco Bell",
+      "city": "Appleton",
+      "state": "WI",
+      "change_type": "item_removed",
+      "old_price": 2.99,
+      "new_price": null,
+      "observed_at": "2026-12-16T22:08:45.251226+00:00"
+    },
+    {
+      "store_number": "022168",
+      "store_name": "Taco Bell",
+      "city": "Sand Springs",
+      "state": "OK",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.29,
+      "observed_at": "2026-12-16T22:08:41.700954+00:00"
+    },
+    {
+      "store_number": "029461",
+      "store_name": "Taco Bell",
+      "city": "Bath",
+      "state": "NY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.29,
+      "observed_at": "2026-12-16T22:08:35.314534+00:00"
+    },
+    {
+      "store_number": "031685",
+      "store_name": "Taco Bell Cantina Cantina",
+      "city": "San Francisco",
+      "state": "CA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.69,
+      "observed_at": "2026-12-16T22:08:10.912160+00:00"
+    },
+    {
+      "store_number": "034584",
+      "store_name": "Taco Bell",
+      "city": "Granbury",
+      "state": "TX",
+      "change_type": "item_removed",
+      "old_price": 3.29,
+      "new_price": null,
+      "observed_at": "2026-12-16T22:08:03.700563+00:00"
+    },
+    {
+      "store_number": "035697",
+      "store_name": "Taco Bell",
+      "city": "Kingwood",
+      "state": "TX",
+      "change_type": "item_removed",
+      "old_price": 3.19,
+      "new_price": null,
+      "observed_at": "2026-12-16T22:07:45.657587+00:00"
+    },
+    {
+      "store_number": "041646",
+      "store_name": "Taco Bell",
+      "city": "Tulsa",
+      "state": "OK",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.29,
+      "observed_at": "2026-12-16T22:06:08.112287+00:00"
+    },
+    {
+      "store_number": "038751",
+      "store_name": "Taco Bell",
+      "city": "Mountain Home",
+      "state": "ID",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-15T21:50:59.577040+00:00"
+    },
+    {
+      "store_number": "039042",
+      "store_name": "Taco Bell",
+      "city": "Woodbridge",
+      "state": "VA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.69,
+      "observed_at": "2026-12-15T21:50:18.324486+00:00"
+    },
+    {
+      "store_number": "031491",
+      "store_name": "Taco Bell",
+      "city": "Appleton",
+      "state": "WI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-15T21:49:57.208152+00:00"
+    },
+    {
+      "store_number": "041835",
+      "store_name": "Taco Bell",
+      "city": "Cairo",
+      "state": "GA",
+      "change_type": "item_removed",
+      "old_price": 2.99,
+      "new_price": null,
+      "observed_at": "2026-12-15T21:49:49.756170+00:00"
+    },
+    {
+      "store_number": "028280",
+      "store_name": "Taco Bell",
+      "city": "Tyler",
+      "state": "TX",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.49,
+      "observed_at": "2026-12-15T21:49:42.430785+00:00"
+    },
     {
       "store_number": "031883",
       "store_name": "Taco Bell",
@@ -20679,8 +20855,8 @@
     }
   ],
   "activity_summary": {
-    "added": 846,
-    "removed": 839,
+    "added": 855,
+    "removed": 847,
     "price_changed": 354,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -20819,6 +20995,15 @@
       "028278",
       32.30734272115721,
       -95.27236727764836,
+      2.49,
+      "Taco Bell",
+      "Tyler",
+      "TX"
+    ],
+    [
+      "028280",
+      32.308465940012084,
+      -95.30018841089124,
       2.49,
       "Taco Bell",
       "Tyler",
@@ -21678,15 +21863,6 @@
       "Taco Bell",
       "Hastings",
       "NE"
-    ],
-    [
-      "033771",
-      40.01414218119531,
-      -83.01147915425645,
-      2.79,
-      "Taco Bell",
-      "Columbus",
-      "OH"
     ],
     [
       "036409",
@@ -23300,15 +23476,6 @@
       "TN"
     ],
     [
-      "041835",
-      30.885261549808035,
-      -84.20397450008613,
-      2.99,
-      "Taco Bell",
-      "Cairo",
-      "GA"
-    ],
-    [
       "027786",
       29.67226250350567,
       -95.28748146724865,
@@ -24704,15 +24871,6 @@
       "TX"
     ],
     [
-      "035697",
-      30.04964921736371,
-      -95.23070319557974,
-      3.19,
-      "Taco Bell",
-      "Kingwood",
-      "TX"
-    ],
-    [
       "036113",
       39.74274480686482,
       -104.43388480056176,
@@ -24738,6 +24896,15 @@
       "Taco Bell",
       "Santa Rosa",
       "CA"
+    ],
+    [
+      "043129",
+      33.56501819417912,
+      -81.7408172681462,
+      3.19,
+      "Taco Bell",
+      "Aiken",
+      "SC"
     ],
     [
       "040361",
@@ -25343,15 +25510,6 @@
       "OK"
     ],
     [
-      "034584",
-      32.43394904467614,
-      -97.77862324389389,
-      3.29,
-      "Taco Bell",
-      "Granbury",
-      "TX"
-    ],
-    [
       "030893",
       34.83045014017048,
       -92.1831751764148,
@@ -25952,6 +26110,15 @@
       3.29,
       "Taco Bell",
       "Tulsa",
+      "OK"
+    ],
+    [
+      "022168",
+      36.13873056063109,
+      -96.11508075894562,
+      3.29,
+      "Taco Bell",
+      "Sand Springs",
       "OK"
     ],
     [
@@ -27089,15 +27256,6 @@
       "AR"
     ],
     [
-      "026113",
-      40.34794133511918,
-      -79.94779542088509,
-      3.29,
-      "Taco Bell",
-      "West Mifflin",
-      "PA"
-    ],
-    [
       "031459",
       34.656000269026165,
       -99.3346157670021,
@@ -27177,6 +27335,24 @@
       "Taco Bell",
       "North Miami Beach",
       "FL"
+    ],
+    [
+      "041646",
+      36.132926,
+      -95.924655,
+      3.29,
+      "Taco Bell",
+      "Tulsa",
+      "OK"
+    ],
+    [
+      "029461",
+      42.340228364929594,
+      -77.33468252426974,
+      3.29,
+      "Taco Bell",
+      "Bath",
+      "NY"
     ],
     [
       "037462",
@@ -27312,6 +27488,15 @@
       "Taco Bell",
       "Oxon Hill",
       "MD"
+    ],
+    [
+      "031685",
+      37.778555249651255,
+      -122.39276120069917,
+      3.69,
+      "Taco Bell Cantina Cantina",
+      "San Francisco",
+      "CA"
     ]
   ],
   "retired_at": null,

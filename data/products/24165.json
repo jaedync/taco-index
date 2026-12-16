@@ -22,12 +22,12 @@
     "max": 8.99,
     "median": 8.99,
     "std_dev": 0.15,
-    "store_count": 124
+    "store_count": 125
   },
   "histogram": [
     {
       "bucket": "$8.69",
-      "count": 58
+      "count": 59
     },
     {
       "bucket": "$8.99",
@@ -38,12 +38,12 @@
     {
       "state": "TN",
       "avg_price": 8.99,
-      "store_count": 61
+      "store_count": 60
     },
     {
       "state": "KY",
       "avg_price": 8.99,
-      "store_count": 5
+      "store_count": 6
     },
     {
       "state": "WI",
@@ -53,7 +53,7 @@
     {
       "state": "MN",
       "avg_price": 8.69,
-      "store_count": 53
+      "store_count": 54
     }
   ],
   "nutrition": {
@@ -179,6 +179,7 @@
     "004039",
     "003371",
     "005644",
+    "030499",
     "003372",
     "023671",
     "031578",
@@ -203,13 +204,6 @@
     "001398"
   ],
   "priciest_stores": [
-    {
-      "store_number": "034360",
-      "name": "Taco Bell",
-      "city": "Lebanon",
-      "state": "TN",
-      "price": 8.99
-    },
     {
       "store_number": "034353",
       "name": "Taco Bell",
@@ -272,9 +266,46 @@
       "city": "Nashville",
       "state": "TN",
       "price": 8.99
+    },
+    {
+      "store_number": "039028",
+      "name": "Taco Bell",
+      "city": "Greenbrier",
+      "state": "TN",
+      "price": 8.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "030499",
+      "store_name": "Taco Bell",
+      "city": "Willmar",
+      "state": "MN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 8.69,
+      "observed_at": "2026-12-16T22:08:59.617080+00:00"
+    },
+    {
+      "store_number": "034360",
+      "store_name": "Taco Bell",
+      "city": "Lebanon",
+      "state": "TN",
+      "change_type": "item_removed",
+      "old_price": 8.99,
+      "new_price": null,
+      "observed_at": "2026-12-15T21:48:51.995367+00:00"
+    },
+    {
+      "store_number": "034439",
+      "store_name": "Taco Bell",
+      "city": "Hopkinsville",
+      "state": "KY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 8.99,
+      "observed_at": "2026-12-15T21:48:49.033794+00:00"
+    },
     {
       "store_number": "030499",
       "store_name": "Taco Bell",
@@ -1897,8 +1928,8 @@
     }
   ],
   "activity_summary": {
-    "added": 143,
-    "removed": 19,
+    "added": 145,
+    "removed": 20,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -2242,6 +2273,15 @@
       8.69,
       "Taco Bell",
       "Eagan",
+      "MN"
+    ],
+    [
+      "030499",
+      45.09886088468268,
+      -95.03916128422134,
+      8.69,
+      "Taco Bell",
+      "Willmar",
       "MN"
     ],
     [
@@ -2803,6 +2843,15 @@
       "TN"
     ],
     [
+      "034439",
+      36.87077202271862,
+      -87.49937645626233,
+      8.99,
+      "Taco Bell",
+      "Hopkinsville",
+      "KY"
+    ],
+    [
       "004386",
       36.03473712167161,
       -86.79206721024002,
@@ -3025,15 +3074,6 @@
       8.99,
       "Taco Bell",
       "Murfreesboro",
-      "TN"
-    ],
-    [
-      "034360",
-      36.18399148877603,
-      -86.29749468998403,
-      8.99,
-      "Taco Bell",
-      "Lebanon",
       "TN"
     ]
   ],

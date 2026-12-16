@@ -22,12 +22,12 @@
     "max": 4.59,
     "median": 4.59,
     "std_dev": 0.0,
-    "store_count": 1
+    "store_count": 3
   },
   "histogram": [
     {
       "bucket": "$4.59",
-      "count": 1
+      "count": 3
     }
   ],
   "state_prices": [],
@@ -47,26 +47,76 @@
   },
   "cheapest_stores": [
     {
-      "store_number": "041637",
+      "store_number": "041640",
       "name": "Taco Bell",
-      "city": "Otisville",
+      "city": "Grand Blanc",
       "state": "MI",
       "price": 4.59
-    }
-  ],
-  "min_price_store_numbers": [
-    "041637"
-  ],
-  "priciest_stores": [
+    },
     {
       "store_number": "041637",
       "name": "Taco Bell",
       "city": "Otisville",
       "state": "MI",
       "price": 4.59
+    },
+    {
+      "store_number": "001288",
+      "name": "Taco Bell",
+      "city": "Saginaw",
+      "state": "MI",
+      "price": 4.59
+    }
+  ],
+  "min_price_store_numbers": [
+    "041640",
+    "041637",
+    "001288"
+  ],
+  "priciest_stores": [
+    {
+      "store_number": "001288",
+      "name": "Taco Bell",
+      "city": "Saginaw",
+      "state": "MI",
+      "price": 4.59
+    },
+    {
+      "store_number": "041637",
+      "name": "Taco Bell",
+      "city": "Otisville",
+      "state": "MI",
+      "price": 4.59
+    },
+    {
+      "store_number": "041640",
+      "name": "Taco Bell",
+      "city": "Grand Blanc",
+      "state": "MI",
+      "price": 4.59
     }
   ],
   "price_changes": [
+    {
+      "store_number": "001288",
+      "store_name": "Taco Bell",
+      "city": "Saginaw",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 4.59,
+      "observed_at": "2026-12-16T22:08:23.996066+00:00"
+    },
+    {
+      "store_number": "041640",
+      "store_name": "Taco Bell",
+      "city": "Grand Blanc",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 4.59,
+      "observed_at": "2026-12-15T21:47:45.349559+00:00"
+    },
     {
       "store_number": "041637",
       "store_name": "Taco Bell",
@@ -2449,7 +2499,7 @@
     }
   ],
   "activity_summary": {
-    "added": 120,
+    "added": 122,
     "removed": 118,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -2460,12 +2510,30 @@
   "combo_groups": [],
   "map_data": [
     [
+      "041640",
+      42.915398124486885,
+      -83.7241946326553,
+      4.59,
+      "Taco Bell",
+      "Grand Blanc",
+      "MI"
+    ],
+    [
       "041637",
       43.16321471676148,
       -83.5243732030411,
       4.59,
       "Taco Bell",
       "Otisville",
+      "MI"
+    ],
+    [
+      "001288",
+      43.43724058123171,
+      -84.01602655649185,
+      4.59,
+      "Taco Bell",
+      "Saginaw",
       "MI"
     ]
   ],

@@ -12,22 +12,22 @@
   "is_vegetarian": false,
   "is_meatless": false,
   "is_limited": false,
-  "peak_30d_pct": 0.3,
+  "peak_30d_pct": 0.2,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-09-17T21:51:06.559598+00:00",
-  "availability_pct": 0.1,
+  "availability_pct": 0.0,
   "price_stats": {
-    "avg": 3.74,
+    "avg": 3.82,
     "min": 3.49,
     "max": 3.99,
-    "median": 3.74,
+    "median": 3.99,
     "std_dev": 0.29,
-    "store_count": 4
+    "store_count": 3
   },
   "histogram": [
     {
       "bucket": "$3.49",
-      "count": 2
+      "count": 1
     },
     {
       "bucket": "$3.99",
@@ -58,13 +58,6 @@
       "price": 3.49
     },
     {
-      "store_number": "032897",
-      "name": "Taco Bell",
-      "city": "Las Vegas",
-      "state": "NV",
-      "price": 3.49
-    },
-    {
       "store_number": "040343",
       "name": "Taco Bell - Live M\u00e1s Caf\u00e9",
       "city": "Las Vegas",
@@ -80,8 +73,7 @@
     }
   ],
   "min_price_store_numbers": [
-    "031880",
-    "032897"
+    "031880"
   ],
   "priciest_stores": [
     {
@@ -99,13 +91,6 @@
       "price": 3.99
     },
     {
-      "store_number": "032897",
-      "name": "Taco Bell",
-      "city": "Las Vegas",
-      "state": "NV",
-      "price": 3.49
-    },
-    {
       "store_number": "031880",
       "name": "Taco Bell",
       "city": "Las Vegas",
@@ -114,6 +99,16 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "032897",
+      "store_name": "Taco Bell",
+      "city": "Las Vegas",
+      "state": "NV",
+      "change_type": "item_removed",
+      "old_price": 3.49,
+      "new_price": null,
+      "observed_at": "2026-12-16T22:09:37.100559+00:00"
+    },
     {
       "store_number": "032295",
       "store_name": "Taco Bell",
@@ -2377,7 +2372,7 @@
   ],
   "activity_summary": {
     "added": 115,
-    "removed": 111,
+    "removed": 112,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -2390,15 +2385,6 @@
       "031880",
       36.17312742658736,
       -115.0957801938057,
-      3.49,
-      "Taco Bell",
-      "Las Vegas",
-      "NV"
-    ],
-    [
-      "032897",
-      36.15926480913103,
-      -115.12003824447746,
       3.49,
       "Taco Bell",
       "Las Vegas",

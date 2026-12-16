@@ -24,19 +24,19 @@
     "max": 7.0,
     "median": 7.0,
     "std_dev": 0.0,
-    "store_count": 24
+    "store_count": 27
   },
   "histogram": [
     {
       "bucket": "$7.00",
-      "count": 24
+      "count": 27
     }
   ],
   "state_prices": [
     {
       "state": "OK",
       "avg_price": 7.0,
-      "store_count": 24
+      "store_count": 27
     }
   ],
   "nutrition": {
@@ -65,6 +65,13 @@
       "store_number": "031460",
       "name": "Taco Bell",
       "city": "Oklahoma City",
+      "state": "OK",
+      "price": 7.0
+    },
+    {
+      "store_number": "028019",
+      "name": "Taco Bell",
+      "city": "Enid",
       "state": "OK",
       "price": 7.0
     },
@@ -116,18 +123,12 @@
       "city": "Del City",
       "state": "OK",
       "price": 7.0
-    },
-    {
-      "store_number": "030377",
-      "name": "Taco Bell",
-      "city": "Oklahoma City",
-      "state": "OK",
-      "price": 7.0
     }
   ],
   "min_price_store_numbers": [
     "030397",
     "031460",
+    "028019",
     "030387",
     "030394",
     "033288",
@@ -135,8 +136,9 @@
     "033280",
     "030384",
     "033285",
-    "030377",
+    "033500",
     "034943",
+    "030392",
     "030382",
     "039138",
     "028361",
@@ -146,6 +148,7 @@
     "030381",
     "033282",
     "037708",
+    "033281",
     "030395",
     "030378",
     "035341",
@@ -177,6 +180,13 @@
       "store_number": "030395",
       "name": "Taco Bell",
       "city": "Oklahoma City",
+      "state": "OK",
+      "price": 7.0
+    },
+    {
+      "store_number": "033281",
+      "name": "Taco Bell",
+      "city": "Norman",
       "state": "OK",
       "price": 7.0
     },
@@ -214,16 +224,59 @@
       "city": "Moore",
       "state": "OK",
       "price": 7.0
-    },
-    {
-      "store_number": "033292",
-      "name": "Taco Bell",
-      "city": "Norman",
-      "state": "OK",
-      "price": 7.0
     }
   ],
   "price_changes": [
+    {
+      "store_number": "030392",
+      "store_name": "Taco Bell",
+      "city": "Ponca City",
+      "state": "OK",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 7.0,
+      "observed_at": "2026-12-16T22:09:21.201944+00:00"
+    },
+    {
+      "store_number": "033500",
+      "store_name": "Taco Bell",
+      "city": "Guthrie",
+      "state": "OK",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 7.0,
+      "observed_at": "2026-12-16T22:09:00.711661+00:00"
+    },
+    {
+      "store_number": "028019",
+      "store_name": "Taco Bell",
+      "city": "Enid",
+      "state": "OK",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 7.0,
+      "observed_at": "2026-12-16T22:08:32.779157+00:00"
+    },
+    {
+      "store_number": "033281",
+      "store_name": "Taco Bell",
+      "city": "Norman",
+      "state": "OK",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 7.0,
+      "observed_at": "2026-12-15T21:50:10.979838+00:00"
+    },
+    {
+      "store_number": "030377",
+      "store_name": "Taco Bell",
+      "city": "Oklahoma City",
+      "state": "OK",
+      "change_type": "item_removed",
+      "old_price": 7.0,
+      "new_price": null,
+      "observed_at": "2026-12-15T21:50:09.967047+00:00"
+    },
     {
       "store_number": "028361",
       "store_name": "Taco Bell",
@@ -1376,12 +1429,12 @@
     }
   ],
   "activity_summary": {
-    "added": 66,
-    "removed": 49,
+    "added": 70,
+    "removed": 50,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
-  "calories_from_menu": 920,
+  "calories_from_menu": 0,
   "calories_min": 920,
   "calories_max": 1200,
   "combo_groups": [
@@ -1433,6 +1486,15 @@
       7.0,
       "Taco Bell",
       "Oklahoma City",
+      "OK"
+    ],
+    [
+      "028019",
+      36.39301532321383,
+      -97.89064475926838,
+      7.0,
+      "Taco Bell",
+      "Enid",
       "OK"
     ],
     [
@@ -1499,12 +1561,12 @@
       "OK"
     ],
     [
-      "030377",
-      35.492975342988565,
-      -97.51663152875153,
+      "033500",
+      35.85858525937852,
+      -97.4248494207859,
       7.0,
       "Taco Bell",
-      "Oklahoma City",
+      "Guthrie",
       "OK"
     ],
     [
@@ -1514,6 +1576,15 @@
       7.0,
       "Taco Bell",
       "Cushing",
+      "OK"
+    ],
+    [
+      "030392",
+      36.738192001107684,
+      -97.06987380981445,
+      7.0,
+      "Taco Bell",
+      "Ponca City",
       "OK"
     ],
     [
@@ -1595,6 +1666,15 @@
       7.0,
       "Taco Bell",
       "Pauls Valley",
+      "OK"
+    ],
+    [
+      "033281",
+      35.204353906453036,
+      -97.47369240011874,
+      7.0,
+      "Taco Bell",
+      "Norman",
       "OK"
     ],
     [

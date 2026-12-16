@@ -13,17 +13,17 @@
   "is_vegetarian": false,
   "is_meatless": false,
   "is_limited": false,
-  "peak_30d_pct": 0.5,
+  "peak_30d_pct": 0.6,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-03-30T00:40:09.997470+00:00",
-  "availability_pct": 0.5,
+  "availability_pct": 0.6,
   "price_stats": {
-    "avg": 7.97,
+    "avg": 8.12,
     "min": 6.49,
     "max": 11.99,
-    "median": 7.44,
-    "std_dev": 1.5,
-    "store_count": 42
+    "median": 7.49,
+    "std_dev": 1.51,
+    "store_count": 47
   },
   "histogram": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "bucket": "$7.89",
-      "count": 1
+      "count": 2
     },
     {
       "bucket": "$8.99",
@@ -76,11 +76,11 @@
     },
     {
       "bucket": "$9.49",
-      "count": 1
+      "count": 3
     },
     {
       "bucket": "$9.99",
-      "count": 4
+      "count": 6
     },
     {
       "bucket": "$11.99",
@@ -90,8 +90,8 @@
   "state_prices": [
     {
       "state": "NY",
-      "avg_price": 7.91,
-      "store_count": 22
+      "avg_price": 8.18,
+      "store_count": 27
     }
   ],
   "nutrition": {
@@ -207,6 +207,20 @@
       "price": 11.99
     },
     {
+      "store_number": "034298",
+      "name": "Taco Bell",
+      "city": "New York",
+      "state": "NY",
+      "price": 9.99
+    },
+    {
+      "store_number": "035896",
+      "name": "Taco Bell",
+      "city": "New York",
+      "state": "NY",
+      "price": 9.99
+    },
+    {
       "store_number": "036708",
       "name": "Taco Bell",
       "city": "New York",
@@ -240,23 +254,99 @@
       "city": "East Elmhurst",
       "state": "NY",
       "price": 9.49
-    },
-    {
-      "store_number": "038758",
-      "name": "Taco Bell",
-      "city": "New York",
-      "state": "NY",
-      "price": 9.09
-    },
-    {
-      "store_number": "030479",
-      "name": "Taco Bell",
-      "city": "Sacramento",
-      "state": "CA",
-      "price": 8.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "034298",
+      "store_name": "Taco Bell",
+      "city": "New York",
+      "state": "NY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 9.99,
+      "observed_at": "2026-12-16T22:09:38.293507+00:00"
+    },
+    {
+      "store_number": "036773",
+      "store_name": "Taco Bell",
+      "city": "New York",
+      "state": "NY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 9.99,
+      "observed_at": "2026-12-16T22:07:20.910765+00:00"
+    },
+    {
+      "store_number": "037832",
+      "store_name": "Taco Bell",
+      "city": "Brooklyn",
+      "state": "NY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 7.89,
+      "observed_at": "2026-12-15T21:48:53.314543+00:00"
+    },
+    {
+      "store_number": "036773",
+      "store_name": "Taco Bell",
+      "city": "New York",
+      "state": "NY",
+      "change_type": "item_removed",
+      "old_price": 9.99,
+      "new_price": null,
+      "observed_at": "2026-12-15T21:48:29.834971+00:00"
+    },
+    {
+      "store_number": "041334",
+      "store_name": "Taco Bell",
+      "city": "Brooklyn",
+      "state": "NY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 7.89,
+      "observed_at": "2026-12-15T21:48:26.395640+00:00"
+    },
+    {
+      "store_number": "036317",
+      "store_name": "Taco Bell",
+      "city": "Rego Park",
+      "state": "NY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 9.49,
+      "observed_at": "2026-12-15T21:48:14.737518+00:00"
+    },
+    {
+      "store_number": "036027",
+      "store_name": "Taco Bell",
+      "city": "Astoria",
+      "state": "NY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 9.49,
+      "observed_at": "2026-12-15T21:48:11.068494+00:00"
+    },
+    {
+      "store_number": "035336",
+      "store_name": "Taco Bell",
+      "city": "New York",
+      "state": "NY",
+      "change_type": "item_removed",
+      "old_price": 7.89,
+      "new_price": null,
+      "observed_at": "2026-12-15T21:48:09.216559+00:00"
+    },
+    {
+      "store_number": "035896",
+      "store_name": "Taco Bell",
+      "city": "New York",
+      "state": "NY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 9.99,
+      "observed_at": "2026-12-15T21:48:04.815396+00:00"
+    },
     {
       "store_number": "034274",
       "store_name": "Taco Bell Cantina Cantina",
@@ -31749,8 +31839,8 @@
     }
   ],
   "activity_summary": {
-    "added": 1563,
-    "removed": 1573,
+    "added": 1570,
+    "removed": 1575,
     "price_changed": 13,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -32039,12 +32129,21 @@
       "NY"
     ],
     [
-      "035336",
-      40.70847127284533,
-      -74.00504528587913,
+      "037832",
+      40.70879208796513,
+      -73.95847624080733,
       7.89,
       "Taco Bell",
-      "New York",
+      "Brooklyn",
+      "NY"
+    ],
+    [
+      "041334",
+      40.69229211177486,
+      -73.99141198374691,
+      7.89,
+      "Taco Bell",
+      "Brooklyn",
       "NY"
     ],
     [
@@ -32063,6 +32162,24 @@
       9.09,
       "Taco Bell",
       "New York",
+      "NY"
+    ],
+    [
+      "036027",
+      40.77574772202303,
+      -73.91154819819167,
+      9.49,
+      "Taco Bell",
+      "Astoria",
+      "NY"
+    ],
+    [
+      "036317",
+      40.72940057187033,
+      -73.8624363824434,
+      9.49,
+      "Taco Bell",
+      "Rego Park",
       "NY"
     ],
     [
@@ -32105,6 +32222,24 @@
       "036708",
       40.76106882287041,
       -73.96878811804183,
+      9.99,
+      "Taco Bell",
+      "New York",
+      "NY"
+    ],
+    [
+      "035896",
+      40.776311888569296,
+      -73.95263852392519,
+      9.99,
+      "Taco Bell",
+      "New York",
+      "NY"
+    ],
+    [
+      "034298",
+      40.73426473770951,
+      -73.98074499963467,
       9.99,
       "Taco Bell",
       "New York",

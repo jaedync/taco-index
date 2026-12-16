@@ -12,17 +12,17 @@
   "is_vegetarian": false,
   "is_meatless": false,
   "is_limited": false,
-  "peak_30d_pct": 5.3,
+  "peak_30d_pct": 5.4,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-03-30T00:40:08.717341+00:00",
-  "availability_pct": 5.7,
+  "availability_pct": 5.8,
   "price_stats": {
     "avg": 1.03,
     "min": 0.35,
     "max": 1.59,
     "median": 0.95,
     "std_dev": 0.22,
-    "store_count": 446
+    "store_count": 449
   },
   "histogram": [
     {
@@ -31,7 +31,7 @@
     },
     {
       "bucket": "$0.50",
-      "count": 1
+      "count": 2
     },
     {
       "bucket": "$0.60",
@@ -59,11 +59,11 @@
     },
     {
       "bucket": "$0.90",
-      "count": 150
+      "count": 151
     },
     {
       "bucket": "$0.95",
-      "count": 46
+      "count": 47
     },
     {
       "bucket": "$0.98",
@@ -75,7 +75,7 @@
     },
     {
       "bucket": "$1.00",
-      "count": 88
+      "count": 87
     },
     {
       "bucket": "$1.10",
@@ -95,7 +95,7 @@
     },
     {
       "bucket": "$1.49",
-      "count": 66
+      "count": 67
     },
     {
       "bucket": "$1.59",
@@ -106,7 +106,7 @@
     {
       "state": "MI",
       "avg_price": 1.22,
-      "store_count": 115
+      "store_count": 116
     },
     {
       "state": "KY",
@@ -115,23 +115,23 @@
     },
     {
       "state": "IL",
-      "avg_price": 1.07,
-      "store_count": 27
+      "avg_price": 1.06,
+      "store_count": 28
     },
     {
       "state": "AL",
       "avg_price": 1.01,
-      "store_count": 14
+      "store_count": 13
+    },
+    {
+      "state": "MO",
+      "avg_price": 0.98,
+      "store_count": 20
     },
     {
       "state": "IN",
       "avg_price": 0.98,
       "store_count": 47
-    },
-    {
-      "state": "MO",
-      "avg_price": 0.98,
-      "store_count": 19
     },
     {
       "state": "OH",
@@ -146,12 +146,12 @@
     {
       "state": "TX",
       "avg_price": 0.95,
-      "store_count": 9
+      "store_count": 8
     },
     {
       "state": "KS",
       "avg_price": 0.92,
-      "store_count": 10
+      "store_count": 11
     },
     {
       "state": "NE",
@@ -169,11 +169,6 @@
       "store_count": 14
     },
     {
-      "state": "AR",
-      "avg_price": 0.9,
-      "store_count": 5
-    },
-    {
       "state": "OK",
       "avg_price": 0.9,
       "store_count": 44
@@ -185,8 +180,8 @@
     },
     {
       "state": "SC",
-      "avg_price": 0.81,
-      "store_count": 7
+      "avg_price": 0.78,
+      "store_count": 8
     }
   ],
   "nutrition": {
@@ -215,6 +210,13 @@
       "store_number": "031785",
       "name": "Taco Bell",
       "city": "Lexington",
+      "state": "SC",
+      "price": 0.5
+    },
+    {
+      "store_number": "031435",
+      "name": "Taco Bell",
+      "city": "Greer",
       "state": "SC",
       "price": 0.5
     },
@@ -264,13 +266,6 @@
       "store_number": "036432",
       "name": "Taco Bell",
       "city": "Waukesha",
-      "state": "WI",
-      "price": 0.75
-    },
-    {
-      "store_number": "038991",
-      "name": "Taco Bell",
-      "city": "West Milwaukee",
       "state": "WI",
       "price": 0.75
     }
@@ -351,6 +346,96 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "033582",
+      "store_name": "Taco Bell",
+      "city": "Parsons",
+      "state": "KS",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.9,
+      "observed_at": "2026-12-16T22:09:36.134032+00:00"
+    },
+    {
+      "store_number": "031435",
+      "store_name": "Taco Bell",
+      "city": "Greer",
+      "state": "SC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.5,
+      "observed_at": "2026-12-16T22:09:18.949947+00:00"
+    },
+    {
+      "store_number": "029663",
+      "store_name": "Taco Bell",
+      "city": "Saint Louis",
+      "state": "MO",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.0,
+      "observed_at": "2026-12-16T22:08:30.987162+00:00"
+    },
+    {
+      "store_number": "027641",
+      "store_name": "Taco Bell",
+      "city": "Virginia Beach",
+      "state": "VA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.95,
+      "observed_at": "2026-12-16T22:08:23.491463+00:00"
+    },
+    {
+      "store_number": "041875",
+      "store_name": "Taco Bell",
+      "city": "Fort Gratiot",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.49,
+      "observed_at": "2026-12-16T22:07:50.414732+00:00"
+    },
+    {
+      "store_number": "027109",
+      "store_name": "Taco Bell",
+      "city": "Webster",
+      "state": "TX",
+      "change_type": "item_removed",
+      "old_price": 1.0,
+      "new_price": null,
+      "observed_at": "2026-12-16T22:07:46.062350+00:00"
+    },
+    {
+      "store_number": "042469",
+      "store_name": "Taco Bell",
+      "city": "Chelsea",
+      "state": "AL",
+      "change_type": "item_removed",
+      "old_price": 1.0,
+      "new_price": null,
+      "observed_at": "2026-12-16T22:07:11.855257+00:00"
+    },
+    {
+      "store_number": "043025",
+      "store_name": "Taco Bell",
+      "city": "Macomb",
+      "state": "IL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.9,
+      "observed_at": "2026-12-15T21:49:37.849611+00:00"
+    },
+    {
+      "store_number": "042090",
+      "store_name": "Taco Bell",
+      "city": "Little Rock",
+      "state": "AR",
+      "change_type": "item_removed",
+      "old_price": 0.9,
+      "new_price": null,
+      "observed_at": "2026-12-15T21:47:55.533439+00:00"
+    },
     {
       "store_number": "043488",
       "store_name": "Taco Bell",
@@ -28313,8 +28398,8 @@
     }
   ],
   "activity_summary": {
-    "added": 1526,
-    "removed": 1269,
+    "added": 1532,
+    "removed": 1272,
     "price_changed": 1,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -28339,6 +28424,15 @@
       0.5,
       "Taco Bell",
       "Lexington",
+      "SC"
+    ],
+    [
+      "031435",
+      34.9414881195399,
+      -82.25895244368459,
+      0.5,
+      "Taco Bell",
+      "Greer",
       "SC"
     ],
     [
@@ -29341,15 +29435,6 @@
       "OK"
     ],
     [
-      "042090",
-      34.669746,
-      -92.377297,
-      0.9,
-      "Taco Bell",
-      "Little Rock",
-      "AR"
-    ],
-    [
       "038800",
       38.66947611818567,
       -86.91522915348777,
@@ -29764,6 +29849,15 @@
       "IN"
     ],
     [
+      "043025",
+      40.45912778930967,
+      -90.67748503846553,
+      0.9,
+      "Taco Bell",
+      "Macomb",
+      "IL"
+    ],
+    [
       "033793",
       40.0490218844333,
       -84.22610633076602,
@@ -30086,6 +30180,15 @@
       "Taco Bell",
       "Austin",
       "MN"
+    ],
+    [
+      "033582",
+      37.34224726372693,
+      -95.25867769444275,
+      0.9,
+      "Taco Bell",
+      "Parsons",
+      "KS"
     ],
     [
       "041086",
@@ -30502,6 +30605,15 @@
       "OH"
     ],
     [
+      "027641",
+      36.90594685598158,
+      -76.15080495180337,
+      0.95,
+      "Taco Bell",
+      "Virginia Beach",
+      "VA"
+    ],
+    [
       "031450",
       37.981232772108676,
       -122.06749427858549,
@@ -30833,15 +30945,6 @@
       "Taco Bell",
       "Painesville",
       "OH"
-    ],
-    [
-      "042469",
-      33.34907000027268,
-      -86.63054353254088,
-      1.0,
-      "Taco Bell",
-      "Chelsea",
-      "AL"
     ],
     [
       "037153",
@@ -31312,6 +31415,15 @@
       "TN"
     ],
     [
+      "029663",
+      38.54767634279575,
+      -90.29190503063552,
+      1.0,
+      "Taco Bell",
+      "Saint Louis",
+      "MO"
+    ],
+    [
       "033866",
       40.033675,
       -105.259074,
@@ -31328,15 +31440,6 @@
       "Taco Bell",
       "Youngstown",
       "OH"
-    ],
-    [
-      "027109",
-      29.55568602423128,
-      -95.15313555849113,
-      1.0,
-      "Taco Bell",
-      "Webster",
-      "TX"
     ],
     [
       "033650",
@@ -31978,6 +32081,15 @@
       "MI"
     ],
     [
+      "041875",
+      43.02456381414757,
+      -82.45632998180554,
+      1.49,
+      "Taco Bell",
+      "Fort Gratiot",
+      "MI"
+    ],
+    [
       "005228",
       42.28927944668305,
       -83.84088374210023,
@@ -32339,6 +32451,6 @@
     ]
   ],
   "retired_at": "2026-04-16T21:12:51.589918+00:00",
-  "last_seen_date": "2026-12-14",
+  "last_seen_date": "2026-12-16",
   "peak_availability_pct": 13.6
 }

@@ -13,16 +13,16 @@
   "is_meatless": false,
   "is_limited": false,
   "peak_30d_pct": 11.5,
-  "recent_price_change_pct": 0.0274,
+  "recent_price_change_pct": 0.0282,
   "first_seen_at": "2026-11-12T22:21:34.989342+00:00",
-  "availability_pct": 1.8,
+  "availability_pct": 3.1,
   "price_stats": {
-    "avg": 2.86,
+    "avg": 2.88,
     "min": 1.99,
-    "max": 3.29,
+    "max": 3.49,
     "median": 2.89,
-    "std_dev": 0.24,
-    "store_count": 143
+    "std_dev": 0.23,
+    "store_count": 241
   },
   "histogram": [
     {
@@ -31,27 +31,31 @@
     },
     {
       "bucket": "$2.19",
+      "count": 2
+    },
+    {
+      "bucket": "$2.39",
       "count": 1
     },
     {
       "bucket": "$2.49",
-      "count": 11
+      "count": 14
     },
     {
       "bucket": "$2.59",
-      "count": 3
+      "count": 4
     },
     {
       "bucket": "$2.69",
-      "count": 20
+      "count": 29
     },
     {
       "bucket": "$2.79",
-      "count": 30
+      "count": 54
     },
     {
       "bucket": "$2.89",
-      "count": 18
+      "count": 45
     },
     {
       "bucket": "$2.90",
@@ -59,15 +63,15 @@
     },
     {
       "bucket": "$2.94",
-      "count": 1
+      "count": 2
     },
     {
       "bucket": "$2.95",
-      "count": 1
+      "count": 2
     },
     {
       "bucket": "$2.99",
-      "count": 27
+      "count": 42
     },
     {
       "bucket": "$3.09",
@@ -79,58 +83,107 @@
     },
     {
       "bucket": "$3.19",
-      "count": 19
+      "count": 24
     },
     {
       "bucket": "$3.29",
-      "count": 5
+      "count": 13
+    },
+    {
+      "bucket": "$3.49",
+      "count": 2
     }
   ],
   "state_prices": [
     {
       "state": "CA",
-      "avg_price": 3.09,
-      "store_count": 26
+      "avg_price": 3.08,
+      "store_count": 39
     },
     {
       "state": "MI",
-      "avg_price": 3.09,
-      "store_count": 7
-    },
-    {
-      "state": "NY",
-      "avg_price": 2.98,
-      "store_count": 6
+      "avg_price": 3.03,
+      "store_count": 18
     },
     {
       "state": "NJ",
       "avg_price": 2.98,
-      "store_count": 7
+      "store_count": 10
     },
     {
-      "state": "VA",
-      "avg_price": 2.87,
+      "state": "PA",
+      "avg_price": 2.96,
       "store_count": 6
     },
     {
-      "state": "TX",
-      "avg_price": 2.76,
+      "state": "NY",
+      "avg_price": 2.96,
+      "store_count": 12
+    },
+    {
+      "state": "WA",
+      "avg_price": 2.94,
+      "store_count": 7
+    },
+    {
+      "state": "MO",
+      "avg_price": 2.94,
+      "store_count": 6
+    },
+    {
+      "state": "OR",
+      "avg_price": 2.93,
+      "store_count": 7
+    },
+    {
+      "state": "IL",
+      "avg_price": 2.9,
       "store_count": 9
     },
     {
-      "state": "FL",
-      "avg_price": 2.74,
+      "state": "UT",
+      "avg_price": 2.84,
+      "store_count": 8
+    },
+    {
+      "state": "VA",
+      "avg_price": 2.82,
+      "store_count": 7
+    },
+    {
+      "state": "CO",
+      "avg_price": 2.79,
+      "store_count": 5
+    },
+    {
+      "state": "TX",
+      "avg_price": 2.77,
       "store_count": 10
+    },
+    {
+      "state": "TN",
+      "avg_price": 2.75,
+      "store_count": 5
+    },
+    {
+      "state": "FL",
+      "avg_price": 2.75,
+      "store_count": 17
+    },
+    {
+      "state": "NC",
+      "avg_price": 2.71,
+      "store_count": 8
     },
     {
       "state": "IN",
       "avg_price": 2.67,
-      "store_count": 9
+      "store_count": 10
     },
     {
       "state": "OH",
-      "avg_price": 2.65,
-      "store_count": 10
+      "avg_price": 2.59,
+      "store_count": 15
     }
   ],
   "nutrition": {
@@ -170,6 +223,20 @@
       "price": 2.19
     },
     {
+      "store_number": "022448",
+      "name": "Taco Bell",
+      "city": "Fremont",
+      "state": "OH",
+      "price": 2.19
+    },
+    {
+      "store_number": "021200",
+      "name": "Taco Bell",
+      "city": "Holland",
+      "state": "OH",
+      "price": 2.39
+    },
+    {
       "store_number": "032092",
       "name": "Taco Bell",
       "city": "Portage",
@@ -203,20 +270,6 @@
       "city": "Hope Mills",
       "state": "NC",
       "price": 2.49
-    },
-    {
-      "store_number": "028892",
-      "name": "Taco Bell",
-      "city": "Washington",
-      "state": "IN",
-      "price": 2.49
-    },
-    {
-      "store_number": "002494",
-      "name": "Taco Bell",
-      "city": "Fairlawn",
-      "state": "OH",
-      "price": 2.49
     }
   ],
   "min_price_store_numbers": [
@@ -225,77 +278,1297 @@
   ],
   "priciest_stores": [
     {
+      "store_number": "037328",
+      "name": "Taco Bell Cantina",
+      "city": "Danville",
+      "state": "CA",
+      "price": 3.49
+    },
+    {
+      "store_number": "040890",
+      "name": "Taco Bell Cantina",
+      "city": "Los Angeles",
+      "state": "CA",
+      "price": 3.49
+    },
+    {
+      "store_number": "027897",
+      "name": "Taco Bell",
+      "city": "Manteno",
+      "state": "IL",
+      "price": 3.29
+    },
+    {
+      "store_number": "041875",
+      "name": "Taco Bell",
+      "city": "Fort Gratiot",
+      "state": "MI",
+      "price": 3.29
+    },
+    {
+      "store_number": "036165",
+      "name": "Taco Bell",
+      "city": "San Jose",
+      "state": "CA",
+      "price": 3.29
+    },
+    {
+      "store_number": "037044",
+      "name": "Taco Bell",
+      "city": "Brookline",
+      "state": "MA",
+      "price": 3.29
+    },
+    {
+      "store_number": "031269",
+      "name": "Taco Bell",
+      "city": "Dewitt",
+      "state": "MI",
+      "price": 3.29
+    },
+    {
+      "store_number": "024298",
+      "name": "Taco Bell",
+      "city": "Sheboygan",
+      "state": "WI",
+      "price": 3.29
+    },
+    {
+      "store_number": "042642",
+      "name": "Taco Bell",
+      "city": "Grand Rapids",
+      "state": "MI",
+      "price": 3.29
+    },
+    {
       "store_number": "001264",
       "name": "Taco Bell",
       "city": "Redford",
       "state": "MI",
       "price": 3.29
-    },
-    {
-      "store_number": "041929",
-      "name": "Taco Bell",
-      "city": "Chesapeake",
-      "state": "VA",
-      "price": 3.29
-    },
-    {
-      "store_number": "031392",
-      "name": "Taco Bell",
-      "city": "Monroe",
-      "state": "MI",
-      "price": 3.29
-    },
-    {
-      "store_number": "042637",
-      "name": "Taco Bell",
-      "city": "Frankenmuth",
-      "state": "MI",
-      "price": 3.29
-    },
-    {
-      "store_number": "020299",
-      "name": "Taco Bell",
-      "city": "Mason",
-      "state": "MI",
-      "price": 3.29
-    },
-    {
-      "store_number": "019282",
-      "name": "Taco Bell",
-      "city": "Anchorage",
-      "state": "AK",
-      "price": 3.19
-    },
-    {
-      "store_number": "039814",
-      "name": "Taco Bell",
-      "city": "Ontario",
-      "state": "CA",
-      "price": 3.19
-    },
-    {
-      "store_number": "039788",
-      "name": "Taco Bell",
-      "city": "Simi Valley",
-      "state": "CA",
-      "price": 3.19
-    },
-    {
-      "store_number": "041615",
-      "name": "Taco Bell",
-      "city": "Temecula",
-      "state": "CA",
-      "price": 3.19
-    },
-    {
-      "store_number": "041597",
-      "name": "Taco Bell - Live M\u00e1s Caf\u00e9",
-      "city": "San Diego",
-      "state": "CA",
-      "price": 3.19
     }
   ],
   "price_changes": [
+    {
+      "store_number": "031814",
+      "store_name": "Taco Bell",
+      "city": "Elk Grove",
+      "state": "CA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-16T22:09:38.400131+00:00"
+    },
+    {
+      "store_number": "039117",
+      "store_name": "Taco Bell",
+      "city": "Mt Holly",
+      "state": "NC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-16T22:09:34.725149+00:00"
+    },
+    {
+      "store_number": "030547",
+      "store_name": "Taco Bell",
+      "city": "Fayetteville",
+      "state": "NC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.49,
+      "observed_at": "2026-12-16T22:09:27.088401+00:00"
+    },
+    {
+      "store_number": "033006",
+      "store_name": "Taco Bell",
+      "city": "South Haven",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:09:23.446560+00:00"
+    },
+    {
+      "store_number": "029644",
+      "store_name": "Taco Bell",
+      "city": "Wentzville",
+      "state": "MO",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.69,
+      "observed_at": "2026-12-16T22:09:23.156809+00:00"
+    },
+    {
+      "store_number": "032946",
+      "store_name": "Taco Bell",
+      "city": "Tigard",
+      "state": "OR",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-16T22:09:22.585532+00:00"
+    },
+    {
+      "store_number": "018619",
+      "store_name": "Taco Bell",
+      "city": "Portland",
+      "state": "OR",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.95,
+      "observed_at": "2026-12-16T22:09:21.145969+00:00"
+    },
+    {
+      "store_number": "034167",
+      "store_name": "Taco Bell",
+      "city": "Modesto",
+      "state": "CA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-16T22:09:19.980484+00:00"
+    },
+    {
+      "store_number": "036272",
+      "store_name": "Taco Bell",
+      "city": "New London",
+      "state": "WI",
+      "change_type": "price_change",
+      "old_price": 2.69,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:09:19.412834+00:00"
+    },
+    {
+      "store_number": "025389",
+      "store_name": "Taco Bell",
+      "city": "Draper",
+      "state": "UT",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:09:19.343945+00:00"
+    },
+    {
+      "store_number": "032220",
+      "store_name": "Taco Bell",
+      "city": "Altoona",
+      "state": "PA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-16T22:09:18.783314+00:00"
+    },
+    {
+      "store_number": "023306",
+      "store_name": "Taco Bell",
+      "city": "Thornton",
+      "state": "CO",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:09:14.357504+00:00"
+    },
+    {
+      "store_number": "037473",
+      "store_name": "Taco Bell",
+      "city": "Norfolk",
+      "state": "NE",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:09:13.705937+00:00"
+    },
+    {
+      "store_number": "028899",
+      "store_name": "Taco Bell",
+      "city": "Linton",
+      "state": "IN",
+      "change_type": "item_removed",
+      "old_price": 2.49,
+      "new_price": null,
+      "observed_at": "2026-12-16T22:09:12.623268+00:00"
+    },
+    {
+      "store_number": "043066",
+      "store_name": "Taco Bell",
+      "city": "North Port",
+      "state": "FL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.69,
+      "observed_at": "2026-12-16T22:09:11.719570+00:00"
+    },
+    {
+      "store_number": "031027",
+      "store_name": "Taco Bell",
+      "city": "Milwaukee",
+      "state": "WI",
+      "change_type": "price_change",
+      "old_price": 2.69,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:09:11.695383+00:00"
+    },
+    {
+      "store_number": "033177",
+      "store_name": "Taco Bell",
+      "city": "Clinton",
+      "state": "UT",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-16T22:09:07.691905+00:00"
+    },
+    {
+      "store_number": "004258",
+      "store_name": "Taco Bell",
+      "city": "Miami",
+      "state": "FL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:09:02.347966+00:00"
+    },
+    {
+      "store_number": "027897",
+      "store_name": "Taco Bell",
+      "city": "Manteno",
+      "state": "IL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.29,
+      "observed_at": "2026-12-16T22:09:00.450786+00:00"
+    },
+    {
+      "store_number": "036360",
+      "store_name": "Taco Bell",
+      "city": "Monmouth",
+      "state": "IL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:08:59.201690+00:00"
+    },
+    {
+      "store_number": "019531",
+      "store_name": "Taco Bell",
+      "city": "Pendleton",
+      "state": "OR",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-16T22:08:59.002910+00:00"
+    },
+    {
+      "store_number": "033848",
+      "store_name": "Taco Bell",
+      "city": "Longmont",
+      "state": "CO",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:08:58.700893+00:00"
+    },
+    {
+      "store_number": "031877",
+      "store_name": "Taco Bell",
+      "city": "North Las Vegas",
+      "state": "NV",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-16T22:08:56.615974+00:00"
+    },
+    {
+      "store_number": "022448",
+      "store_name": "Taco Bell",
+      "city": "Fremont",
+      "state": "OH",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.19,
+      "observed_at": "2026-12-16T22:08:54.734559+00:00"
+    },
+    {
+      "store_number": "005192",
+      "store_name": "Taco Bell",
+      "city": "Rocklin",
+      "state": "CA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.59,
+      "observed_at": "2026-12-16T22:08:51.467896+00:00"
+    },
+    {
+      "store_number": "043135",
+      "store_name": "Taco Bell",
+      "city": "Hephzibah",
+      "state": "GA",
+      "change_type": "price_change",
+      "old_price": 2.49,
+      "new_price": 2.69,
+      "observed_at": "2026-12-16T22:08:48.882739+00:00"
+    },
+    {
+      "store_number": "039053",
+      "store_name": "Taco Bell",
+      "city": "Flemington",
+      "state": "NJ",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-16T22:08:45.569144+00:00"
+    },
+    {
+      "store_number": "041190",
+      "store_name": "Taco Bell",
+      "city": "Durango",
+      "state": "CO",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.69,
+      "observed_at": "2026-12-16T22:08:44.856731+00:00"
+    },
+    {
+      "store_number": "036179",
+      "store_name": "Taco Bell",
+      "city": "Chicago",
+      "state": "IL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:08:41.147544+00:00"
+    },
+    {
+      "store_number": "032040",
+      "store_name": "Taco Bell",
+      "city": "Orangeburg",
+      "state": "SC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:08:39.665046+00:00"
+    },
+    {
+      "store_number": "029015",
+      "store_name": "Taco Bell",
+      "city": "Pigeon Forge",
+      "state": "TN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:08:39.144886+00:00"
+    },
+    {
+      "store_number": "029461",
+      "store_name": "Taco Bell",
+      "city": "Bath",
+      "state": "NY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-16T22:08:35.314534+00:00"
+    },
+    {
+      "store_number": "039092",
+      "store_name": "Taco Bell",
+      "city": "Hillsborough",
+      "state": "NJ",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-16T22:08:32.683479+00:00"
+    },
+    {
+      "store_number": "029292",
+      "store_name": "Taco Bell",
+      "city": "Knoxville",
+      "state": "TN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.69,
+      "observed_at": "2026-12-16T22:08:32.373184+00:00"
+    },
+    {
+      "store_number": "041253",
+      "store_name": "Taco Bell",
+      "city": "Loganville",
+      "state": "GA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-16T22:08:29.048774+00:00"
+    },
+    {
+      "store_number": "028763",
+      "store_name": "Taco Bell",
+      "city": "Roseville",
+      "state": "CA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-16T22:08:25.257667+00:00"
+    },
+    {
+      "store_number": "035321",
+      "store_name": "Taco Bell",
+      "city": "Lacey",
+      "state": "WA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-16T22:08:21.749582+00:00"
+    },
+    {
+      "store_number": "040962",
+      "store_name": "Taco Bell",
+      "city": "Franklin",
+      "state": "NC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-16T22:08:19.159256+00:00"
+    },
+    {
+      "store_number": "039960",
+      "store_name": "Taco Bell",
+      "city": "Woodside",
+      "state": "NY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.94,
+      "observed_at": "2026-12-16T22:08:18.632611+00:00"
+    },
+    {
+      "store_number": "040958",
+      "store_name": "Taco Bell",
+      "city": "Whittier",
+      "state": "NC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-16T22:08:17.235508+00:00"
+    },
+    {
+      "store_number": "004615",
+      "store_name": "Taco Bell",
+      "city": "Richmond",
+      "state": "VA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-16T22:08:10.559204+00:00"
+    },
+    {
+      "store_number": "041616",
+      "store_name": "Taco Bell",
+      "city": "Lemon Grove",
+      "state": "CA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.19,
+      "observed_at": "2026-12-16T22:08:10.292124+00:00"
+    },
+    {
+      "store_number": "002873",
+      "store_name": "Taco Bell",
+      "city": "Darien",
+      "state": "IL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:08:09.432596+00:00"
+    },
+    {
+      "store_number": "033102",
+      "store_name": "Taco Bell",
+      "city": "West Palm Beach",
+      "state": "FL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-16T22:08:03.826558+00:00"
+    },
+    {
+      "store_number": "027881",
+      "store_name": "Taco Bell",
+      "city": "Rapid City",
+      "state": "SD",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:08:01.160368+00:00"
+    },
+    {
+      "store_number": "037057",
+      "store_name": "Taco Bell",
+      "city": "Iowa City",
+      "state": "IA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:08:01.106041+00:00"
+    },
+    {
+      "store_number": "036210",
+      "store_name": "Taco Bell",
+      "city": "Rosemont",
+      "state": "IL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:07:57.931604+00:00"
+    },
+    {
+      "store_number": "037094",
+      "store_name": "Taco Bell",
+      "city": "Bronx",
+      "state": "NY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:07:55.432389+00:00"
+    },
+    {
+      "store_number": "028000",
+      "store_name": "Taco Bell",
+      "city": "Canton",
+      "state": "OH",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:07:53.135886+00:00"
+    },
+    {
+      "store_number": "004283",
+      "store_name": "Taco Bell",
+      "city": "Sheffield Village",
+      "state": "OH",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.49,
+      "observed_at": "2026-12-16T22:07:51.670067+00:00"
+    },
+    {
+      "store_number": "040530",
+      "store_name": "Taco Bell",
+      "city": "Cleveland",
+      "state": "OH",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:07:50.419557+00:00"
+    },
+    {
+      "store_number": "041875",
+      "store_name": "Taco Bell",
+      "city": "Fort Gratiot",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.29,
+      "observed_at": "2026-12-16T22:07:50.414732+00:00"
+    },
+    {
+      "store_number": "037839",
+      "store_name": "Taco Bell",
+      "city": "Ann Arbor",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.29,
+      "observed_at": "2026-12-16T22:07:49.903773+00:00"
+    },
+    {
+      "store_number": "022811",
+      "store_name": "Taco Bell - Live M\u00e1s Caf\u00e9",
+      "city": "Spring",
+      "state": "TX",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:07:46.726938+00:00"
+    },
+    {
+      "store_number": "023745",
+      "store_name": "Taco Bell",
+      "city": "Belleville",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:07:43.418557+00:00"
+    },
+    {
+      "store_number": "039000",
+      "store_name": "Taco Bell",
+      "city": "Zeeland",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-16T22:07:38.989645+00:00"
+    },
+    {
+      "store_number": "036165",
+      "store_name": "Taco Bell",
+      "city": "San Jose",
+      "state": "CA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.29,
+      "observed_at": "2026-12-16T22:07:34.484388+00:00"
+    },
+    {
+      "store_number": "037328",
+      "store_name": "Taco Bell Cantina",
+      "city": "Danville",
+      "state": "CA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.49,
+      "observed_at": "2026-12-16T22:07:19.100541+00:00"
+    },
+    {
+      "store_number": "037044",
+      "store_name": "Taco Bell",
+      "city": "Brookline",
+      "state": "MA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.29,
+      "observed_at": "2026-12-16T22:07:09.752428+00:00"
+    },
+    {
+      "store_number": "043148",
+      "store_name": "Taco Bell",
+      "city": "Aiken",
+      "state": "SC",
+      "change_type": "price_change",
+      "old_price": 2.49,
+      "new_price": 2.69,
+      "observed_at": "2026-12-16T22:07:04.485451+00:00"
+    },
+    {
+      "store_number": "036427",
+      "store_name": "Taco Bell",
+      "city": "Rolla",
+      "state": "MO",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-16T22:06:54.244154+00:00"
+    },
+    {
+      "store_number": "029865",
+      "store_name": "Taco Bell",
+      "city": "Miami",
+      "state": "FL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.69,
+      "observed_at": "2026-12-16T22:06:51.276845+00:00"
+    },
+    {
+      "store_number": "035229",
+      "store_name": "Taco Bell",
+      "city": "New Port Richey",
+      "state": "FL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.69,
+      "observed_at": "2026-12-16T22:06:50.922598+00:00"
+    },
+    {
+      "store_number": "035390",
+      "store_name": "Taco Bell",
+      "city": "Farmington",
+      "state": "MO",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-16T22:06:37.080108+00:00"
+    },
+    {
+      "store_number": "041070",
+      "store_name": "Taco Bell",
+      "city": "Newport",
+      "state": "ME",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-16T22:06:02.110283+00:00"
+    },
+    {
+      "store_number": "043165",
+      "store_name": "Taco Bell",
+      "city": "Brigham City",
+      "state": "UT",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-15T21:51:10.338786+00:00"
+    },
+    {
+      "store_number": "018677",
+      "store_name": "Taco Bell",
+      "city": "Bay City",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.49,
+      "observed_at": "2026-12-15T21:50:56.172425+00:00"
+    },
+    {
+      "store_number": "001880",
+      "store_name": "Taco Bell",
+      "city": "East Lansing",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.29,
+      "observed_at": "2026-12-15T21:50:53.808196+00:00"
+    },
+    {
+      "store_number": "031269",
+      "store_name": "Taco Bell",
+      "city": "Dewitt",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.29,
+      "observed_at": "2026-12-15T21:50:51.639148+00:00"
+    },
+    {
+      "store_number": "037394",
+      "store_name": "Taco Bell",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-15T21:50:37.136197+00:00"
+    },
+    {
+      "store_number": "031512",
+      "store_name": "Taco Bell",
+      "city": "Newport Beach",
+      "state": "CA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-15T21:50:35.088082+00:00"
+    },
+    {
+      "store_number": "028899",
+      "store_name": "Taco Bell",
+      "city": "Linton",
+      "state": "IN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.49,
+      "observed_at": "2026-12-15T21:50:33.067160+00:00"
+    },
+    {
+      "store_number": "005360",
+      "store_name": "Taco Bell",
+      "city": "Santa Maria",
+      "state": "CA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-15T21:50:31.727899+00:00"
+    },
+    {
+      "store_number": "037547",
+      "store_name": "Taco Bell",
+      "city": "Phoenix",
+      "state": "AZ",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-15T21:50:29.291264+00:00"
+    },
+    {
+      "store_number": "042954",
+      "store_name": "Taco Bell",
+      "city": "Spartanburg",
+      "state": "SC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.69,
+      "observed_at": "2026-12-15T21:50:21.674629+00:00"
+    },
+    {
+      "store_number": "021472",
+      "store_name": "Taco Bell",
+      "city": "Clermont",
+      "state": "FL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-15T21:50:20.946641+00:00"
+    },
+    {
+      "store_number": "039086",
+      "store_name": "Taco Bell",
+      "city": "Williamsport",
+      "state": "PA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-15T21:50:20.150359+00:00"
+    },
+    {
+      "store_number": "004258",
+      "store_name": "Taco Bell",
+      "city": "Miami",
+      "state": "FL",
+      "change_type": "item_removed",
+      "old_price": 2.79,
+      "new_price": null,
+      "observed_at": "2026-12-15T21:50:19.907673+00:00"
+    },
+    {
+      "store_number": "032940",
+      "store_name": "Taco Bell",
+      "city": "Aloha",
+      "state": "OR",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-15T21:50:19.808574+00:00"
+    },
+    {
+      "store_number": "015937",
+      "store_name": "Taco Bell",
+      "city": "Lake Wales",
+      "state": "FL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.69,
+      "observed_at": "2026-12-15T21:50:17.780655+00:00"
+    },
+    {
+      "store_number": "040795",
+      "store_name": "Taco Bell",
+      "city": "Oceanside",
+      "state": "CA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-15T21:50:17.727526+00:00"
+    },
+    {
+      "store_number": "017398",
+      "store_name": "Taco Bell",
+      "city": "Tampa",
+      "state": "FL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.69,
+      "observed_at": "2026-12-15T21:50:14.150751+00:00"
+    },
+    {
+      "store_number": "016185",
+      "store_name": "Taco Bell",
+      "city": "Willingboro",
+      "state": "NJ",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-15T21:50:13.612369+00:00"
+    },
+    {
+      "store_number": "032151",
+      "store_name": "Taco Bell",
+      "city": "Riverton",
+      "state": "UT",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-15T21:50:12.291943+00:00"
+    },
+    {
+      "store_number": "000328",
+      "store_name": "Taco Bell",
+      "city": "El Paso",
+      "state": "TX",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-15T21:50:11.623730+00:00"
+    },
+    {
+      "store_number": "009587",
+      "store_name": "Taco Bell",
+      "city": "Ithaca",
+      "state": "NY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-15T21:50:09.445472+00:00"
+    },
+    {
+      "store_number": "039797",
+      "store_name": "Taco Bell - Live M\u00e1s Caf\u00e9",
+      "city": "Simi Valley",
+      "state": "CA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.19,
+      "observed_at": "2026-12-15T21:50:05.495083+00:00"
+    },
+    {
+      "store_number": "025498",
+      "store_name": "Taco Bell",
+      "city": "San Diego",
+      "state": "CA",
+      "change_type": "item_removed",
+      "old_price": 2.99,
+      "new_price": null,
+      "observed_at": "2026-12-15T21:50:01.658001+00:00"
+    },
+    {
+      "store_number": "017092",
+      "store_name": "Taco Bell",
+      "city": "Hollywood",
+      "state": "FL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-15T21:49:59.863445+00:00"
+    },
+    {
+      "store_number": "035240",
+      "store_name": "Taco Bell",
+      "city": "Kansas City",
+      "state": "MO",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-15T21:49:57.353284+00:00"
+    },
+    {
+      "store_number": "024298",
+      "store_name": "Taco Bell",
+      "city": "Sheboygan",
+      "state": "WI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.29,
+      "observed_at": "2026-12-15T21:49:54.876224+00:00"
+    },
+    {
+      "store_number": "039999",
+      "store_name": "Taco Bell",
+      "city": "Orchard Park",
+      "state": "NY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.19,
+      "observed_at": "2026-12-15T21:49:51.792766+00:00"
+    },
+    {
+      "store_number": "030768",
+      "store_name": "Taco Bell",
+      "city": "Union City",
+      "state": "CA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.19,
+      "observed_at": "2026-12-15T21:49:46.853657+00:00"
+    },
+    {
+      "store_number": "033516",
+      "store_name": "Taco Bell",
+      "city": "Fredericksburg",
+      "state": "VA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-15T21:49:45.028928+00:00"
+    },
+    {
+      "store_number": "017554",
+      "store_name": "Taco Bell",
+      "city": "Ronkonkoma",
+      "state": "NY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-15T21:49:44.455447+00:00"
+    },
+    {
+      "store_number": "033302",
+      "store_name": "Taco Bell",
+      "city": "Burton",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-15T21:49:40.176330+00:00"
+    },
+    {
+      "store_number": "029831",
+      "store_name": "Taco Bell",
+      "city": "Pullman",
+      "state": "WA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-15T21:49:37.180544+00:00"
+    },
+    {
+      "store_number": "034179",
+      "store_name": "Taco Bell",
+      "city": "Stockton",
+      "state": "CA",
+      "change_type": "item_removed",
+      "old_price": 2.99,
+      "new_price": null,
+      "observed_at": "2026-12-15T21:49:27.661421+00:00"
+    },
+    {
+      "store_number": "032986",
+      "store_name": "Taco Bell",
+      "city": "Wyoming",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-15T21:49:24.075208+00:00"
+    },
+    {
+      "store_number": "015521",
+      "store_name": "Taco Bell",
+      "city": "Saint Helens",
+      "state": "OR",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-15T21:49:21.664905+00:00"
+    },
+    {
+      "store_number": "035315",
+      "store_name": "Taco Bell",
+      "city": "Seattle",
+      "state": "WA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-15T21:49:21.400110+00:00"
+    },
+    {
+      "store_number": "042642",
+      "store_name": "Taco Bell",
+      "city": "Grand Rapids",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.29,
+      "observed_at": "2026-12-15T21:49:19.882752+00:00"
+    },
+    {
+      "store_number": "033160",
+      "store_name": "Taco Bell",
+      "city": "Clearfield",
+      "state": "UT",
+      "change_type": "item_removed",
+      "old_price": 2.89,
+      "new_price": null,
+      "observed_at": "2026-12-15T21:49:17.034165+00:00"
+    },
+    {
+      "store_number": "001872",
+      "store_name": "Taco Bell",
+      "city": "Raleigh",
+      "state": "NC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-15T21:49:16.639936+00:00"
+    },
+    {
+      "store_number": "036158",
+      "store_name": "Taco Bell",
+      "city": "Louisville",
+      "state": "KY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-15T21:49:16.090986+00:00"
+    },
+    {
+      "store_number": "036191",
+      "store_name": "Taco Bell / Long John Silver's",
+      "city": "Chicago",
+      "state": "IL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.79,
+      "observed_at": "2026-12-15T21:49:15.157364+00:00"
+    },
+    {
+      "store_number": "021200",
+      "store_name": "Taco Bell",
+      "city": "Holland",
+      "state": "OH",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.39,
+      "observed_at": "2026-12-15T21:49:12.598127+00:00"
+    },
+    {
+      "store_number": "023049",
+      "store_name": "Taco Bell",
+      "city": "Atascadero",
+      "state": "CA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-15T21:49:09.124863+00:00"
+    },
+    {
+      "store_number": "027040",
+      "store_name": "Taco Bell",
+      "city": "Martin",
+      "state": "TN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-15T21:49:02.527439+00:00"
+    },
+    {
+      "store_number": "032398",
+      "store_name": "Taco Bell",
+      "city": "Waukee",
+      "state": "IA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.19,
+      "observed_at": "2026-12-15T21:48:57.197726+00:00"
+    },
+    {
+      "store_number": "026050",
+      "store_name": "Taco Bell - Live M\u00e1s Caf\u00e9",
+      "city": "La Porte",
+      "state": "TX",
+      "change_type": "item_removed",
+      "old_price": 2.69,
+      "new_price": null,
+      "observed_at": "2026-12-15T21:48:52.163200+00:00"
+    },
+    {
+      "store_number": "039575",
+      "store_name": "Taco Bell",
+      "city": "West Plains",
+      "state": "MO",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-15T21:48:36.783785+00:00"
+    },
+    {
+      "store_number": "037366",
+      "store_name": "Taco Bell",
+      "city": "Uniontown",
+      "state": "OH",
+      "change_type": "item_removed",
+      "old_price": 2.79,
+      "new_price": null,
+      "observed_at": "2026-12-15T21:48:35.777625+00:00"
+    },
+    {
+      "store_number": "041929",
+      "store_name": "Taco Bell",
+      "city": "Chesapeake",
+      "state": "VA",
+      "change_type": "item_removed",
+      "old_price": 3.29,
+      "new_price": null,
+      "observed_at": "2026-12-15T21:48:28.675226+00:00"
+    },
+    {
+      "store_number": "041964",
+      "store_name": "Taco Bell",
+      "city": "Saint Cloud",
+      "state": "FL",
+      "change_type": "item_removed",
+      "old_price": 2.79,
+      "new_price": null,
+      "observed_at": "2026-12-15T21:48:27.177688+00:00"
+    },
+    {
+      "store_number": "036437",
+      "store_name": "Taco Bell",
+      "city": "La Verne",
+      "state": "CA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-15T21:48:17.575236+00:00"
+    },
+    {
+      "store_number": "043148",
+      "store_name": "Taco Bell",
+      "city": "Aiken",
+      "state": "SC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.49,
+      "observed_at": "2026-12-15T21:48:16.206775+00:00"
+    },
+    {
+      "store_number": "035196",
+      "store_name": "Taco Bell",
+      "city": "Bellefontaine",
+      "state": "OH",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.49,
+      "observed_at": "2026-12-15T21:48:04.118951+00:00"
+    },
+    {
+      "store_number": "035390",
+      "store_name": "Taco Bell",
+      "city": "Farmington",
+      "state": "MO",
+      "change_type": "item_removed",
+      "old_price": 2.99,
+      "new_price": null,
+      "observed_at": "2026-12-15T21:48:00.138170+00:00"
+    },
+    {
+      "store_number": "033583",
+      "store_name": "Taco Bell",
+      "city": "New Albany",
+      "state": "IN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.69,
+      "observed_at": "2026-12-15T21:47:57.750347+00:00"
+    },
+    {
+      "store_number": "040295",
+      "store_name": "Taco Bell",
+      "city": "Roy",
+      "state": "UT",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-15T21:47:51.809586+00:00"
+    },
+    {
+      "store_number": "040890",
+      "store_name": "Taco Bell Cantina",
+      "city": "Los Angeles",
+      "state": "CA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.49,
+      "observed_at": "2026-12-15T21:47:51.686588+00:00"
+    },
     {
       "store_number": "015885",
       "store_name": "Taco Bell",
@@ -27798,9 +29071,9 @@
     }
   ],
   "activity_summary": {
-    "added": 1446,
-    "removed": 1303,
-    "price_changed": 1,
+    "added": 1554,
+    "removed": 1313,
+    "price_changed": 5,
     "since": "2026-03-31T00:00:00+00:00"
   },
   "calories_from_menu": 0,
@@ -27833,6 +29106,24 @@
       2.19,
       "Taco Bell",
       "Tiffin",
+      "OH"
+    ],
+    [
+      "022448",
+      41.35923978953679,
+      -83.14333324135987,
+      2.19,
+      "Taco Bell",
+      "Fremont",
+      "OH"
+    ],
+    [
+      "021200",
+      41.6100322827231,
+      -83.7094588906357,
+      2.39,
+      "Taco Bell",
+      "Holland",
       "OH"
     ],
     [
@@ -27908,15 +29199,6 @@
       "OH"
     ],
     [
-      "043135",
-      33.377407060331116,
-      -82.0737755745813,
-      2.49,
-      "Taco Bell",
-      "Hephzibah",
-      "GA"
-    ],
-    [
       "033794",
       39.89688284611762,
       -83.81166917333157,
@@ -27933,6 +29215,42 @@
       "Taco Bell",
       "Fishers",
       "IN"
+    ],
+    [
+      "035196",
+      40.33927887177419,
+      -83.76249309501566,
+      2.49,
+      "Taco Bell",
+      "Bellefontaine",
+      "OH"
+    ],
+    [
+      "018677",
+      43.6151257926232,
+      -83.91407579183578,
+      2.49,
+      "Taco Bell",
+      "Bay City",
+      "MI"
+    ],
+    [
+      "004283",
+      41.42505353796078,
+      -82.07932010293013,
+      2.49,
+      "Taco Bell",
+      "Sheffield Village",
+      "OH"
+    ],
+    [
+      "030547",
+      35.06604338960496,
+      -78.89825105667114,
+      2.49,
+      "Taco Bell",
+      "Fayetteville",
+      "NC"
     ],
     [
       "039762",
@@ -27962,6 +29280,24 @@
       "NC"
     ],
     [
+      "005192",
+      38.7970111529534,
+      -121.26443901661332,
+      2.59,
+      "Taco Bell",
+      "Rocklin",
+      "CA"
+    ],
+    [
+      "043148",
+      33.51436354486988,
+      -81.71513920100077,
+      2.69,
+      "Taco Bell",
+      "Aiken",
+      "SC"
+    ],
+    [
       "029014",
       35.954860301979295,
       -83.93603503704071,
@@ -27989,21 +29325,21 @@
       "FL"
     ],
     [
+      "033583",
+      38.307802642859585,
+      -85.84513538559129,
+      2.69,
+      "Taco Bell",
+      "New Albany",
+      "IN"
+    ],
+    [
       "019252",
       30.049133798997953,
       -95.43046756650256,
       2.69,
       "Taco Bell - Live M\u00e1s Caf\u00e9",
       "Spring",
-      "TX"
-    ],
-    [
-      "026050",
-      29.664543899716055,
-      -95.09931559861116,
-      2.69,
-      "Taco Bell - Live M\u00e1s Caf\u00e9",
-      "La Porte",
       "TX"
     ],
     [
@@ -28070,24 +29406,6 @@
       "FL"
     ],
     [
-      "031027",
-      42.983842408118605,
-      -87.91389644892661,
-      2.69,
-      "Taco Bell",
-      "Milwaukee",
-      "WI"
-    ],
-    [
-      "036272",
-      44.40613613351602,
-      -88.74084770679474,
-      2.69,
-      "Taco Bell",
-      "New London",
-      "WI"
-    ],
-    [
       "034568",
       38.32861923630378,
       -81.59832231236123,
@@ -28124,6 +29442,15 @@
       "IN"
     ],
     [
+      "043135",
+      33.377407060331116,
+      -82.0737755745813,
+      2.69,
+      "Taco Bell",
+      "Hephzibah",
+      "GA"
+    ],
+    [
       "043065",
       27.85871081561891,
       -82.20340908320395,
@@ -28142,6 +29469,96 @@
       "WV"
     ],
     [
+      "017398",
+      27.96269607743591,
+      -82.40230348706518,
+      2.69,
+      "Taco Bell",
+      "Tampa",
+      "FL"
+    ],
+    [
+      "015937",
+      27.893654683142938,
+      -81.55744031956493,
+      2.69,
+      "Taco Bell",
+      "Lake Wales",
+      "FL"
+    ],
+    [
+      "042954",
+      34.982167121858836,
+      -81.96888818289153,
+      2.69,
+      "Taco Bell",
+      "Spartanburg",
+      "SC"
+    ],
+    [
+      "035229",
+      28.21759373654929,
+      -82.68911251109714,
+      2.69,
+      "Taco Bell",
+      "New Port Richey",
+      "FL"
+    ],
+    [
+      "029865",
+      25.5724559920847,
+      -80.37501851889539,
+      2.69,
+      "Taco Bell",
+      "Miami",
+      "FL"
+    ],
+    [
+      "029292",
+      36.00815965030353,
+      -83.97670458610564,
+      2.69,
+      "Taco Bell",
+      "Knoxville",
+      "TN"
+    ],
+    [
+      "041190",
+      37.296222719761985,
+      -107.87236221137391,
+      2.69,
+      "Taco Bell",
+      "Durango",
+      "CO"
+    ],
+    [
+      "043066",
+      27.039059683973136,
+      -82.22432971000671,
+      2.69,
+      "Taco Bell",
+      "North Port",
+      "FL"
+    ],
+    [
+      "029644",
+      38.81176921047911,
+      -90.87198138983695,
+      2.69,
+      "Taco Bell",
+      "Wentzville",
+      "MO"
+    ],
+    [
+      "037057",
+      41.64183230235955,
+      -91.52224481105804,
+      2.79,
+      "Taco Bell",
+      "Iowa City",
+      "IA"
+    ],
+    [
       "002962",
       39.6072694673047,
       -86.3743892553282,
@@ -28151,9 +29568,54 @@
       "IN"
     ],
     [
+      "029015",
+      35.789296992414,
+      -83.55763086679872,
+      2.79,
+      "Taco Bell",
+      "Pigeon Forge",
+      "TN"
+    ],
+    [
       "035325",
       40.85553989575002,
       -73.86794210881968,
+      2.79,
+      "Taco Bell",
+      "Bronx",
+      "NY"
+    ],
+    [
+      "023745",
+      42.224730175482414,
+      -83.4856314762491,
+      2.79,
+      "Taco Bell",
+      "Belleville",
+      "MI"
+    ],
+    [
+      "037473",
+      42.0186139978818,
+      -97.42937006061766,
+      2.79,
+      "Taco Bell",
+      "Norfolk",
+      "NE"
+    ],
+    [
+      "040530",
+      41.447602176636636,
+      -81.56517054140465,
+      2.79,
+      "Taco Bell",
+      "Cleveland",
+      "OH"
+    ],
+    [
+      "037094",
+      40.89282138313724,
+      -73.85743711239971,
       2.79,
       "Taco Bell",
       "Bronx",
@@ -28184,6 +29646,15 @@
       2.79,
       "Taco Bell - Live M\u00e1s Caf\u00e9",
       "Houston",
+      "TX"
+    ],
+    [
+      "022811",
+      30.075174271564272,
+      -95.51512733101845,
+      2.79,
+      "Taco Bell - Live M\u00e1s Caf\u00e9",
+      "Spring",
       "TX"
     ],
     [
@@ -28259,6 +29730,24 @@
       "VA"
     ],
     [
+      "031027",
+      42.983842408118605,
+      -87.91389644892661,
+      2.79,
+      "Taco Bell",
+      "Milwaukee",
+      "WI"
+    ],
+    [
+      "036272",
+      44.40613613351602,
+      -88.74084770679474,
+      2.79,
+      "Taco Bell",
+      "New London",
+      "WI"
+    ],
+    [
       "033019",
       42.942099201300465,
       -85.07526621227953,
@@ -28311,24 +29800,6 @@
       "Taco Bell",
       "Hartselle",
       "AL"
-    ],
-    [
-      "041964",
-      28.303987409427087,
-      -81.23885304982832,
-      2.79,
-      "Taco Bell",
-      "Saint Cloud",
-      "FL"
-    ],
-    [
-      "037366",
-      40.965466583226586,
-      -81.4657526714689,
-      2.79,
-      "Taco Bell",
-      "Uniontown",
-      "OH"
     ],
     [
       "027997",
@@ -28412,6 +29883,177 @@
       "FL"
     ],
     [
+      "036191",
+      41.92421252969922,
+      -87.79155367361068,
+      2.79,
+      "Taco Bell / Long John Silver's",
+      "Chicago",
+      "IL"
+    ],
+    [
+      "032986",
+      42.91240676476649,
+      -85.65277126426932,
+      2.79,
+      "Taco Bell",
+      "Wyoming",
+      "MI"
+    ],
+    [
+      "000328",
+      31.772606730130583,
+      -106.49979610742776,
+      2.79,
+      "Taco Bell",
+      "El Paso",
+      "TX"
+    ],
+    [
+      "032151",
+      40.52255674730708,
+      -111.94543123312972,
+      2.79,
+      "Taco Bell",
+      "Riverton",
+      "UT"
+    ],
+    [
+      "043165",
+      41.48699,
+      -112.02625,
+      2.79,
+      "Taco Bell",
+      "Brigham City",
+      "UT"
+    ],
+    [
+      "039000",
+      42.81166301012327,
+      -85.98939847057564,
+      2.79,
+      "Taco Bell",
+      "Zeeland",
+      "MI"
+    ],
+    [
+      "028000",
+      40.87596010008669,
+      -81.36434952914612,
+      2.79,
+      "Taco Bell",
+      "Canton",
+      "OH"
+    ],
+    [
+      "036210",
+      41.992027616028594,
+      -87.86293915939495,
+      2.79,
+      "Taco Bell",
+      "Rosemont",
+      "IL"
+    ],
+    [
+      "027881",
+      44.087859563724734,
+      -103.19639593362814,
+      2.79,
+      "Taco Bell",
+      "Rapid City",
+      "SD"
+    ],
+    [
+      "002873",
+      41.75237693630584,
+      -87.9733094573021,
+      2.79,
+      "Taco Bell",
+      "Darien",
+      "IL"
+    ],
+    [
+      "032040",
+      33.546534575312734,
+      -80.83066114786561,
+      2.79,
+      "Taco Bell",
+      "Orangeburg",
+      "SC"
+    ],
+    [
+      "036179",
+      41.93840055201599,
+      -87.72226233782021,
+      2.79,
+      "Taco Bell",
+      "Chicago",
+      "IL"
+    ],
+    [
+      "033848",
+      40.14482592340326,
+      -105.12669324874872,
+      2.79,
+      "Taco Bell",
+      "Longmont",
+      "CO"
+    ],
+    [
+      "036360",
+      40.92604600190214,
+      -90.64926087856293,
+      2.79,
+      "Taco Bell",
+      "Monmouth",
+      "IL"
+    ],
+    [
+      "023306",
+      39.945084092238204,
+      -104.93975193055121,
+      2.79,
+      "Taco Bell",
+      "Thornton",
+      "CO"
+    ],
+    [
+      "025389",
+      40.5286378891216,
+      -111.85510636122672,
+      2.79,
+      "Taco Bell",
+      "Draper",
+      "UT"
+    ],
+    [
+      "033006",
+      42.403802328683945,
+      -86.25803037553845,
+      2.79,
+      "Taco Bell",
+      "South Haven",
+      "MI"
+    ],
+    [
+      "036158",
+      38.15673099468493,
+      -85.71212388580534,
+      2.89,
+      "Taco Bell",
+      "Louisville",
+      "KY"
+    ],
+    [
+      "040962",
+      35.18370637706397,
+      -83.35587926686479,
+      2.89,
+      "Taco Bell",
+      "Franklin",
+      "NC"
+    ],
+    [
       "000848",
       42.250590141928726,
       -83.19532196223633,
@@ -28419,6 +30061,15 @@
       "Taco Bell",
       "Lincoln Park",
       "MI"
+    ],
+    [
+      "033102",
+      26.690143207588722,
+      -80.06176642608807,
+      2.89,
+      "Taco Bell",
+      "West Palm Beach",
+      "FL"
     ],
     [
       "042051",
@@ -28556,15 +30207,6 @@
       "WA"
     ],
     [
-      "033160",
-      41.12274815245364,
-      -112.02555437387673,
-      2.89,
-      "Taco Bell",
-      "Clearfield",
-      "UT"
-    ],
-    [
       "002617",
       40.683339616517536,
       -73.35292795303758,
@@ -28572,6 +30214,231 @@
       "Taco Bell",
       "Lindenhurst",
       "NY"
+    ],
+    [
+      "040295",
+      41.1909,
+      -112.046,
+      2.89,
+      "Taco Bell",
+      "Roy",
+      "UT"
+    ],
+    [
+      "036437",
+      34.11753193713504,
+      -117.77656910429079,
+      2.89,
+      "Taco Bell",
+      "La Verne",
+      "CA"
+    ],
+    [
+      "027040",
+      36.34919839614983,
+      -88.8749301515054,
+      2.89,
+      "Taco Bell",
+      "Martin",
+      "TN"
+    ],
+    [
+      "023049",
+      35.48305766738045,
+      -120.65993258785319,
+      2.89,
+      "Taco Bell",
+      "Atascadero",
+      "CA"
+    ],
+    [
+      "001872",
+      35.858721341470904,
+      -78.70536898078171,
+      2.89,
+      "Taco Bell",
+      "Raleigh",
+      "NC"
+    ],
+    [
+      "033302",
+      43.03346388268723,
+      -83.63298811023924,
+      2.89,
+      "Taco Bell",
+      "Burton",
+      "MI"
+    ],
+    [
+      "017554",
+      40.82821835463595,
+      -73.09826240027209,
+      2.89,
+      "Taco Bell",
+      "Ronkonkoma",
+      "NY"
+    ],
+    [
+      "033516",
+      38.29361266188757,
+      -77.52148484627818,
+      2.89,
+      "Taco Bell",
+      "Fredericksburg",
+      "VA"
+    ],
+    [
+      "017092",
+      26.047776949174274,
+      -80.15904445947854,
+      2.89,
+      "Taco Bell",
+      "Hollywood",
+      "FL"
+    ],
+    [
+      "009587",
+      42.42913495813715,
+      -76.50748376549927,
+      2.89,
+      "Taco Bell",
+      "Ithaca",
+      "NY"
+    ],
+    [
+      "032940",
+      45.49507560686905,
+      -122.87552050486443,
+      2.89,
+      "Taco Bell",
+      "Aloha",
+      "OR"
+    ],
+    [
+      "021472",
+      28.547364532355125,
+      -81.72223337000105,
+      2.89,
+      "Taco Bell",
+      "Clermont",
+      "FL"
+    ],
+    [
+      "037547",
+      33.304870302672256,
+      -111.99774428154342,
+      2.89,
+      "Taco Bell",
+      "Phoenix",
+      "AZ"
+    ],
+    [
+      "031512",
+      33.616669193874635,
+      -117.91539278277688,
+      2.89,
+      "Taco Bell",
+      "Newport Beach",
+      "CA"
+    ],
+    [
+      "037394",
+      38.853296862790046,
+      -104.75783506039079,
+      2.89,
+      "Taco Bell",
+      "Colorado Springs",
+      "CO"
+    ],
+    [
+      "004615",
+      37.59094,
+      -77.50532,
+      2.89,
+      "Taco Bell",
+      "Richmond",
+      "VA"
+    ],
+    [
+      "040958",
+      35.46302737341167,
+      -83.31318794641984,
+      2.89,
+      "Taco Bell",
+      "Whittier",
+      "NC"
+    ],
+    [
+      "035321",
+      46.998186,
+      -122.824235,
+      2.89,
+      "Taco Bell",
+      "Lacey",
+      "WA"
+    ],
+    [
+      "041253",
+      33.83904274650446,
+      -83.90541290674594,
+      2.89,
+      "Taco Bell",
+      "Loganville",
+      "GA"
+    ],
+    [
+      "029461",
+      42.340228364929594,
+      -77.33468252426974,
+      2.89,
+      "Taco Bell",
+      "Bath",
+      "NY"
+    ],
+    [
+      "033177",
+      41.13787879858887,
+      -112.06496975851218,
+      2.89,
+      "Taco Bell",
+      "Clinton",
+      "UT"
+    ],
+    [
+      "032220",
+      40.52600533617972,
+      -78.39212478700574,
+      2.89,
+      "Taco Bell",
+      "Altoona",
+      "PA"
+    ],
+    [
+      "032946",
+      45.438837961539264,
+      -122.75423772638533,
+      2.89,
+      "Taco Bell",
+      "Tigard",
+      "OR"
+    ],
+    [
+      "039117",
+      35.288115,
+      -81.018574,
+      2.89,
+      "Taco Bell",
+      "Mt Holly",
+      "NC"
+    ],
+    [
+      "031814",
+      38.3937770354222,
+      -121.41552627314184,
+      2.89,
+      "Taco Bell",
+      "Elk Grove",
+      "CA"
     ],
     [
       "016603",
@@ -28601,6 +30468,15 @@
       "NY"
     ],
     [
+      "039960",
+      40.75358989827396,
+      -73.9017782877615,
+      2.94,
+      "Taco Bell",
+      "Woodside",
+      "NY"
+    ],
+    [
       "022518",
       47.43990533943494,
       -120.32515279950076,
@@ -28608,6 +30484,15 @@
       "Taco Bell",
       "Wenatchee",
       "WA"
+    ],
+    [
+      "018619",
+      45.52651651124257,
+      -122.53934533150641,
+      2.95,
+      "Taco Bell",
+      "Portland",
+      "OR"
     ],
     [
       "022605",
@@ -28619,13 +30504,22 @@
       "WA"
     ],
     [
-      "034179",
-      38.002920436591886,
-      -121.29143341882609,
+      "019531",
+      45.66701352443648,
+      -118.80679567159859,
       2.99,
       "Taco Bell",
-      "Stockton",
-      "CA"
+      "Pendleton",
+      "OR"
+    ],
+    [
+      "035315",
+      47.6720975462472,
+      -122.37581714987755,
+      2.99,
+      "Taco Bell",
+      "Seattle",
+      "WA"
     ],
     [
       "036544",
@@ -28646,6 +30540,24 @@
       "NJ"
     ],
     [
+      "039092",
+      40.50627359355206,
+      -74.64116576410602,
+      2.99,
+      "Taco Bell",
+      "Hillsborough",
+      "NJ"
+    ],
+    [
+      "039086",
+      41.24957100972297,
+      -76.96635739941992,
+      2.99,
+      "Taco Bell",
+      "Williamsport",
+      "PA"
+    ],
+    [
       "039650",
       41.234408058976726,
       -75.91798139021301,
@@ -28653,6 +30565,15 @@
       "Taco Bell",
       "Wilkes Barre",
       "PA"
+    ],
+    [
+      "039575",
+      36.74231906995545,
+      -91.87352234308845,
+      2.99,
+      "Taco Bell",
+      "West Plains",
+      "MO"
     ],
     [
       "003753",
@@ -28707,6 +30628,15 @@
       "Taco Bell",
       "Warsaw",
       "MO"
+    ],
+    [
+      "029831",
+      46.738732,
+      -117.171069,
+      2.99,
+      "Taco Bell",
+      "Pullman",
+      "WA"
     ],
     [
       "039067",
@@ -28826,15 +30756,6 @@
       "CA"
     ],
     [
-      "025498",
-      32.75569200632311,
-      -117.1361590297267,
-      2.99,
-      "Taco Bell",
-      "San Diego",
-      "CA"
-    ],
-    [
       "021357",
       44.654223553261865,
       -124.05339632930009,
@@ -28851,6 +30772,105 @@
       "Taco Bell",
       "Whitehall",
       "PA"
+    ],
+    [
+      "015521",
+      45.84821483414798,
+      -122.83299542964869,
+      2.99,
+      "Taco Bell",
+      "Saint Helens",
+      "OR"
+    ],
+    [
+      "035240",
+      39.18715097015936,
+      -94.54660139585388,
+      2.99,
+      "Taco Bell",
+      "Kansas City",
+      "MO"
+    ],
+    [
+      "016185",
+      40.05623955979283,
+      -74.88787662227622,
+      2.99,
+      "Taco Bell",
+      "Willingboro",
+      "NJ"
+    ],
+    [
+      "040795",
+      33.19429536903842,
+      -117.35551613893604,
+      2.99,
+      "Taco Bell",
+      "Oceanside",
+      "CA"
+    ],
+    [
+      "005360",
+      34.93394909271328,
+      -120.41885728099466,
+      2.99,
+      "Taco Bell",
+      "Santa Maria",
+      "CA"
+    ],
+    [
+      "041070",
+      44.83811723530731,
+      -69.28456855398464,
+      2.99,
+      "Taco Bell",
+      "Newport",
+      "ME"
+    ],
+    [
+      "036427",
+      37.94276470071807,
+      -91.77206332560615,
+      2.99,
+      "Taco Bell",
+      "Rolla",
+      "MO"
+    ],
+    [
+      "028763",
+      38.76006657409911,
+      -121.3105393119727,
+      2.99,
+      "Taco Bell",
+      "Roseville",
+      "CA"
+    ],
+    [
+      "039053",
+      40.498691901160974,
+      -74.8556621963937,
+      2.99,
+      "Taco Bell",
+      "Flemington",
+      "NJ"
+    ],
+    [
+      "031877",
+      36.23988493465635,
+      -115.17305857968495,
+      2.99,
+      "Taco Bell",
+      "North Las Vegas",
+      "NV"
+    ],
+    [
+      "034167",
+      37.68974791876802,
+      -121.01223987571785,
+      2.99,
+      "Taco Bell",
+      "Modesto",
+      "CA"
     ],
     [
       "032100",
@@ -28907,6 +30927,15 @@
       "OH"
     ],
     [
+      "039999",
+      42.79875450895624,
+      -78.75099737943856,
+      3.19,
+      "Taco Bell",
+      "Orchard Park",
+      "NY"
+    ],
+    [
       "039996",
       42.91548061890049,
       -78.75477433204657,
@@ -28914,6 +30943,24 @@
       "Taco Bell",
       "Buffalo",
       "NY"
+    ],
+    [
+      "039797",
+      34.27875107780835,
+      -118.70792449534349,
+      3.19,
+      "Taco Bell - Live M\u00e1s Caf\u00e9",
+      "Simi Valley",
+      "CA"
+    ],
+    [
+      "032398",
+      41.61548987401748,
+      -93.86987747803866,
+      3.19,
+      "Taco Bell",
+      "Waukee",
+      "IA"
     ],
     [
       "039798",
@@ -29051,6 +31098,42 @@
       "AK"
     ],
     [
+      "030768",
+      37.586882466831526,
+      -122.02133014803621,
+      3.19,
+      "Taco Bell",
+      "Union City",
+      "CA"
+    ],
+    [
+      "041616",
+      32.7428825557662,
+      -117.04197093844414,
+      3.19,
+      "Taco Bell",
+      "Lemon Grove",
+      "CA"
+    ],
+    [
+      "001880",
+      42.719425184444525,
+      -84.49754077274494,
+      3.29,
+      "Taco Bell",
+      "East Lansing",
+      "MI"
+    ],
+    [
+      "037839",
+      42.23087868339839,
+      -83.73982473278835,
+      3.29,
+      "Taco Bell",
+      "Ann Arbor",
+      "MI"
+    ],
+    [
       "020299",
       42.59069259993636,
       -84.46131498617498,
@@ -29078,15 +31161,6 @@
       "MI"
     ],
     [
-      "041929",
-      36.77186,
-      -76.34675,
-      3.29,
-      "Taco Bell",
-      "Chesapeake",
-      "VA"
-    ],
-    [
       "001264",
       42.37105097615619,
       -83.30310358668612,
@@ -29094,6 +31168,87 @@
       "Taco Bell",
       "Redford",
       "MI"
+    ],
+    [
+      "042642",
+      42.9853942529355,
+      -85.68253186721324,
+      3.29,
+      "Taco Bell",
+      "Grand Rapids",
+      "MI"
+    ],
+    [
+      "024298",
+      43.72236651468486,
+      -87.73689606789048,
+      3.29,
+      "Taco Bell",
+      "Sheboygan",
+      "WI"
+    ],
+    [
+      "031269",
+      42.827935934601626,
+      -84.54133071008073,
+      3.29,
+      "Taco Bell",
+      "Dewitt",
+      "MI"
+    ],
+    [
+      "037044",
+      42.35067263787159,
+      -71.11442361105475,
+      3.29,
+      "Taco Bell",
+      "Brookline",
+      "MA"
+    ],
+    [
+      "036165",
+      37.36170725375676,
+      -121.8924833941607,
+      3.29,
+      "Taco Bell",
+      "San Jose",
+      "CA"
+    ],
+    [
+      "041875",
+      43.02456381414757,
+      -82.45632998180554,
+      3.29,
+      "Taco Bell",
+      "Fort Gratiot",
+      "MI"
+    ],
+    [
+      "027897",
+      41.24933685049473,
+      -87.84809210796925,
+      3.29,
+      "Taco Bell",
+      "Manteno",
+      "IL"
+    ],
+    [
+      "040890",
+      34.04895492647548,
+      -118.25878242451954,
+      3.49,
+      "Taco Bell Cantina",
+      "Los Angeles",
+      "CA"
+    ],
+    [
+      "037328",
+      37.81962409476699,
+      -121.99591680919268,
+      3.49,
+      "Taco Bell Cantina",
+      "Danville",
+      "CA"
     ]
   ],
   "retired_at": null,
@@ -29110,7 +31265,7 @@
     },
     {
       "size": "MEDIUM",
-      "avg_price": 3.01,
+      "avg_price": 3.02,
       "min_price": 2.19,
       "max_price": 3.59,
       "calories": 10,
