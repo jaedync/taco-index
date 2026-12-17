@@ -21,7 +21,7 @@
     "max": 3.69,
     "median": 3.19,
     "std_dev": 0.22,
-    "store_count": 737
+    "store_count": 740
   },
   "histogram": [
     {
@@ -46,7 +46,7 @@
     },
     {
       "bucket": "$2.99",
-      "count": 167
+      "count": 168
     },
     {
       "bucket": "$3.09",
@@ -58,7 +58,7 @@
     },
     {
       "bucket": "$3.29",
-      "count": 272
+      "count": 273
     },
     {
       "bucket": "$3.39",
@@ -74,15 +74,10 @@
     },
     {
       "bucket": "$3.69",
-      "count": 2
+      "count": 3
     }
   ],
   "state_prices": [
-    {
-      "state": "CA",
-      "avg_price": 3.39,
-      "store_count": 5
-    },
     {
       "state": "MO",
       "avg_price": 3.31,
@@ -106,7 +101,7 @@
     {
       "state": "TX",
       "avg_price": 3.03,
-      "store_count": 454
+      "store_count": 456
     },
     {
       "state": "GA",
@@ -222,10 +217,17 @@
   ],
   "priciest_stores": [
     {
-      "store_number": "031685",
-      "name": "Taco Bell Cantina Cantina",
-      "city": "San Francisco",
-      "state": "CA",
+      "store_number": "043522",
+      "name": "Taco Bell - Live M\u00e1s Caf\u00e9",
+      "city": "Las Vegas",
+      "state": "NV",
+      "price": 3.69
+    },
+    {
+      "store_number": "039071",
+      "name": "Taco Bell",
+      "city": "Hasbrouck Heights",
+      "state": "NJ",
       "price": 3.69
     },
     {
@@ -283,16 +285,79 @@
       "city": "Overland Park",
       "state": "KS",
       "price": 3.39
-    },
-    {
-      "store_number": "035240",
-      "name": "Taco Bell",
-      "city": "Kansas City",
-      "state": "MO",
-      "price": 3.39
     }
   ],
   "price_changes": [
+    {
+      "store_number": "043522",
+      "store_name": "Taco Bell - Live M\u00e1s Caf\u00e9",
+      "city": "Las Vegas",
+      "state": "NV",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.69,
+      "observed_at": "2026-12-17T22:14:54.636614+00:00"
+    },
+    {
+      "store_number": "043129",
+      "store_name": "Taco Bell",
+      "city": "Aiken",
+      "state": "SC",
+      "change_type": "item_removed",
+      "old_price": 3.19,
+      "new_price": null,
+      "observed_at": "2026-12-17T22:14:16.110092+00:00"
+    },
+    {
+      "store_number": "005704",
+      "store_name": "Taco Bell",
+      "city": "Reidsville",
+      "state": "NC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-17T22:14:12.445816+00:00"
+    },
+    {
+      "store_number": "039071",
+      "store_name": "Taco Bell",
+      "city": "Hasbrouck Heights",
+      "state": "NJ",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.69,
+      "observed_at": "2026-12-17T22:14:11.088776+00:00"
+    },
+    {
+      "store_number": "031685",
+      "store_name": "Taco Bell Cantina Cantina",
+      "city": "San Francisco",
+      "state": "CA",
+      "change_type": "item_removed",
+      "old_price": 3.69,
+      "new_price": null,
+      "observed_at": "2026-12-17T22:12:56.487586+00:00"
+    },
+    {
+      "store_number": "034584",
+      "store_name": "Taco Bell",
+      "city": "Granbury",
+      "state": "TX",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.29,
+      "observed_at": "2026-12-17T22:12:47.878735+00:00"
+    },
+    {
+      "store_number": "035697",
+      "store_name": "Taco Bell",
+      "city": "Kingwood",
+      "state": "TX",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.19,
+      "observed_at": "2026-12-17T22:12:22.133933+00:00"
+    },
     {
       "store_number": "038751",
       "store_name": "Taco Bell",
@@ -20855,8 +20920,8 @@
     }
   ],
   "activity_summary": {
-    "added": 855,
-    "removed": 847,
+    "added": 860,
+    "removed": 849,
     "price_changed": 354,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -23080,6 +23145,15 @@
       "TX"
     ],
     [
+      "005704",
+      36.35063493013583,
+      -79.69232626459777,
+      2.99,
+      "Taco Bell",
+      "Reidsville",
+      "NC"
+    ],
+    [
       "032054",
       36.24874495645076,
       -90.95937197575904,
@@ -24871,6 +24945,15 @@
       "TX"
     ],
     [
+      "035697",
+      30.04964921736371,
+      -95.23070319557974,
+      3.19,
+      "Taco Bell",
+      "Kingwood",
+      "TX"
+    ],
+    [
       "036113",
       39.74274480686482,
       -104.43388480056176,
@@ -24896,15 +24979,6 @@
       "Taco Bell",
       "Santa Rosa",
       "CA"
-    ],
-    [
-      "043129",
-      33.56501819417912,
-      -81.7408172681462,
-      3.19,
-      "Taco Bell",
-      "Aiken",
-      "SC"
     ],
     [
       "040361",
@@ -25508,6 +25582,15 @@
       "Taco Bell",
       "Oklahoma City",
       "OK"
+    ],
+    [
+      "034584",
+      32.43394904467614,
+      -97.77862324389389,
+      3.29,
+      "Taco Bell",
+      "Granbury",
+      "TX"
     ],
     [
       "030893",
@@ -27490,13 +27573,22 @@
       "MD"
     ],
     [
-      "031685",
-      37.778555249651255,
-      -122.39276120069917,
+      "039071",
+      40.855120949084764,
+      -74.07172850799725,
       3.69,
-      "Taco Bell Cantina Cantina",
-      "San Francisco",
-      "CA"
+      "Taco Bell",
+      "Hasbrouck Heights",
+      "NJ"
+    ],
+    [
+      "043522",
+      36.10857,
+      -115.1723,
+      3.69,
+      "Taco Bell - Live M\u00e1s Caf\u00e9",
+      "Las Vegas",
+      "NV"
     ]
   ],
   "retired_at": null,
@@ -27521,7 +27613,7 @@
     },
     {
       "size": "SMALL",
-      "avg_price": 2.75,
+      "avg_price": 2.76,
       "min_price": 1.99,
       "max_price": 3.29,
       "calories": 0,

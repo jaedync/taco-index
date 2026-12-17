@@ -18,17 +18,17 @@
   "first_seen_at": "2026-03-30T00:41:33.325148+00:00",
   "availability_pct": 0.5,
   "price_stats": {
-    "avg": 4.16,
+    "avg": 4.2,
     "min": 3.99,
-    "max": 4.49,
+    "max": 5.49,
     "median": 3.99,
-    "std_dev": 0.2,
-    "store_count": 40
+    "std_dev": 0.29,
+    "store_count": 41
   },
   "histogram": [
     {
       "bucket": "$3.99",
-      "count": 22
+      "count": 21
     },
     {
       "bucket": "$4.29",
@@ -36,13 +36,17 @@
     },
     {
       "bucket": "$4.49",
-      "count": 6
+      "count": 7
+    },
+    {
+      "bucket": "$5.49",
+      "count": 1
     }
   ],
   "state_prices": [
     {
       "state": "CA",
-      "avg_price": 4.28,
+      "avg_price": 4.3,
       "store_count": 20
     },
     {
@@ -158,10 +162,23 @@
     "027416",
     "021422",
     "022811",
-    "043326",
-    "043200"
+    "043326"
   ],
   "priciest_stores": [
+    {
+      "store_number": "043522",
+      "name": "Taco Bell - Live M\u00e1s Caf\u00e9",
+      "city": "Las Vegas",
+      "state": "NV",
+      "price": 5.49
+    },
+    {
+      "store_number": "043200",
+      "name": "Taco Bell - Live M\u00e1s Caf\u00e9",
+      "city": "Los Angeles",
+      "state": "CA",
+      "price": 4.49
+    },
     {
       "store_number": "041597",
       "name": "Taco Bell - Live M\u00e1s Caf\u00e9",
@@ -217,23 +234,29 @@
       "city": "Las Vegas",
       "state": "NV",
       "price": 4.29
-    },
-    {
-      "store_number": "039833",
-      "name": "Taco Bell - Live M\u00e1s Caf\u00e9",
-      "city": "Corona",
-      "state": "CA",
-      "price": 4.29
-    },
-    {
-      "store_number": "039851",
-      "name": "Taco Bell - Live M\u00e1s Caf\u00e9",
-      "city": "Lake Forest",
-      "state": "CA",
-      "price": 4.29
     }
   ],
   "price_changes": [
+    {
+      "store_number": "043522",
+      "store_name": "Taco Bell - Live M\u00e1s Caf\u00e9",
+      "city": "Las Vegas",
+      "state": "NV",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 5.49,
+      "observed_at": "2026-12-17T22:14:54.636614+00:00"
+    },
+    {
+      "store_number": "043200",
+      "store_name": "Taco Bell - Live M\u00e1s Caf\u00e9",
+      "city": "Los Angeles",
+      "state": "CA",
+      "change_type": "price_change",
+      "old_price": 3.99,
+      "new_price": 4.49,
+      "observed_at": "2026-12-17T22:14:53.789423+00:00"
+    },
     {
       "store_number": "021422",
       "store_name": "Taco Bell - Live M\u00e1s Caf\u00e9",
@@ -656,9 +679,9 @@
     }
   ],
   "activity_summary": {
-    "added": 11,
+    "added": 12,
     "removed": 7,
-    "price_changed": 24,
+    "price_changed": 25,
     "since": "2026-03-31T00:00:00+00:00"
   },
   "calories_from_menu": 0,
@@ -856,15 +879,6 @@
       "IN"
     ],
     [
-      "043200",
-      34.057323,
-      -118.419063,
-      3.99,
-      "Taco Bell - Live M\u00e1s Caf\u00e9",
-      "Los Angeles",
-      "CA"
-    ],
-    [
       "036171",
       35.9973883,
       -115.1277426,
@@ -1025,6 +1039,24 @@
       "Taco Bell - Live M\u00e1s Caf\u00e9",
       "San Diego",
       "CA"
+    ],
+    [
+      "043200",
+      34.057323,
+      -118.419063,
+      4.49,
+      "Taco Bell - Live M\u00e1s Caf\u00e9",
+      "Los Angeles",
+      "CA"
+    ],
+    [
+      "043522",
+      36.10857,
+      -115.1723,
+      5.49,
+      "Taco Bell - Live M\u00e1s Caf\u00e9",
+      "Las Vegas",
+      "NV"
     ]
   ],
   "retired_at": null,
@@ -1033,17 +1065,17 @@
   "drink_sizes": [
     {
       "size": "MEDIUM",
-      "avg_price": 4.16,
+      "avg_price": 4.2,
       "min_price": 3.99,
-      "max_price": 4.49,
+      "max_price": 5.49,
       "calories": 250,
       "happier_hour_avg": null
     },
     {
       "size": "SMALL",
-      "avg_price": 3.88,
+      "avg_price": 3.91,
       "min_price": 3.79,
-      "max_price": 3.99,
+      "max_price": 4.99,
       "calories": 240,
       "happier_hour_avg": null
     }

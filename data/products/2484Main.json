@@ -17,12 +17,12 @@
   "first_seen_at": "2026-10-15T20:33:39.199868+00:00",
   "availability_pct": 0.5,
   "price_stats": {
-    "avg": 4.24,
+    "avg": 4.26,
     "min": 4.19,
-    "max": 4.49,
+    "max": 4.99,
     "median": 4.19,
-    "std_dev": 0.06,
-    "store_count": 40
+    "std_dev": 0.13,
+    "store_count": 41
   },
   "histogram": [
     {
@@ -35,6 +35,10 @@
     },
     {
       "bucket": "$4.49",
+      "count": 1
+    },
+    {
+      "bucket": "$4.99",
       "count": 1
     }
   ],
@@ -161,6 +165,13 @@
   ],
   "priciest_stores": [
     {
+      "store_number": "043522",
+      "name": "Taco Bell - Live M\u00e1s Caf\u00e9",
+      "city": "Las Vegas",
+      "state": "NV",
+      "price": 4.99
+    },
+    {
       "store_number": "043200",
       "name": "Taco Bell - Live M\u00e1s Caf\u00e9",
       "city": "Los Angeles",
@@ -222,16 +233,19 @@
       "city": "Lake Forest",
       "state": "CA",
       "price": 4.29
-    },
-    {
-      "store_number": "039797",
-      "name": "Taco Bell - Live M\u00e1s Caf\u00e9",
-      "city": "Simi Valley",
-      "state": "CA",
-      "price": 4.29
     }
   ],
   "price_changes": [
+    {
+      "store_number": "043522",
+      "store_name": "Taco Bell - Live M\u00e1s Caf\u00e9",
+      "city": "Las Vegas",
+      "state": "NV",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 4.99,
+      "observed_at": "2026-12-17T22:14:54.636614+00:00"
+    },
     {
       "store_number": "027505",
       "store_name": "Taco Bell - Live M\u00e1s Caf\u00e9",
@@ -147874,7 +147888,7 @@
     }
   ],
   "activity_summary": {
-    "added": 7402,
+    "added": 7403,
     "removed": 7362,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -148243,6 +148257,15 @@
       "Taco Bell - Live M\u00e1s Caf\u00e9",
       "Los Angeles",
       "CA"
+    ],
+    [
+      "043522",
+      36.10857,
+      -115.1723,
+      4.99,
+      "Taco Bell - Live M\u00e1s Caf\u00e9",
+      "Las Vegas",
+      "NV"
     ]
   ],
   "retired_at": null,
@@ -148251,9 +148274,9 @@
   "drink_sizes": [
     {
       "size": "LARGE",
-      "avg_price": 4.55,
+      "avg_price": 4.57,
       "min_price": 4.49,
-      "max_price": 4.79,
+      "max_price": 5.49,
       "calories": 270,
       "happier_hour_avg": null
     },

@@ -18,17 +18,17 @@
   "first_seen_at": "2026-03-30T00:41:33.325148+00:00",
   "availability_pct": 0.5,
   "price_stats": {
-    "avg": 4.1,
+    "avg": 4.13,
     "min": 3.99,
-    "max": 4.49,
+    "max": 4.99,
     "median": 4.19,
-    "std_dev": 0.12,
+    "std_dev": 0.18,
     "store_count": 40
   },
   "histogram": [
     {
       "bucket": "$3.99",
-      "count": 19
+      "count": 18
     },
     {
       "bucket": "$4.19",
@@ -36,6 +36,10 @@
     },
     {
       "bucket": "$4.49",
+      "count": 1
+    },
+    {
+      "bucket": "$4.99",
       "count": 1
     }
   ],
@@ -48,7 +52,7 @@
     {
       "state": "CA",
       "avg_price": 4.03,
-      "store_count": 20
+      "store_count": 19
     }
   ],
   "nutrition": {
@@ -153,12 +157,18 @@
     "031895",
     "041613",
     "039841",
-    "039834",
     "041597",
     "039835",
     "043200"
   ],
   "priciest_stores": [
+    {
+      "store_number": "043522",
+      "name": "Taco Bell - Live M\u00e1s Caf\u00e9",
+      "city": "Las Vegas",
+      "state": "NV",
+      "price": 4.99
+    },
     {
       "store_number": "043326",
       "name": "Taco Bell - Live M\u00e1s Caf\u00e9",
@@ -221,16 +231,29 @@
       "city": "Dallas",
       "state": "TX",
       "price": 4.19
-    },
-    {
-      "store_number": "021196",
-      "name": "Taco Bell - Live M\u00e1s Caf\u00e9",
-      "city": "Irving",
-      "state": "TX",
-      "price": 4.19
     }
   ],
   "price_changes": [
+    {
+      "store_number": "043522",
+      "store_name": "Taco Bell - Live M\u00e1s Caf\u00e9",
+      "city": "Las Vegas",
+      "state": "NV",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 4.99,
+      "observed_at": "2026-12-17T22:14:54.636614+00:00"
+    },
+    {
+      "store_number": "039834",
+      "store_name": "Taco Bell - Live M\u00e1s Caf\u00e9",
+      "city": "Mira Loma",
+      "state": "CA",
+      "change_type": "item_removed",
+      "old_price": 3.99,
+      "new_price": null,
+      "observed_at": "2026-12-17T22:14:27.993714+00:00"
+    },
     {
       "store_number": "036171",
       "store_name": "Taco Bell - Live M\u00e1s Caf\u00e9",
@@ -763,8 +786,8 @@
     }
   ],
   "activity_summary": {
-    "added": 19,
-    "removed": 14,
+    "added": 20,
+    "removed": 15,
     "price_changed": 20,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -906,15 +929,6 @@
       3.99,
       "Taco Bell - Live M\u00e1s Caf\u00e9",
       "Riverside",
-      "CA"
-    ],
-    [
-      "039834",
-      33.97485526499655,
-      -117.55521027138457,
-      3.99,
-      "Taco Bell - Live M\u00e1s Caf\u00e9",
-      "Mira Loma",
       "CA"
     ],
     [
@@ -1132,6 +1146,15 @@
       "Taco Bell - Live M\u00e1s Caf\u00e9",
       "West Lafayette",
       "IN"
+    ],
+    [
+      "043522",
+      36.10857,
+      -115.1723,
+      4.99,
+      "Taco Bell - Live M\u00e1s Caf\u00e9",
+      "Las Vegas",
+      "NV"
     ]
   ],
   "retired_at": null,
@@ -1140,9 +1163,9 @@
   "drink_sizes": [
     {
       "size": "MEDIUM",
-      "avg_price": 4.11,
+      "avg_price": 4.13,
       "min_price": 3.99,
-      "max_price": 4.49,
+      "max_price": 4.99,
       "calories": 210,
       "happier_hour_avg": null
     }
