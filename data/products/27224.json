@@ -24,19 +24,19 @@
     "max": 3.99,
     "median": 3.99,
     "std_dev": 0.0,
-    "store_count": 17
+    "store_count": 16
   },
   "histogram": [
     {
       "bucket": "$3.99",
-      "count": 17
+      "count": 16
     }
   ],
   "state_prices": [
     {
       "state": "FL",
       "avg_price": 3.99,
-      "store_count": 14
+      "store_count": 13
     }
   ],
   "nutrition": {
@@ -138,7 +138,6 @@
     "042893",
     "042913",
     "042966",
-    "042853",
     "042878",
     "042970",
     "042982",
@@ -170,13 +169,6 @@
       "store_number": "042878",
       "name": "Taco Bell",
       "city": "Jacksonville",
-      "state": "FL",
-      "price": 3.99
-    },
-    {
-      "store_number": "042853",
-      "name": "Taco Bell",
-      "city": "Fort Myers",
       "state": "FL",
       "price": 3.99
     },
@@ -214,9 +206,26 @@
       "city": "Palatka",
       "state": "FL",
       "price": 3.99
+    },
+    {
+      "store_number": "042969",
+      "name": "Taco Bell",
+      "city": "Greenville",
+      "state": "SC",
+      "price": 3.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "042853",
+      "store_name": "Taco Bell",
+      "city": "Fort Myers",
+      "state": "FL",
+      "change_type": "item_removed",
+      "old_price": 3.99,
+      "new_price": null,
+      "observed_at": "2026-12-18T22:23:31.815819+00:00"
+    },
     {
       "store_number": "042945",
       "store_name": "Taco Bell",
@@ -2920,7 +2929,7 @@
   ],
   "activity_summary": {
     "added": 91,
-    "removed": 129,
+    "removed": 130,
     "price_changed": 50,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -3038,15 +3047,6 @@
       "FL"
     ],
     [
-      "042853",
-      26.55520461579469,
-      -81.8710190132424,
-      3.99,
-      "Taco Bell",
-      "Fort Myers",
-      "FL"
-    ],
-    [
       "042878",
       30.172140902300306,
       -81.6036971659014,
@@ -3084,6 +3084,6 @@
     ]
   ],
   "retired_at": "2026-09-17T21:58:01.992326+00:00",
-  "last_seen_date": "2026-12-17",
+  "last_seen_date": "2026-12-18",
   "peak_availability_pct": 1.1
 }
