@@ -22,12 +22,12 @@
     "max": 1.99,
     "median": 1.99,
     "std_dev": 0.0,
-    "store_count": 99
+    "store_count": 100
   },
   "histogram": [
     {
       "bucket": "$1.99",
-      "count": 99
+      "count": 100
     }
   ],
   "state_prices": [
@@ -222,9 +222,17 @@
     "036522",
     "035751",
     "041587",
-    "034015"
+    "034015",
+    "024403"
   ],
   "priciest_stores": [
+    {
+      "store_number": "024403",
+      "name": "Taco Bell",
+      "city": "Crossville",
+      "state": "TN",
+      "price": 1.99
+    },
     {
       "store_number": "034015",
       "name": "Taco Bell",
@@ -287,16 +295,19 @@
       "city": "Richmond",
       "state": "TX",
       "price": 1.99
-    },
-    {
-      "store_number": "027786",
-      "name": "Taco Bell",
-      "city": "Houston",
-      "state": "TX",
-      "price": 1.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "024403",
+      "store_name": "Taco Bell",
+      "city": "Crossville",
+      "state": "TN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.99,
+      "observed_at": "2026-12-19T22:43:15.194662+00:00"
+    },
     {
       "store_number": "040336",
       "store_name": "Taco Bell",
@@ -1909,7 +1920,7 @@
     }
   ],
   "activity_summary": {
-    "added": 130,
+    "added": 131,
     "removed": 31,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -2809,6 +2820,15 @@
       "Taco Bell",
       "Houston",
       "TX"
+    ],
+    [
+      "024403",
+      35.96722562647426,
+      -85.03864054957367,
+      1.99,
+      "Taco Bell",
+      "Crossville",
+      "TN"
     ]
   ],
   "retired_at": null,

@@ -16,12 +16,12 @@
   "first_seen_at": "2026-12-10T22:01:27.419989+00:00",
   "availability_pct": 0.4,
   "price_stats": {
-    "avg": 5.29,
+    "avg": 5.27,
     "min": 4.99,
     "max": 5.99,
     "median": 5.49,
-    "std_dev": 0.3,
-    "store_count": 33
+    "std_dev": 0.28,
+    "store_count": 32
   },
   "histogram": [
     {
@@ -34,7 +34,7 @@
     },
     {
       "bucket": "$5.99",
-      "count": 2
+      "count": 1
     }
   ],
   "state_prices": [
@@ -149,13 +149,6 @@
   ],
   "priciest_stores": [
     {
-      "store_number": "029323",
-      "name": "Taco Bell / KFC",
-      "city": "Northampton",
-      "state": "MA",
-      "price": 5.99
-    },
-    {
       "store_number": "026028",
       "name": "Taco Bell / KFC",
       "city": "Chicago Ridge",
@@ -217,9 +210,26 @@
       "city": "Charleston",
       "state": "SC",
       "price": 5.49
+    },
+    {
+      "store_number": "003881",
+      "name": "Taco Bell / KFC",
+      "city": "West Branch",
+      "state": "MI",
+      "price": 5.49
     }
   ],
   "price_changes": [
+    {
+      "store_number": "029323",
+      "store_name": "Taco Bell / KFC",
+      "city": "Northampton",
+      "state": "MA",
+      "change_type": "item_removed",
+      "old_price": 5.99,
+      "new_price": null,
+      "observed_at": "2026-12-19T22:42:59.180314+00:00"
+    },
     {
       "store_number": "041370",
       "store_name": "Taco Bell / KFC",
@@ -1213,7 +1223,7 @@
   ],
   "activity_summary": {
     "added": 66,
-    "removed": 33,
+    "removed": 34,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -1509,18 +1519,9 @@
       "Taco Bell / KFC",
       "Chicago Ridge",
       "IL"
-    ],
-    [
-      "029323",
-      42.32848585134205,
-      -72.63313342632506,
-      5.99,
-      "Taco Bell / KFC",
-      "Northampton",
-      "MA"
     ]
   ],
   "retired_at": "2026-12-11T22:56:34.792792+00:00",
-  "last_seen_date": "2026-12-18",
+  "last_seen_date": "2026-12-19",
   "peak_availability_pct": 0.4
 }
