@@ -21,12 +21,12 @@
     "max": 5.79,
     "median": 1.99,
     "std_dev": 0.2,
-    "store_count": 7780
+    "store_count": 7779
   },
   "histogram": [
     {
       "bucket": "$0.99",
-      "count": 1
+      "count": 2
     },
     {
       "bucket": "$1.59",
@@ -50,7 +50,7 @@
     },
     {
       "bucket": "$1.99",
-      "count": 4517
+      "count": 4515
     },
     {
       "bucket": "$2.00",
@@ -320,7 +320,7 @@
     {
       "state": "MO",
       "avg_price": 2.0,
-      "store_count": 230
+      "store_count": 229
     },
     {
       "state": "NC",
@@ -354,7 +354,7 @@
     },
     {
       "state": "IN",
-      "avg_price": 1.99,
+      "avg_price": 1.98,
       "store_count": 262
     },
     {
@@ -449,6 +449,13 @@
   },
   "cheapest_stores": [
     {
+      "store_number": "043006",
+      "name": "Taco Bell",
+      "city": "Indianapolis",
+      "state": "IN",
+      "price": 0.99
+    },
+    {
       "store_number": "003056",
       "name": "Taco Bell",
       "city": "Whittier",
@@ -510,16 +517,10 @@
       "city": "Sioux Falls",
       "state": "SD",
       "price": 1.69
-    },
-    {
-      "store_number": "042672",
-      "name": "Taco Bell",
-      "city": "Ramsey",
-      "state": "MN",
-      "price": 1.69
     }
   ],
   "min_price_store_numbers": [
+    "043006",
     "003056"
   ],
   "priciest_stores": [
@@ -595,6 +596,26 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "035234",
+      "store_name": "Taco Bell",
+      "city": "Kansas City",
+      "state": "MO",
+      "change_type": "item_removed",
+      "old_price": 1.99,
+      "new_price": null,
+      "observed_at": "2026-12-20T22:29:28.992739+00:00"
+    },
+    {
+      "store_number": "043006",
+      "store_name": "Taco Bell",
+      "city": "Indianapolis",
+      "state": "IN",
+      "change_type": "price_change",
+      "old_price": 1.99,
+      "new_price": 0.99,
+      "observed_at": "2026-12-20T22:28:12.374011+00:00"
+    },
     {
       "store_number": "038842",
       "store_name": "Taco Bell",
@@ -32778,8 +32799,8 @@
   ],
   "activity_summary": {
     "added": 364,
-    "removed": 239,
-    "price_changed": 2615,
+    "removed": 240,
+    "price_changed": 2616,
     "since": "2026-03-31T00:00:00+00:00"
   },
   "calories_from_menu": 170,
@@ -32787,6 +32808,15 @@
   "calories_max": 170,
   "combo_groups": [],
   "map_data": [
+    [
+      "043006",
+      39.79695284567275,
+      -86.01268830428725,
+      0.99,
+      "Taco Bell",
+      "Indianapolis",
+      "IN"
+    ],
     [
       "003056",
       33.98985419924158,
@@ -48061,15 +48091,6 @@
       "IN"
     ],
     [
-      "043006",
-      39.79695284567275,
-      -86.01268830428725,
-      1.99,
-      "Taco Bell",
-      "Indianapolis",
-      "IN"
-    ],
-    [
       "043148",
       33.51436354486988,
       -81.71513920100077,
@@ -60182,15 +60203,6 @@
       "Taco Bell",
       "Beaumont",
       "TX"
-    ],
-    [
-      "035234",
-      39.24752391464825,
-      -94.65407518437132,
-      1.99,
-      "Taco Bell",
-      "Kansas City",
-      "MO"
     ],
     [
       "042901",

@@ -24,19 +24,19 @@
     "max": 10.99,
     "median": 10.99,
     "std_dev": 0.0,
-    "store_count": 60
+    "store_count": 61
   },
   "histogram": [
     {
       "bucket": "$10.99",
-      "count": 60
+      "count": 61
     }
   ],
   "state_prices": [
     {
       "state": "FL",
       "avg_price": 10.99,
-      "store_count": 60
+      "store_count": 61
     }
   ],
   "nutrition": {
@@ -143,6 +143,7 @@
     "022588",
     "004435",
     "023297",
+    "032959",
     "041844",
     "039586",
     "033927",
@@ -162,7 +163,6 @@
     "027985",
     "030999",
     "042942",
-    "042928",
     "023291",
     "023300",
     "034163",
@@ -185,6 +185,7 @@
     "027984",
     "030277",
     "027989",
+    "034162",
     "027969"
   ],
   "priciest_stores": [
@@ -192,6 +193,13 @@
       "store_number": "027969",
       "name": "Taco Bell",
       "city": "Titusville",
+      "state": "FL",
+      "price": 10.99
+    },
+    {
+      "store_number": "034162",
+      "name": "Taco Bell",
+      "city": "Kissimmee",
       "state": "FL",
       "price": 10.99
     },
@@ -250,16 +258,39 @@
       "city": "West Melbourne",
       "state": "FL",
       "price": 10.99
-    },
-    {
-      "store_number": "022594",
-      "name": "Taco Bell",
-      "city": "Daytona Beach",
-      "state": "FL",
-      "price": 10.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "032959",
+      "store_name": "Taco Bell",
+      "city": "Ocoee",
+      "state": "FL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 10.99,
+      "observed_at": "2026-12-20T22:31:43.014826+00:00"
+    },
+    {
+      "store_number": "034162",
+      "store_name": "Taco Bell",
+      "city": "Kissimmee",
+      "state": "FL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 10.99,
+      "observed_at": "2026-12-20T22:31:39.646926+00:00"
+    },
+    {
+      "store_number": "042928",
+      "store_name": "Taco Bell",
+      "city": "Palm Coast",
+      "state": "FL",
+      "change_type": "item_removed",
+      "old_price": 10.99,
+      "new_price": null,
+      "observed_at": "2026-12-20T22:31:29.511655+00:00"
+    },
     {
       "store_number": "030349",
       "store_name": "Taco Bell",
@@ -4882,8 +4913,8 @@
     }
   ],
   "activity_summary": {
-    "added": 261,
-    "removed": 201,
+    "added": 263,
+    "removed": 202,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -4896,6 +4927,12 @@
       "title": "Fountain Drink - Large",
       "default_product_code": "22902",
       "default_product_name": "Large Fountain Drink"
+    },
+    {
+      "group_id": "694",
+      "title": "Avocado Ranch Crispy Chicken Burrito",
+      "default_product_code": "29016",
+      "default_product_name": "Avocado Ranch Crispy Chicken Burrito"
     },
     {
       "group_id": "18",
@@ -5071,6 +5108,15 @@
       "FL"
     ],
     [
+      "032959",
+      28.603524290290366,
+      -81.54805165889547,
+      10.99,
+      "Taco Bell",
+      "Ocoee",
+      "FL"
+    ],
+    [
       "041844",
       28.69860316595981,
       -81.30198314871296,
@@ -5239,15 +5285,6 @@
       10.99,
       "Taco Bell",
       "Ocala",
-      "FL"
-    ],
-    [
-      "042928",
-      29.5540650252999,
-      -81.22845753097863,
-      10.99,
-      "Taco Bell",
-      "Palm Coast",
       "FL"
     ],
     [
@@ -5446,6 +5483,15 @@
       10.99,
       "Taco Bell",
       "Orlando",
+      "FL"
+    ],
+    [
+      "034162",
+      28.198881542033824,
+      -81.44054558680533,
+      10.99,
+      "Taco Bell",
+      "Kissimmee",
       "FL"
     ],
     [

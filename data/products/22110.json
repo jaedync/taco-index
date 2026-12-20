@@ -17,13 +17,17 @@
   "availability_pct": 99.9,
   "price_stats": {
     "avg": 2.05,
-    "min": 1.59,
+    "min": 0.99,
     "max": 5.79,
     "median": 1.99,
-    "std_dev": 0.2,
-    "store_count": 7776
+    "std_dev": 0.21,
+    "store_count": 7777
   },
   "histogram": [
+    {
+      "bucket": "$0.99",
+      "count": 1
+    },
     {
       "bucket": "$1.59",
       "count": 1
@@ -357,14 +361,14 @@
       "store_count": 128
     },
     {
-      "state": "IN",
-      "avg_price": 1.99,
-      "store_count": 261
-    },
-    {
       "state": "UT",
       "avg_price": 1.99,
       "store_count": 66
+    },
+    {
+      "state": "IN",
+      "avg_price": 1.98,
+      "store_count": 262
     },
     {
       "state": "NM",
@@ -453,6 +457,13 @@
   },
   "cheapest_stores": [
     {
+      "store_number": "043006",
+      "name": "Taco Bell",
+      "city": "Indianapolis",
+      "state": "IN",
+      "price": 0.99
+    },
+    {
       "store_number": "031484",
       "name": "Taco Bell",
       "city": "Window Rock",
@@ -514,17 +525,10 @@
       "city": "Superior",
       "state": "WI",
       "price": 1.69
-    },
-    {
-      "store_number": "032302",
-      "name": "Taco Bell",
-      "city": "Brookings",
-      "state": "SD",
-      "price": 1.69
     }
   ],
   "min_price_store_numbers": [
-    "031484"
+    "043006"
   ],
   "priciest_stores": [
     {
@@ -599,6 +603,26 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "043006",
+      "store_name": "Taco Bell",
+      "city": "Indianapolis",
+      "state": "IN",
+      "change_type": "price_change",
+      "old_price": 1.99,
+      "new_price": 0.99,
+      "observed_at": "2026-12-20T22:28:12.374011+00:00"
+    },
+    {
+      "store_number": "042059",
+      "store_name": "Taco Bell",
+      "city": "Crown Point",
+      "state": "IN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.99,
+      "observed_at": "2026-12-20T22:27:34.215076+00:00"
+    },
     {
       "store_number": "035069",
       "store_name": "Taco Bell Cantina Cantina",
@@ -38861,9 +38885,9 @@
     }
   ],
   "activity_summary": {
-    "added": 666,
+    "added": 667,
     "removed": 544,
-    "price_changed": 2616,
+    "price_changed": 2617,
     "since": "2026-03-31T00:00:00+00:00"
   },
   "calories_from_menu": 180,
@@ -38871,6 +38895,15 @@
   "calories_max": 180,
   "combo_groups": [],
   "map_data": [
+    [
+      "043006",
+      39.79695284567275,
+      -86.01268830428725,
+      0.99,
+      "Taco Bell",
+      "Indianapolis",
+      "IN"
+    ],
     [
       "031484",
       35.66402882084004,
@@ -51517,6 +51550,15 @@
       "AZ"
     ],
     [
+      "042059",
+      41.41983,
+      -87.32736,
+      1.99,
+      "Taco Bell",
+      "Crown Point",
+      "IN"
+    ],
+    [
       "041177",
       39.985111,
       -75.932244,
@@ -53878,15 +53920,6 @@
       "043007",
       39.85505652122834,
       -86.24080654485579,
-      1.99,
-      "Taco Bell",
-      "Indianapolis",
-      "IN"
-    ],
-    [
-      "043006",
-      39.79695284567275,
-      -86.01268830428725,
       1.99,
       "Taco Bell",
       "Indianapolis",

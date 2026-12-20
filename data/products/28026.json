@@ -22,12 +22,12 @@
     "max": 1.99,
     "median": 1.99,
     "std_dev": 0.0,
-    "store_count": 100
+    "store_count": 101
   },
   "histogram": [
     {
       "bucket": "$1.99",
-      "count": 100
+      "count": 101
     }
   ],
   "state_prices": [
@@ -223,9 +223,17 @@
     "035751",
     "041587",
     "034015",
-    "024403"
+    "024403",
+    "035142"
   ],
   "priciest_stores": [
+    {
+      "store_number": "035142",
+      "name": "Taco Bell",
+      "city": "Memphis",
+      "state": "TN",
+      "price": 1.99
+    },
     {
       "store_number": "024403",
       "name": "Taco Bell",
@@ -288,16 +296,19 @@
       "city": "Baytown",
       "state": "TX",
       "price": 1.99
-    },
-    {
-      "store_number": "035733",
-      "name": "Taco Bell",
-      "city": "Richmond",
-      "state": "TX",
-      "price": 1.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "035142",
+      "store_name": "Taco Bell",
+      "city": "Memphis",
+      "state": "TN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.99,
+      "observed_at": "2026-12-20T22:30:53.974319+00:00"
+    },
     {
       "store_number": "024403",
       "store_name": "Taco Bell",
@@ -1920,7 +1931,7 @@
     }
   ],
   "activity_summary": {
-    "added": 131,
+    "added": 132,
     "removed": 31,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -2828,6 +2839,15 @@
       1.99,
       "Taco Bell",
       "Crossville",
+      "TN"
+    ],
+    [
+      "035142",
+      35.14329698190416,
+      -90.00492492281523,
+      1.99,
+      "Taco Bell",
+      "Memphis",
       "TN"
     ]
   ],

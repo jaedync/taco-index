@@ -15,14 +15,14 @@
   "peak_30d_pct": 5.4,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-03-30T00:40:08.717341+00:00",
-  "availability_pct": 5.8,
+  "availability_pct": 5.7,
   "price_stats": {
-    "avg": 1.03,
+    "avg": 1.02,
     "min": 0.35,
     "max": 1.59,
     "median": 0.95,
     "std_dev": 0.22,
-    "store_count": 448
+    "store_count": 446
   },
   "histogram": [
     {
@@ -59,7 +59,7 @@
     },
     {
       "bucket": "$0.90",
-      "count": 152
+      "count": 153
     },
     {
       "bucket": "$0.95",
@@ -75,11 +75,15 @@
     },
     {
       "bucket": "$1.00",
-      "count": 86
+      "count": 84
     },
     {
       "bucket": "$1.10",
       "count": 16
+    },
+    {
+      "bucket": "$1.15",
+      "count": 1
     },
     {
       "bucket": "$1.19",
@@ -95,7 +99,7 @@
     },
     {
       "bucket": "$1.49",
-      "count": 67
+      "count": 65
     },
     {
       "bucket": "$1.59",
@@ -106,7 +110,7 @@
     {
       "state": "MI",
       "avg_price": 1.22,
-      "store_count": 116
+      "store_count": 114
     },
     {
       "state": "KY",
@@ -120,8 +124,8 @@
     },
     {
       "state": "AL",
-      "avg_price": 1.01,
-      "store_count": 13
+      "avg_price": 1.02,
+      "store_count": 12
     },
     {
       "state": "MO",
@@ -135,7 +139,7 @@
     },
     {
       "state": "OH",
-      "avg_price": 0.96,
+      "avg_price": 0.97,
       "store_count": 54
     },
     {
@@ -171,7 +175,7 @@
     {
       "state": "OK",
       "avg_price": 0.9,
-      "store_count": 45
+      "store_count": 46
     },
     {
       "state": "WI",
@@ -346,6 +350,66 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "002762",
+      "store_name": "Taco Bell",
+      "city": "Jackson",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 1.49,
+      "new_price": null,
+      "observed_at": "2026-12-20T22:30:15.286492+00:00"
+    },
+    {
+      "store_number": "030671",
+      "store_name": "Taco Bell",
+      "city": "Youngstown",
+      "state": "OH",
+      "change_type": "item_removed",
+      "old_price": 1.0,
+      "new_price": null,
+      "observed_at": "2026-12-20T22:29:58.427595+00:00"
+    },
+    {
+      "store_number": "024150",
+      "store_name": "Taco Bell",
+      "city": "Troy",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 1.49,
+      "new_price": null,
+      "observed_at": "2026-12-20T22:28:50.837311+00:00"
+    },
+    {
+      "store_number": "041692",
+      "store_name": "Taco Bell",
+      "city": "Canton",
+      "state": "OH",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.15,
+      "observed_at": "2026-12-20T22:28:47.404400+00:00"
+    },
+    {
+      "store_number": "039116",
+      "store_name": "Taco Bell",
+      "city": "Hoover",
+      "state": "AL",
+      "change_type": "item_removed",
+      "old_price": 1.0,
+      "new_price": null,
+      "observed_at": "2026-12-20T22:28:36.565098+00:00"
+    },
+    {
+      "store_number": "036340",
+      "store_name": "Taco Bell",
+      "city": "Weatherford",
+      "state": "OK",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.9,
+      "observed_at": "2026-12-20T22:28:08.853547+00:00"
+    },
     {
       "store_number": "037477",
       "store_name": "Taco Bell",
@@ -28468,8 +28532,8 @@
     }
   ],
   "activity_summary": {
-    "added": 1535,
-    "removed": 1276,
+    "added": 1537,
+    "removed": 1280,
     "price_changed": 1,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -30261,6 +30325,15 @@
       "KS"
     ],
     [
+      "036340",
+      35.52749034049927,
+      -98.69203892919589,
+      0.9,
+      "Taco Bell",
+      "Weatherford",
+      "OK"
+    ],
+    [
       "041086",
       39.72009668768734,
       -82.98767904100833,
@@ -31107,15 +31180,6 @@
       "AL"
     ],
     [
-      "039116",
-      33.4062840036626,
-      -86.80573087852459,
-      1.0,
-      "Taco Bell",
-      "Hoover",
-      "AL"
-    ],
-    [
       "029113",
       33.26801699343382,
       -86.35387494231509,
@@ -31503,15 +31567,6 @@
       "CO"
     ],
     [
-      "030671",
-      41.06203975071147,
-      -80.66235063364729,
-      1.0,
-      "Taco Bell",
-      "Youngstown",
-      "OH"
-    ],
-    [
       "033650",
       38.95676829361747,
       -84.62919294834137,
@@ -31654,6 +31709,15 @@
       "Taco Bell",
       "Columbia",
       "MO"
+    ],
+    [
+      "041692",
+      40.7507693225,
+      -81.402288846,
+      1.15,
+      "Taco Bell",
+      "Canton",
+      "OH"
     ],
     [
       "029167",
@@ -32223,15 +32287,6 @@
       "MI"
     ],
     [
-      "002762",
-      42.25524077268508,
-      -84.36797891558854,
-      1.49,
-      "Taco Bell",
-      "Jackson",
-      "MI"
-    ],
-    [
       "022350",
       42.68249257917028,
       -84.43422317504883,
@@ -32292,15 +32347,6 @@
       1.49,
       "Taco Bell",
       "Lansing",
-      "MI"
-    ],
-    [
-      "024150",
-      42.594206469177095,
-      -83.09059249092847,
-      1.49,
-      "Taco Bell",
-      "Troy",
       "MI"
     ],
     [
@@ -32512,6 +32558,6 @@
     ]
   ],
   "retired_at": "2026-04-16T21:12:51.589918+00:00",
-  "last_seen_date": "2026-12-19",
+  "last_seen_date": "2026-12-20",
   "peak_availability_pct": 13.6
 }

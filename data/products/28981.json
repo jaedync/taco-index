@@ -14,19 +14,19 @@
   "peak_30d_pct": 0.1,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-10-15T20:35:01.500623+00:00",
-  "availability_pct": 0.1,
+  "availability_pct": 0.0,
   "price_stats": {
     "avg": 5.99,
     "min": 5.99,
     "max": 5.99,
     "median": 5.99,
     "std_dev": 0.0,
-    "store_count": 5
+    "store_count": 3
   },
   "histogram": [
     {
       "bucket": "$5.99",
-      "count": 5
+      "count": 3
     }
   ],
   "state_prices": [],
@@ -60,20 +60,6 @@
       "price": 5.99
     },
     {
-      "store_number": "020974",
-      "name": "Taco Bell / KFC",
-      "city": "King George",
-      "state": "VA",
-      "price": 5.99
-    },
-    {
-      "store_number": "029411",
-      "name": "Taco Bell",
-      "city": "Benson",
-      "state": "NC",
-      "price": 5.99
-    },
-    {
       "store_number": "029412",
       "name": "Taco Bell",
       "city": "Durham",
@@ -84,8 +70,6 @@
   "min_price_store_numbers": [
     "029401",
     "029404",
-    "020974",
-    "029411",
     "029412"
   ],
   "priciest_stores": [
@@ -94,20 +78,6 @@
       "name": "Taco Bell",
       "city": "Durham",
       "state": "NC",
-      "price": 5.99
-    },
-    {
-      "store_number": "029411",
-      "name": "Taco Bell",
-      "city": "Benson",
-      "state": "NC",
-      "price": 5.99
-    },
-    {
-      "store_number": "020974",
-      "name": "Taco Bell / KFC",
-      "city": "King George",
-      "state": "VA",
       "price": 5.99
     },
     {
@@ -126,6 +96,26 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "029411",
+      "store_name": "Taco Bell",
+      "city": "Benson",
+      "state": "NC",
+      "change_type": "item_removed",
+      "old_price": 5.99,
+      "new_price": null,
+      "observed_at": "2026-12-20T22:31:14.878468+00:00"
+    },
+    {
+      "store_number": "020974",
+      "store_name": "Taco Bell / KFC",
+      "city": "King George",
+      "state": "VA",
+      "change_type": "item_removed",
+      "old_price": 5.99,
+      "new_price": null,
+      "observed_at": "2026-12-20T22:29:40.194117+00:00"
+    },
     {
       "store_number": "029404",
       "store_name": "Taco Bell",
@@ -1459,7 +1449,7 @@
   ],
   "activity_summary": {
     "added": 69,
-    "removed": 64,
+    "removed": 66,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -1487,24 +1477,6 @@
       "NC"
     ],
     [
-      "020974",
-      38.33900959254854,
-      -77.0779993920587,
-      5.99,
-      "Taco Bell / KFC",
-      "King George",
-      "VA"
-    ],
-    [
-      "029411",
-      35.51703677474721,
-      -78.56191411658494,
-      5.99,
-      "Taco Bell",
-      "Benson",
-      "NC"
-    ],
-    [
       "029412",
       35.919901991392784,
       -78.95752345027176,
@@ -1515,6 +1487,6 @@
     ]
   ],
   "retired_at": "2026-10-16T21:54:49.119716+00:00",
-  "last_seen_date": "2026-12-19",
+  "last_seen_date": "2026-12-20",
   "peak_availability_pct": 0.4
 }

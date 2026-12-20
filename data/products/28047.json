@@ -16,17 +16,17 @@
   "first_seen_at": "2026-12-10T22:01:27.419989+00:00",
   "availability_pct": 0.4,
   "price_stats": {
-    "avg": 5.27,
+    "avg": 5.28,
     "min": 4.99,
     "max": 5.99,
     "median": 5.49,
     "std_dev": 0.28,
-    "store_count": 32
+    "store_count": 31
   },
   "histogram": [
     {
       "bucket": "$4.99",
-      "count": 15
+      "count": 14
     },
     {
       "bucket": "$5.49",
@@ -102,13 +102,6 @@
       "price": 4.99
     },
     {
-      "store_number": "020974",
-      "name": "Taco Bell / KFC",
-      "city": "King George",
-      "state": "VA",
-      "price": 4.99
-    },
-    {
       "store_number": "041398",
       "name": "Taco Bell",
       "city": "Oxford",
@@ -128,6 +121,13 @@
       "city": "Louisburg",
       "state": "NC",
       "price": 4.99
+    },
+    {
+      "store_number": "029402",
+      "name": "Taco Bell",
+      "city": "Creedmoor",
+      "state": "NC",
+      "price": 4.99
     }
   ],
   "min_price_store_numbers": [
@@ -137,7 +137,6 @@
     "029401",
     "029482",
     "029404",
-    "020974",
     "041398",
     "029406",
     "041399",
@@ -220,6 +219,16 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "020974",
+      "store_name": "Taco Bell / KFC",
+      "city": "King George",
+      "state": "VA",
+      "change_type": "item_removed",
+      "old_price": 4.99,
+      "new_price": null,
+      "observed_at": "2026-12-20T22:29:40.194117+00:00"
+    },
     {
       "store_number": "029323",
       "store_name": "Taco Bell / KFC",
@@ -1223,7 +1232,7 @@
   ],
   "activity_summary": {
     "added": 66,
-    "removed": 34,
+    "removed": 35,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -1285,15 +1294,6 @@
       "Taco Bell",
       "Garner",
       "NC"
-    ],
-    [
-      "020974",
-      38.33900959254854,
-      -77.0779993920587,
-      4.99,
-      "Taco Bell / KFC",
-      "King George",
-      "VA"
     ],
     [
       "041398",
@@ -1522,6 +1522,6 @@
     ]
   ],
   "retired_at": "2026-12-11T22:56:34.792792+00:00",
-  "last_seen_date": "2026-12-19",
+  "last_seen_date": "2026-12-20",
   "peak_availability_pct": 0.4
 }
