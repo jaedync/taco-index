@@ -21,7 +21,7 @@
     "max": 3.69,
     "median": 3.19,
     "std_dev": 0.22,
-    "store_count": 740
+    "store_count": 739
   },
   "histogram": [
     {
@@ -38,7 +38,7 @@
     },
     {
       "bucket": "$2.79",
-      "count": 62
+      "count": 61
     },
     {
       "bucket": "$2.89",
@@ -54,19 +54,19 @@
     },
     {
       "bucket": "$3.19",
-      "count": 155
+      "count": 154
     },
     {
       "bucket": "$3.29",
-      "count": 275
+      "count": 274
     },
     {
       "bucket": "$3.39",
-      "count": 10
+      "count": 11
     },
     {
       "bucket": "$3.49",
-      "count": 2
+      "count": 3
     },
     {
       "bucket": "$3.59",
@@ -79,14 +79,14 @@
   ],
   "state_prices": [
     {
+      "state": "CA",
+      "avg_price": 3.34,
+      "store_count": 6
+    },
+    {
       "state": "MO",
       "avg_price": 3.31,
       "store_count": 10
-    },
-    {
-      "state": "CA",
-      "avg_price": 3.31,
-      "store_count": 5
     },
     {
       "state": "AR",
@@ -257,11 +257,25 @@
       "price": 3.49
     },
     {
+      "store_number": "003991",
+      "name": "Taco Bell",
+      "city": "Susanville",
+      "state": "CA",
+      "price": 3.49
+    },
+    {
       "store_number": "039851",
       "name": "Taco Bell - Live M\u00e1s Caf\u00e9",
       "city": "Lake Forest",
       "state": "CA",
       "price": 3.49
+    },
+    {
+      "store_number": "036373",
+      "name": "Taco Bell",
+      "city": "Auburn",
+      "state": "ME",
+      "price": 3.39
     },
     {
       "store_number": "039944",
@@ -276,23 +290,79 @@
       "city": "Ruidoso",
       "state": "NM",
       "price": 3.39
-    },
-    {
-      "store_number": "034390",
-      "name": "Taco Bell",
-      "city": "Overland Park",
-      "state": "KS",
-      "price": 3.39
-    },
-    {
-      "store_number": "035240",
-      "name": "Taco Bell",
-      "city": "Kansas City",
-      "state": "MO",
-      "price": 3.39
     }
   ],
   "price_changes": [
+    {
+      "store_number": "036113",
+      "store_name": "Taco Bell",
+      "city": "Bennett",
+      "state": "CO",
+      "change_type": "item_removed",
+      "old_price": 3.19,
+      "new_price": null,
+      "observed_at": "2026-12-21T22:07:09.372356+00:00"
+    },
+    {
+      "store_number": "003991",
+      "store_name": "Taco Bell",
+      "city": "Susanville",
+      "state": "CA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.49,
+      "observed_at": "2026-12-21T22:06:24.020361+00:00"
+    },
+    {
+      "store_number": "035446",
+      "store_name": "Taco Bell",
+      "city": "Garland",
+      "state": "TX",
+      "change_type": "item_removed",
+      "old_price": 2.79,
+      "new_price": null,
+      "observed_at": "2026-12-21T22:06:20.522738+00:00"
+    },
+    {
+      "store_number": "037004",
+      "store_name": "Taco Bell",
+      "city": "Indian Trail",
+      "state": "NC",
+      "change_type": "item_removed",
+      "old_price": 2.99,
+      "new_price": null,
+      "observed_at": "2026-12-21T22:02:25.969737+00:00"
+    },
+    {
+      "store_number": "036373",
+      "store_name": "Taco Bell",
+      "city": "Auburn",
+      "state": "ME",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.39,
+      "observed_at": "2026-12-21T22:01:51.080167+00:00"
+    },
+    {
+      "store_number": "036286",
+      "store_name": "Taco Bell",
+      "city": "Lisbon",
+      "state": "OH",
+      "change_type": "item_removed",
+      "old_price": 3.29,
+      "new_price": null,
+      "observed_at": "2026-12-21T22:01:49.655730+00:00"
+    },
+    {
+      "store_number": "041659",
+      "store_name": "Taco Bell",
+      "city": "Robinson",
+      "state": "TX",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-21T22:00:48.787187+00:00"
+    },
     {
       "store_number": "034569",
       "store_name": "Taco Bell",
@@ -21045,8 +21115,8 @@
     }
   ],
   "activity_summary": {
-    "added": 866,
-    "removed": 855,
+    "added": 869,
+    "removed": 859,
     "price_changed": 354,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -21737,15 +21807,6 @@
       2.79,
       "Taco Bell",
       "McKinney",
-      "TX"
-    ],
-    [
-      "035446",
-      32.94573824330368,
-      -96.6202305704519,
-      2.79,
-      "Taco Bell",
-      "Garland",
       "TX"
     ],
     [
@@ -23558,6 +23619,15 @@
       "TX"
     ],
     [
+      "041659",
+      31.4933925,
+      -97.1227755,
+      2.99,
+      "Taco Bell",
+      "Robinson",
+      "TX"
+    ],
+    [
       "041565",
       30.500131,
       -90.10903,
@@ -23682,15 +23752,6 @@
       "Taco Bell",
       "Round Rock",
       "TX"
-    ],
-    [
-      "037004",
-      35.0502267746598,
-      -80.64345900505425,
-      2.99,
-      "Taco Bell",
-      "Indian Trail",
-      "NC"
     ],
     [
       "027719",
@@ -25059,15 +25120,6 @@
       "Taco Bell",
       "Kingwood",
       "TX"
-    ],
-    [
-      "036113",
-      39.74274480686482,
-      -104.43388480056176,
-      3.19,
-      "Taco Bell",
-      "Bennett",
-      "CO"
     ],
     [
       "032962",
@@ -27554,15 +27606,6 @@
       "NY"
     ],
     [
-      "036286",
-      40.789182048263676,
-      -80.77630919890356,
-      3.29,
-      "Taco Bell",
-      "Lisbon",
-      "OH"
-    ],
-    [
       "040797",
       33.24305973974407,
       -117.29148744489066,
@@ -27662,12 +27705,30 @@
       "GA"
     ],
     [
+      "036373",
+      44.11774810704299,
+      -70.2255023030758,
+      3.39,
+      "Taco Bell",
+      "Auburn",
+      "ME"
+    ],
+    [
       "039851",
       33.630566284560075,
       -117.71737631448545,
       3.49,
       "Taco Bell - Live M\u00e1s Caf\u00e9",
       "Lake Forest",
+      "CA"
+    ],
+    [
+      "003991",
+      40.405731305744325,
+      -120.6333485870065,
+      3.49,
+      "Taco Bell",
+      "Susanville",
       "CA"
     ],
     [
