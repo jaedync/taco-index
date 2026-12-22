@@ -18,17 +18,17 @@
   "first_seen_at": "2026-03-30T00:43:49.567170+00:00",
   "availability_pct": 0.3,
   "price_stats": {
-    "avg": 3.63,
+    "avg": 3.64,
     "min": 3.19,
     "max": 4.99,
     "median": 3.59,
-    "std_dev": 0.39,
-    "store_count": 25
+    "std_dev": 0.4,
+    "store_count": 23
   },
   "histogram": [
     {
       "bucket": "$3.19",
-      "count": 3
+      "count": 2
     },
     {
       "bucket": "$3.29",
@@ -48,7 +48,7 @@
     },
     {
       "bucket": "$3.89",
-      "count": 9
+      "count": 8
     },
     {
       "bucket": "$4.99",
@@ -58,8 +58,8 @@
   "state_prices": [
     {
       "state": "NC",
-      "avg_price": 3.84,
-      "store_count": 8
+      "avg_price": 3.83,
+      "store_count": 7
     }
   ],
   "nutrition": {
@@ -77,13 +77,6 @@
     "serving_size_g": 189.9416
   },
   "cheapest_stores": [
-    {
-      "store_number": "035717",
-      "name": "Taco Bell / KFC",
-      "city": "Cypress",
-      "state": "TX",
-      "price": 3.19
-    },
     {
       "store_number": "041362",
       "name": "Taco Bell / KFC",
@@ -146,10 +139,16 @@
       "city": "Nags Head",
       "state": "NC",
       "price": 3.49
+    },
+    {
+      "store_number": "030424",
+      "name": "Taco Bell / KFC",
+      "city": "Osceola",
+      "state": "IA",
+      "price": 3.49
     }
   ],
   "min_price_store_numbers": [
-    "035717",
     "041362",
     "041370"
   ],
@@ -179,13 +178,6 @@
       "store_number": "029412",
       "name": "Taco Bell",
       "city": "Durham",
-      "state": "NC",
-      "price": 3.89
-    },
-    {
-      "store_number": "029411",
-      "name": "Taco Bell",
-      "city": "Benson",
       "state": "NC",
       "price": 3.89
     },
@@ -223,9 +215,36 @@
       "city": "Miami",
       "state": "FL",
       "price": 3.89
+    },
+    {
+      "store_number": "017415",
+      "name": "Taco Bell / KFC",
+      "city": "Moriarty",
+      "state": "NM",
+      "price": 3.59
     }
   ],
   "price_changes": [
+    {
+      "store_number": "029411",
+      "store_name": "Taco Bell",
+      "city": "Benson",
+      "state": "NC",
+      "change_type": "item_removed",
+      "old_price": 3.89,
+      "new_price": null,
+      "observed_at": "2026-12-22T21:49:22.926056+00:00"
+    },
+    {
+      "store_number": "035717",
+      "store_name": "Taco Bell / KFC",
+      "city": "Cypress",
+      "state": "TX",
+      "change_type": "item_removed",
+      "old_price": 3.19,
+      "new_price": null,
+      "observed_at": "2026-12-22T21:46:12.318759+00:00"
+    },
     {
       "store_number": "020974",
       "store_name": "Taco Bell / KFC",
@@ -1299,7 +1318,7 @@
   ],
   "activity_summary": {
     "added": 62,
-    "removed": 36,
+    "removed": 38,
     "price_changed": 9,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -1321,15 +1340,6 @@
     }
   ],
   "map_data": [
-    [
-      "035717",
-      29.995722509460837,
-      -95.62410682439804,
-      3.19,
-      "Taco Bell / KFC",
-      "Cypress",
-      "TX"
-    ],
     [
       "041362",
       38.154667826863104,
@@ -1502,15 +1512,6 @@
       "NC"
     ],
     [
-      "029411",
-      35.51703677474721,
-      -78.56191411658494,
-      3.89,
-      "Taco Bell",
-      "Benson",
-      "NC"
-    ],
-    [
       "029412",
       35.919901991392784,
       -78.95752345027176,
@@ -1548,6 +1549,6 @@
     ]
   ],
   "retired_at": "2026-03-30T21:19:11.403388+00:00",
-  "last_seen_date": "2026-12-21",
+  "last_seen_date": "2026-12-22",
   "peak_availability_pct": 0.3
 }

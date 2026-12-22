@@ -22,12 +22,12 @@
     "max": 1.99,
     "median": 1.99,
     "std_dev": 0.0,
-    "store_count": 103
+    "store_count": 102
   },
   "histogram": [
     {
       "bucket": "$1.99",
-      "count": 103
+      "count": 102
     }
   ],
   "state_prices": [
@@ -224,30 +224,22 @@
     "041587",
     "034015",
     "024403",
-    "035142",
-    "040319",
-    "030934"
+    "030934",
+    "032393"
   ],
   "priciest_stores": [
+    {
+      "store_number": "032393",
+      "name": "Taco Bell",
+      "city": "Albuquerque",
+      "state": "NM",
+      "price": 1.99
+    },
     {
       "store_number": "030934",
       "name": "Taco Bell",
       "city": "Santa Rosa",
       "state": "CA",
-      "price": 1.99
-    },
-    {
-      "store_number": "040319",
-      "name": "Taco Bell",
-      "city": "Jamaica",
-      "state": "NY",
-      "price": 1.99
-    },
-    {
-      "store_number": "035142",
-      "name": "Taco Bell",
-      "city": "Memphis",
-      "state": "TN",
       "price": 1.99
     },
     {
@@ -298,9 +290,46 @@
       "city": "The Woodlands",
       "state": "TX",
       "price": 1.99
+    },
+    {
+      "store_number": "027803",
+      "name": "Taco Bell",
+      "city": "Humble",
+      "state": "TX",
+      "price": 1.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "032393",
+      "store_name": "Taco Bell",
+      "city": "Albuquerque",
+      "state": "NM",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.99,
+      "observed_at": "2026-12-22T21:49:43.115350+00:00"
+    },
+    {
+      "store_number": "035142",
+      "store_name": "Taco Bell",
+      "city": "Memphis",
+      "state": "TN",
+      "change_type": "item_removed",
+      "old_price": 1.99,
+      "new_price": null,
+      "observed_at": "2026-12-22T21:49:04.006750+00:00"
+    },
+    {
+      "store_number": "040319",
+      "store_name": "Taco Bell",
+      "city": "Jamaica",
+      "state": "NY",
+      "change_type": "item_removed",
+      "old_price": 1.99,
+      "new_price": null,
+      "observed_at": "2026-12-22T21:45:25.340747+00:00"
+    },
     {
       "store_number": "030934",
       "store_name": "Taco Bell",
@@ -1953,8 +1982,8 @@
     }
   ],
   "activity_summary": {
-    "added": 134,
-    "removed": 31,
+    "added": 135,
+    "removed": 33,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -2864,24 +2893,6 @@
       "TN"
     ],
     [
-      "035142",
-      35.14329698190416,
-      -90.00492492281523,
-      1.99,
-      "Taco Bell",
-      "Memphis",
-      "TN"
-    ],
-    [
-      "040319",
-      40.702858393564554,
-      -73.81764828988113,
-      1.99,
-      "Taco Bell",
-      "Jamaica",
-      "NY"
-    ],
-    [
       "030934",
       38.45800478015655,
       -122.71787120844238,
@@ -2889,6 +2900,15 @@
       "Taco Bell",
       "Santa Rosa",
       "CA"
+    ],
+    [
+      "032393",
+      35.21153882543818,
+      -106.69851558832647,
+      1.99,
+      "Taco Bell",
+      "Albuquerque",
+      "NM"
     ]
   ],
   "retired_at": null,

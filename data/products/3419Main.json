@@ -13,7 +13,7 @@
   "is_meatless": false,
   "is_limited": false,
   "peak_30d_pct": 0.9,
-  "recent_price_change_pct": -0.0759,
+  "recent_price_change_pct": -0.0735,
   "first_seen_at": "2026-09-17T21:51:06.559598+00:00",
   "availability_pct": 0.7,
   "price_stats": {
@@ -37,13 +37,13 @@
   "state_prices": [
     {
       "state": "NV",
-      "avg_price": 3.8,
-      "store_count": 8
+      "avg_price": 3.77,
+      "store_count": 9
     },
     {
       "state": "MI",
       "avg_price": 3.49,
-      "store_count": 49
+      "store_count": 48
     }
   ],
   "nutrition": {
@@ -61,6 +61,13 @@
     "serving_size_g": 0.0
   },
   "cheapest_stores": [
+    {
+      "store_number": "031907",
+      "name": "Taco Bell",
+      "city": "Las Vegas",
+      "state": "NV",
+      "price": 3.49
+    },
     {
       "store_number": "031915",
       "name": "Taco Bell",
@@ -111,13 +118,6 @@
       "price": 3.49
     },
     {
-      "store_number": "042043",
-      "name": "Taco Bell",
-      "city": "Harrison",
-      "state": "MI",
-      "price": 3.49
-    },
-    {
       "store_number": "042044",
       "name": "Taco Bell",
       "city": "Hemlock",
@@ -133,6 +133,7 @@
     }
   ],
   "min_price_store_numbers": [
+    "031907",
     "031915",
     "031911",
     "031880",
@@ -140,7 +141,6 @@
     "041637",
     "041686",
     "041173",
-    "042043",
     "042044",
     "042230",
     "042637",
@@ -260,6 +260,26 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "031907",
+      "store_name": "Taco Bell",
+      "city": "Las Vegas",
+      "state": "NV",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.49,
+      "observed_at": "2026-12-22T21:47:12.246214+00:00"
+    },
+    {
+      "store_number": "042043",
+      "store_name": "Taco Bell",
+      "city": "Harrison",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 3.49,
+      "new_price": null,
+      "observed_at": "2026-12-22T21:45:21.780628+00:00"
+    },
     {
       "store_number": "034020",
       "store_name": "Taco Bell",
@@ -3722,8 +3742,8 @@
     }
   ],
   "activity_summary": {
-    "added": 202,
-    "removed": 144,
+    "added": 203,
+    "removed": 145,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -3732,6 +3752,15 @@
   "calories_max": 0,
   "combo_groups": [],
   "map_data": [
+    [
+      "031907",
+      36.0559102396601,
+      -115.27793169021606,
+      3.49,
+      "Taco Bell",
+      "Las Vegas",
+      "NV"
+    ],
     [
       "031915",
       36.00275630963772,
@@ -3793,15 +3822,6 @@
       3.49,
       "Taco Bell",
       "Bay City",
-      "MI"
-    ],
-    [
-      "042043",
-      44.02603,
-      -84.80322281,
-      3.49,
-      "Taco Bell",
-      "Harrison",
       "MI"
     ],
     [

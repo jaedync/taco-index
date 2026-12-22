@@ -14,7 +14,7 @@
   "is_vegetarian": false,
   "is_meatless": false,
   "is_limited": true,
-  "peak_30d_pct": 0.9,
+  "peak_30d_pct": 0.8,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-04-16T21:05:37.421561+00:00",
   "availability_pct": 0.8,
@@ -24,19 +24,19 @@
     "max": 10.99,
     "median": 10.99,
     "std_dev": 0.0,
-    "store_count": 59
+    "store_count": 60
   },
   "histogram": [
     {
       "bucket": "$10.99",
-      "count": 59
+      "count": 60
     }
   ],
   "state_prices": [
     {
       "state": "FL",
       "avg_price": 10.99,
-      "store_count": 59
+      "store_count": 60
     }
   ],
   "nutrition": {
@@ -182,6 +182,7 @@
     "027985",
     "030999",
     "042942",
+    "042928",
     "023291",
     "023300",
     "034163"
@@ -205,6 +206,13 @@
       "store_number": "023291",
       "name": "Taco Bell",
       "city": "Satellite Beach",
+      "state": "FL",
+      "price": 10.99
+    },
+    {
+      "store_number": "042928",
+      "name": "Taco Bell",
+      "city": "Palm Coast",
       "state": "FL",
       "price": 10.99
     },
@@ -249,16 +257,19 @@
       "city": "Orlando",
       "state": "FL",
       "price": 10.99
-    },
-    {
-      "store_number": "027978",
-      "name": "Taco Bell",
-      "city": "Orlando",
-      "state": "FL",
-      "price": 10.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "042928",
+      "store_name": "Taco Bell",
+      "city": "Palm Coast",
+      "state": "FL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 10.99,
+      "observed_at": "2026-12-22T21:49:35.890887+00:00"
+    },
     {
       "store_number": "027984",
       "store_name": "Taco Bell",
@@ -5771,7 +5782,7 @@
     }
   ],
   "activity_summary": {
-    "added": 305,
+    "added": 306,
     "removed": 246,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -6314,6 +6325,15 @@
       10.99,
       "Taco Bell",
       "Ocala",
+      "FL"
+    ],
+    [
+      "042928",
+      29.5540650252999,
+      -81.22845753097863,
+      10.99,
+      "Taco Bell",
+      "Palm Coast",
       "FL"
     ],
     [
