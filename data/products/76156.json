@@ -22,8 +22,8 @@
     "min": 3.19,
     "max": 4.99,
     "median": 3.59,
-    "std_dev": 0.4,
-    "store_count": 23
+    "std_dev": 0.39,
+    "store_count": 24
   },
   "histogram": [
     {
@@ -45,6 +45,10 @@
     {
       "bucket": "$3.59",
       "count": 4
+    },
+    {
+      "bucket": "$3.69",
+      "count": 1
     },
     {
       "bucket": "$3.89",
@@ -217,14 +221,24 @@
       "price": 3.89
     },
     {
-      "store_number": "017415",
+      "store_number": "029323",
       "name": "Taco Bell / KFC",
-      "city": "Moriarty",
-      "state": "NM",
-      "price": 3.59
+      "city": "Northampton",
+      "state": "MA",
+      "price": 3.69
     }
   ],
   "price_changes": [
+    {
+      "store_number": "029323",
+      "store_name": "Taco Bell / KFC",
+      "city": "Northampton",
+      "state": "MA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.69,
+      "observed_at": "2026-12-23T22:48:11.478882+00:00"
+    },
     {
       "store_number": "029411",
       "store_name": "Taco Bell",
@@ -1317,7 +1331,7 @@
     }
   ],
   "activity_summary": {
-    "added": 62,
+    "added": 63,
     "removed": 38,
     "price_changed": 9,
     "since": "2026-03-31T00:00:00+00:00"
@@ -1467,6 +1481,15 @@
       "NM"
     ],
     [
+      "029323",
+      42.32848585134205,
+      -72.63313342632506,
+      3.69,
+      "Taco Bell / KFC",
+      "Northampton",
+      "MA"
+    ],
+    [
       "029536",
       25.770179973965377,
       -80.33099986148045,
@@ -1549,6 +1572,6 @@
     ]
   ],
   "retired_at": "2026-03-30T21:19:11.403388+00:00",
-  "last_seen_date": "2026-12-22",
+  "last_seen_date": "2026-12-23",
   "peak_availability_pct": 0.3
 }

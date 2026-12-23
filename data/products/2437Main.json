@@ -14,26 +14,26 @@
   "peak_30d_pct": 0.7,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-09-17T21:51:01.841384+00:00",
-  "availability_pct": 0.6,
+  "availability_pct": 0.7,
   "price_stats": {
     "avg": 2.99,
     "min": 2.99,
     "max": 2.99,
     "median": 2.99,
     "std_dev": 0.0,
-    "store_count": 50
+    "store_count": 55
   },
   "histogram": [
     {
       "bucket": "$2.99",
-      "count": 50
+      "count": 55
     }
   ],
   "state_prices": [
     {
       "state": "MI",
       "avg_price": 2.99,
-      "store_count": 49
+      "store_count": 54
     }
   ],
   "nutrition": null,
@@ -81,6 +81,13 @@
       "price": 2.99
     },
     {
+      "store_number": "042044",
+      "name": "Taco Bell",
+      "city": "Hemlock",
+      "state": "MI",
+      "price": 2.99
+    },
+    {
       "store_number": "042230",
       "name": "Taco Bell",
       "city": "Sanford",
@@ -100,13 +107,6 @@
       "city": "Durand",
       "state": "MI",
       "price": 2.99
-    },
-    {
-      "store_number": "034923",
-      "name": "Taco Bell",
-      "city": "Davison",
-      "state": "MI",
-      "price": 2.99
     }
   ],
   "min_price_store_numbers": [
@@ -116,6 +116,7 @@
     "041686",
     "041173",
     "042043",
+    "042044",
     "042230",
     "042637",
     "036386",
@@ -143,7 +144,9 @@
     "033306",
     "033305",
     "042635",
+    "002856",
     "023362",
+    "031824",
     "015733",
     "002883",
     "003620",
@@ -153,10 +156,12 @@
     "033319",
     "042645",
     "029864",
+    "002780",
     "003192",
     "042651",
     "018677",
     "042652",
+    "034020",
     "033999",
     "040524",
     "004704"
@@ -180,6 +185,13 @@
       "store_number": "033999",
       "name": "Taco Bell",
       "city": "Grand Blanc",
+      "state": "MI",
+      "price": 2.99
+    },
+    {
+      "store_number": "034020",
+      "name": "Taco Bell",
+      "city": "Linden",
       "state": "MI",
       "price": 2.99
     },
@@ -212,28 +224,71 @@
       "price": 2.99
     },
     {
+      "store_number": "002780",
+      "name": "Taco Bell",
+      "city": "Burton",
+      "state": "MI",
+      "price": 2.99
+    },
+    {
       "store_number": "029864",
       "name": "Taco Bell",
       "city": "Freeland",
       "state": "MI",
       "price": 2.99
-    },
-    {
-      "store_number": "042645",
-      "name": "Taco Bell",
-      "city": "Saginaw",
-      "state": "MI",
-      "price": 2.99
-    },
-    {
-      "store_number": "033319",
-      "name": "Taco Bell",
-      "city": "Flushing",
-      "state": "MI",
-      "price": 2.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "034020",
+      "store_name": "Taco Bell",
+      "city": "Linden",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-23T22:49:12.839850+00:00"
+    },
+    {
+      "store_number": "002780",
+      "store_name": "Taco Bell",
+      "city": "Burton",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-23T22:48:39.751365+00:00"
+    },
+    {
+      "store_number": "031824",
+      "store_name": "Taco Bell",
+      "city": "Bay City",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-23T22:48:01.769915+00:00"
+    },
+    {
+      "store_number": "002856",
+      "store_name": "Taco Bell",
+      "city": "Fenton",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-23T22:47:52.613678+00:00"
+    },
+    {
+      "store_number": "042044",
+      "store_name": "Taco Bell",
+      "city": "Hemlock",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.99,
+      "observed_at": "2026-12-23T22:46:01.549561+00:00"
+    },
     {
       "store_number": "034020",
       "store_name": "Taco Bell",
@@ -1706,7 +1761,7 @@
     }
   ],
   "activity_summary": {
-    "added": 99,
+    "added": 104,
     "removed": 48,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -1768,6 +1823,15 @@
       2.99,
       "Taco Bell",
       "Harrison",
+      "MI"
+    ],
+    [
+      "042044",
+      43.414482,
+      -84.22749,
+      2.99,
+      "Taco Bell",
+      "Hemlock",
       "MI"
     ],
     [
@@ -2014,12 +2078,30 @@
       "MI"
     ],
     [
+      "002856",
+      42.790161574629856,
+      -83.73566785458024,
+      2.99,
+      "Taco Bell",
+      "Fenton",
+      "MI"
+    ],
+    [
       "023362",
       42.835950413677665,
       -84.21738092602936,
       2.99,
       "Taco Bell",
       "Perry",
+      "MI"
+    ],
+    [
+      "031824",
+      43.59285788522184,
+      -83.88822938773149,
+      2.99,
+      "Taco Bell",
+      "Bay City",
       "MI"
     ],
     [
@@ -2104,6 +2186,15 @@
       "MI"
     ],
     [
+      "002780",
+      43.02412168648309,
+      -83.5948446393013,
+      2.99,
+      "Taco Bell",
+      "Burton",
+      "MI"
+    ],
+    [
       "003192",
       43.015628753383794,
       -83.51706017555443,
@@ -2137,6 +2228,15 @@
       2.99,
       "Taco Bell",
       "Mount Pleasant",
+      "MI"
+    ],
+    [
+      "034020",
+      42.81224917276795,
+      -83.78984129631253,
+      2.99,
+      "Taco Bell",
+      "Linden",
       "MI"
     ],
     [

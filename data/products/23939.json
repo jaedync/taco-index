@@ -13,16 +13,16 @@
   "is_meatless": false,
   "is_limited": true,
   "peak_30d_pct": 0.4,
-  "recent_price_change_pct": 0.0666,
+  "recent_price_change_pct": 0.0735,
   "first_seen_at": "2026-05-21T21:04:35.819716+00:00",
   "availability_pct": 0.4,
   "price_stats": {
-    "avg": 5.86,
+    "avg": 5.89,
     "min": 5.49,
     "max": 6.99,
     "median": 5.99,
-    "std_dev": 0.35,
-    "store_count": 29
+    "std_dev": 0.4,
+    "store_count": 30
   },
   "histogram": [
     {
@@ -39,7 +39,7 @@
     },
     {
       "bucket": "$6.99",
-      "count": 1
+      "count": 2
     }
   ],
   "state_prices": [
@@ -157,6 +157,13 @@
       "price": 6.99
     },
     {
+      "store_number": "029323",
+      "name": "Taco Bell / KFC",
+      "city": "Northampton",
+      "state": "MA",
+      "price": 6.99
+    },
+    {
       "store_number": "041370",
       "name": "Taco Bell / KFC",
       "city": "Rio Vista",
@@ -211,16 +218,19 @@
       "city": "Moriarty",
       "state": "NM",
       "price": 5.99
-    },
-    {
-      "store_number": "041399",
-      "name": "Taco Bell",
-      "city": "Louisburg",
-      "state": "NC",
-      "price": 5.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "029323",
+      "store_name": "Taco Bell / KFC",
+      "city": "Northampton",
+      "state": "MA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 6.99,
+      "observed_at": "2026-12-23T22:48:11.478882+00:00"
+    },
     {
       "store_number": "029411",
       "store_name": "Taco Bell",
@@ -1973,7 +1983,7 @@
     }
   ],
   "activity_summary": {
-    "added": 102,
+    "added": 103,
     "removed": 73,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -2236,6 +2246,15 @@
       "CA"
     ],
     [
+      "029323",
+      42.32848585134205,
+      -72.63313342632506,
+      6.99,
+      "Taco Bell / KFC",
+      "Northampton",
+      "MA"
+    ],
+    [
       "026028",
       41.71567814277641,
       -87.78261208259407,
@@ -2246,6 +2265,6 @@
     ]
   ],
   "retired_at": "2026-05-22T21:46:22.117822+00:00",
-  "last_seen_date": "2026-12-22",
+  "last_seen_date": "2026-12-23",
   "peak_availability_pct": 0.4
 }

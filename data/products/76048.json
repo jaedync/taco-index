@@ -18,12 +18,12 @@
   "first_seen_at": "2026-03-30T00:43:49.567170+00:00",
   "availability_pct": 0.3,
   "price_stats": {
-    "avg": 2.75,
+    "avg": 2.77,
     "min": 2.39,
     "max": 3.99,
     "median": 2.79,
-    "std_dev": 0.32,
-    "store_count": 25
+    "std_dev": 0.34,
+    "store_count": 26
   },
   "histogram": [
     {
@@ -45,6 +45,10 @@
     {
       "bucket": "$2.89",
       "count": 8
+    },
+    {
+      "bucket": "$3.39",
+      "count": 1
     },
     {
       "bucket": "$3.99",
@@ -159,6 +163,13 @@
       "price": 3.99
     },
     {
+      "store_number": "029323",
+      "name": "Taco Bell / KFC",
+      "city": "Northampton",
+      "state": "MA",
+      "price": 3.39
+    },
+    {
       "store_number": "029402",
       "name": "Taco Bell",
       "city": "Creedmoor",
@@ -213,16 +224,19 @@
       "city": "Miami",
       "state": "FL",
       "price": 2.89
-    },
-    {
-      "store_number": "030424",
-      "name": "Taco Bell / KFC",
-      "city": "Osceola",
-      "state": "IA",
-      "price": 2.79
     }
   ],
   "price_changes": [
+    {
+      "store_number": "029323",
+      "store_name": "Taco Bell / KFC",
+      "city": "Northampton",
+      "state": "MA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.39,
+      "observed_at": "2026-12-23T22:48:11.478882+00:00"
+    },
     {
       "store_number": "029411",
       "store_name": "Taco Bell",
@@ -1485,7 +1499,7 @@
     }
   ],
   "activity_summary": {
-    "added": 69,
+    "added": 70,
     "removed": 43,
     "price_changed": 14,
     "since": "2026-03-31T00:00:00+00:00"
@@ -1725,6 +1739,15 @@
       "NC"
     ],
     [
+      "029323",
+      42.32848585134205,
+      -72.63313342632506,
+      3.39,
+      "Taco Bell / KFC",
+      "Northampton",
+      "MA"
+    ],
+    [
       "026028",
       41.71567814277641,
       -87.78261208259407,
@@ -1735,6 +1758,6 @@
     ]
   ],
   "retired_at": "2026-03-30T21:19:11.403388+00:00",
-  "last_seen_date": "2026-12-22",
+  "last_seen_date": "2026-12-23",
   "peak_availability_pct": 0.4
 }

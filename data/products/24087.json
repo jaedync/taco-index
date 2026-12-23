@@ -18,7 +18,7 @@
   "first_seen_at": "2026-10-15T20:33:00.966484+00:00",
   "availability_pct": 2.6,
   "price_stats": {
-    "avg": 8.64,
+    "avg": 8.63,
     "min": 8.29,
     "max": 8.79,
     "median": 8.79,
@@ -28,23 +28,23 @@
   "histogram": [
     {
       "bucket": "$8.29",
-      "count": 62
+      "count": 63
     },
     {
       "bucket": "$8.79",
-      "count": 139
+      "count": 138
     }
   ],
   "state_prices": [
     {
       "state": "TX",
       "avg_price": 8.79,
-      "store_count": 139
+      "store_count": 138
     },
     {
       "state": "TN",
       "avg_price": 8.29,
-      "store_count": 57
+      "store_count": 58
     },
     {
       "state": "KY",
@@ -154,6 +154,7 @@
     "003441",
     "034438",
     "020818",
+    "034431",
     "024397",
     "023043",
     "004843",
@@ -275,6 +276,26 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "027810",
+      "store_name": "Taco Bell",
+      "city": "Duncanville",
+      "state": "TX",
+      "change_type": "item_removed",
+      "old_price": 8.79,
+      "new_price": null,
+      "observed_at": "2026-12-23T22:47:52.395492+00:00"
+    },
+    {
+      "store_number": "034431",
+      "store_name": "Taco Bell",
+      "city": "Clarksville",
+      "state": "TN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 8.29,
+      "observed_at": "2026-12-23T22:47:00.450988+00:00"
+    },
     {
       "store_number": "016317",
       "store_name": "Taco Bell",
@@ -3367,8 +3388,8 @@
     }
   ],
   "activity_summary": {
-    "added": 255,
-    "removed": 54,
+    "added": 256,
+    "removed": 55,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -3523,6 +3544,15 @@
       8.29,
       "Taco Bell",
       "Murfreesboro",
+      "TN"
+    ],
+    [
+      "034431",
+      36.578875122954585,
+      -87.40993014344402,
+      8.29,
+      "Taco Bell",
+      "Clarksville",
       "TN"
     ],
     [
@@ -4666,15 +4696,6 @@
       8.79,
       "Taco Bell",
       "Dallas",
-      "TX"
-    ],
-    [
-      "027810",
-      32.64883829950193,
-      -96.92600910367219,
-      8.79,
-      "Taco Bell",
-      "Duncanville",
       "TX"
     ],
     [
