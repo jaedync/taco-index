@@ -18,17 +18,21 @@
   "first_seen_at": "2026-03-30T00:42:30.961618+00:00",
   "availability_pct": 1.3,
   "price_stats": {
-    "avg": 4.0,
+    "avg": 4.06,
     "min": 3.99,
     "max": 5.49,
     "median": 3.99,
-    "std_dev": 0.15,
+    "std_dev": 0.21,
     "store_count": 104
   },
   "histogram": [
     {
       "bucket": "$3.99",
-      "count": 103
+      "count": 91
+    },
+    {
+      "bucket": "$4.49",
+      "count": 12
     },
     {
       "bucket": "$5.49",
@@ -37,14 +41,14 @@
   ],
   "state_prices": [
     {
+      "state": "CA",
+      "avg_price": 4.42,
+      "store_count": 14
+    },
+    {
       "state": "FL",
       "avg_price": 4.01,
       "store_count": 90
-    },
-    {
-      "state": "CA",
-      "avg_price": 3.99,
-      "store_count": 14
     }
   ],
   "nutrition": {
@@ -221,21 +225,9 @@
     "023291",
     "034163",
     "040450",
-    "035467",
-    "041340",
     "003026",
-    "041356",
-    "041369",
-    "041366",
-    "034173",
     "032354",
-    "035469",
-    "034185",
-    "034166",
-    "041351",
     "027969",
-    "022939",
-    "035902",
     "015670"
   ],
   "priciest_stores": [
@@ -247,70 +239,190 @@
       "price": 5.49
     },
     {
-      "store_number": "015670",
-      "name": "Taco Bell",
-      "city": "Marysville",
-      "state": "CA",
-      "price": 3.99
-    },
-    {
       "store_number": "035902",
       "name": "Taco Bell",
       "city": "Lodi",
       "state": "CA",
-      "price": 3.99
+      "price": 4.49
     },
     {
       "store_number": "022939",
       "name": "Taco Bell",
       "city": "Angels Camp",
       "state": "CA",
-      "price": 3.99
-    },
-    {
-      "store_number": "027969",
-      "name": "Taco Bell",
-      "city": "Titusville",
-      "state": "FL",
-      "price": 3.99
+      "price": 4.49
     },
     {
       "store_number": "041351",
       "name": "Taco Bell",
       "city": "Vacaville",
       "state": "CA",
-      "price": 3.99
+      "price": 4.49
     },
     {
       "store_number": "034166",
       "name": "Taco Bell",
       "city": "Turlock",
       "state": "CA",
-      "price": 3.99
+      "price": 4.49
     },
     {
       "store_number": "034185",
       "name": "Taco Bell",
       "city": "Stockton",
       "state": "CA",
-      "price": 3.99
+      "price": 4.49
     },
     {
       "store_number": "035469",
       "name": "Taco Bell",
       "city": "Carmichael",
       "state": "CA",
-      "price": 3.99
+      "price": 4.49
     },
     {
-      "store_number": "032354",
+      "store_number": "034173",
       "name": "Taco Bell",
-      "city": "Wildwood",
-      "state": "FL",
-      "price": 3.99
+      "city": "Stockton",
+      "state": "CA",
+      "price": 4.49
+    },
+    {
+      "store_number": "041366",
+      "name": "Taco Bell",
+      "city": "Fairfield",
+      "state": "CA",
+      "price": 4.49
+    },
+    {
+      "store_number": "041369",
+      "name": "Taco Bell",
+      "city": "Stockton",
+      "state": "CA",
+      "price": 4.49
     }
   ],
   "price_changes": [
+    {
+      "store_number": "035902",
+      "store_name": "Taco Bell",
+      "city": "Lodi",
+      "state": "CA",
+      "change_type": "price_change",
+      "old_price": 3.99,
+      "new_price": 4.49,
+      "observed_at": "2026-12-24T22:14:06.465224+00:00"
+    },
+    {
+      "store_number": "022939",
+      "store_name": "Taco Bell",
+      "city": "Angels Camp",
+      "state": "CA",
+      "change_type": "price_change",
+      "old_price": 3.99,
+      "new_price": 4.49,
+      "observed_at": "2026-12-24T22:13:45.027026+00:00"
+    },
+    {
+      "store_number": "041351",
+      "store_name": "Taco Bell",
+      "city": "Vacaville",
+      "state": "CA",
+      "change_type": "price_change",
+      "old_price": 3.99,
+      "new_price": 4.49,
+      "observed_at": "2026-12-24T22:13:44.108330+00:00"
+    },
+    {
+      "store_number": "034166",
+      "store_name": "Taco Bell",
+      "city": "Turlock",
+      "state": "CA",
+      "change_type": "price_change",
+      "old_price": 3.99,
+      "new_price": 4.49,
+      "observed_at": "2026-12-24T22:13:29.279217+00:00"
+    },
+    {
+      "store_number": "034185",
+      "store_name": "Taco Bell",
+      "city": "Stockton",
+      "state": "CA",
+      "change_type": "price_change",
+      "old_price": 3.99,
+      "new_price": 4.49,
+      "observed_at": "2026-12-24T22:13:12.757279+00:00"
+    },
+    {
+      "store_number": "035469",
+      "store_name": "Taco Bell",
+      "city": "Carmichael",
+      "state": "CA",
+      "change_type": "price_change",
+      "old_price": 3.99,
+      "new_price": 4.49,
+      "observed_at": "2026-12-24T22:13:08.350062+00:00"
+    },
+    {
+      "store_number": "034173",
+      "store_name": "Taco Bell",
+      "city": "Stockton",
+      "state": "CA",
+      "change_type": "price_change",
+      "old_price": 3.99,
+      "new_price": 4.49,
+      "observed_at": "2026-12-24T22:13:04.923841+00:00"
+    },
+    {
+      "store_number": "041369",
+      "store_name": "Taco Bell",
+      "city": "Stockton",
+      "state": "CA",
+      "change_type": "price_change",
+      "old_price": 3.99,
+      "new_price": 4.49,
+      "observed_at": "2026-12-24T22:13:02.723790+00:00"
+    },
+    {
+      "store_number": "041366",
+      "store_name": "Taco Bell",
+      "city": "Fairfield",
+      "state": "CA",
+      "change_type": "price_change",
+      "old_price": 3.99,
+      "new_price": 4.49,
+      "observed_at": "2026-12-24T22:13:02.590071+00:00"
+    },
+    {
+      "store_number": "041356",
+      "store_name": "Taco Bell",
+      "city": "Sacramento",
+      "state": "CA",
+      "change_type": "price_change",
+      "old_price": 3.99,
+      "new_price": 4.49,
+      "observed_at": "2026-12-24T22:12:53.549779+00:00"
+    },
+    {
+      "store_number": "041340",
+      "store_name": "Taco Bell",
+      "city": "Stockton",
+      "state": "CA",
+      "change_type": "price_change",
+      "old_price": 3.99,
+      "new_price": 4.49,
+      "observed_at": "2026-12-24T22:12:47.734936+00:00"
+    },
+    {
+      "store_number": "035467",
+      "store_name": "Taco Bell",
+      "city": "Citrus Heights",
+      "state": "CA",
+      "change_type": "price_change",
+      "old_price": 3.99,
+      "new_price": 4.49,
+      "observed_at": "2026-12-24T22:12:36.643164+00:00"
+    },
     {
       "store_number": "028844",
       "store_name": "Taco Bell",
@@ -5815,7 +5927,7 @@
   "activity_summary": {
     "added": 326,
     "removed": 224,
-    "price_changed": 0,
+    "price_changed": 12,
     "since": "2026-03-31T00:00:00+00:00"
   },
   "calories_from_menu": 430,
@@ -6614,66 +6726,12 @@
       "FL"
     ],
     [
-      "035467",
-      38.706616358950875,
-      -121.27130358363502,
-      3.99,
-      "Taco Bell",
-      "Citrus Heights",
-      "CA"
-    ],
-    [
-      "041340",
-      37.96217711138601,
-      -121.27356626096116,
-      3.99,
-      "Taco Bell",
-      "Stockton",
-      "CA"
-    ],
-    [
       "003026",
       39.14192404028204,
       -121.62236586213112,
       3.99,
       "Taco Bell",
       "Yuba City",
-      "CA"
-    ],
-    [
-      "041356",
-      38.52532712883772,
-      -121.46515622735023,
-      3.99,
-      "Taco Bell",
-      "Sacramento",
-      "CA"
-    ],
-    [
-      "041369",
-      37.96766208375863,
-      -121.29427671432495,
-      3.99,
-      "Taco Bell",
-      "Stockton",
-      "CA"
-    ],
-    [
-      "041366",
-      38.22079456543148,
-      -122.1286833930338,
-      3.99,
-      "Taco Bell",
-      "Fairfield",
-      "CA"
-    ],
-    [
-      "034173",
-      37.98707734795462,
-      -121.24699741601944,
-      3.99,
-      "Taco Bell",
-      "Stockton",
       "CA"
     ],
     [
@@ -6686,42 +6744,6 @@
       "FL"
     ],
     [
-      "035469",
-      38.63856623630808,
-      -121.32850385504675,
-      3.99,
-      "Taco Bell",
-      "Carmichael",
-      "CA"
-    ],
-    [
-      "034185",
-      38.02082141947597,
-      -121.26821368932724,
-      3.99,
-      "Taco Bell",
-      "Stockton",
-      "CA"
-    ],
-    [
-      "034166",
-      37.51777350906145,
-      -120.84863327446328,
-      3.99,
-      "Taco Bell",
-      "Turlock",
-      "CA"
-    ],
-    [
-      "041351",
-      38.35138526789951,
-      -121.95191144943237,
-      3.99,
-      "Taco Bell",
-      "Vacaville",
-      "CA"
-    ],
-    [
       "027969",
       28.590950152596594,
       -80.80342124933513,
@@ -6731,10 +6753,109 @@
       "FL"
     ],
     [
+      "015670",
+      39.12558050138227,
+      -121.57763332128525,
+      3.99,
+      "Taco Bell",
+      "Marysville",
+      "CA"
+    ],
+    [
+      "035467",
+      38.706616358950875,
+      -121.27130358363502,
+      4.49,
+      "Taco Bell",
+      "Citrus Heights",
+      "CA"
+    ],
+    [
+      "041340",
+      37.96217711138601,
+      -121.27356626096116,
+      4.49,
+      "Taco Bell",
+      "Stockton",
+      "CA"
+    ],
+    [
+      "041356",
+      38.52532712883772,
+      -121.46515622735023,
+      4.49,
+      "Taco Bell",
+      "Sacramento",
+      "CA"
+    ],
+    [
+      "041369",
+      37.96766208375863,
+      -121.29427671432495,
+      4.49,
+      "Taco Bell",
+      "Stockton",
+      "CA"
+    ],
+    [
+      "041366",
+      38.22079456543148,
+      -122.1286833930338,
+      4.49,
+      "Taco Bell",
+      "Fairfield",
+      "CA"
+    ],
+    [
+      "034173",
+      37.98707734795462,
+      -121.24699741601944,
+      4.49,
+      "Taco Bell",
+      "Stockton",
+      "CA"
+    ],
+    [
+      "035469",
+      38.63856623630808,
+      -121.32850385504675,
+      4.49,
+      "Taco Bell",
+      "Carmichael",
+      "CA"
+    ],
+    [
+      "034185",
+      38.02082141947597,
+      -121.26821368932724,
+      4.49,
+      "Taco Bell",
+      "Stockton",
+      "CA"
+    ],
+    [
+      "034166",
+      37.51777350906145,
+      -120.84863327446328,
+      4.49,
+      "Taco Bell",
+      "Turlock",
+      "CA"
+    ],
+    [
+      "041351",
+      38.35138526789951,
+      -121.95191144943237,
+      4.49,
+      "Taco Bell",
+      "Vacaville",
+      "CA"
+    ],
+    [
       "022939",
       38.07992083308512,
       -120.55579845608918,
-      3.99,
+      4.49,
       "Taco Bell",
       "Angels Camp",
       "CA"
@@ -6743,18 +6864,9 @@
       "035902",
       38.11723779213884,
       -121.2559951748608,
-      3.99,
+      4.49,
       "Taco Bell",
       "Lodi",
-      "CA"
-    ],
-    [
-      "015670",
-      39.12558050138227,
-      -121.57763332128525,
-      3.99,
-      "Taco Bell",
-      "Marysville",
       "CA"
     ],
     [

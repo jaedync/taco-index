@@ -22,19 +22,19 @@
     "max": 10.99,
     "median": 10.99,
     "std_dev": 0.0,
-    "store_count": 51
+    "store_count": 52
   },
   "histogram": [
     {
       "bucket": "$10.99",
-      "count": 51
+      "count": 52
     }
   ],
   "state_prices": [
     {
       "state": "MN",
       "avg_price": 10.99,
-      "store_count": 47
+      "store_count": 48
     }
   ],
   "nutrition": {
@@ -170,6 +170,7 @@
     "005714",
     "004513",
     "016318",
+    "016822",
     "033441",
     "033635",
     "018101",
@@ -213,6 +214,13 @@
       "price": 10.99
     },
     {
+      "store_number": "016822",
+      "name": "Taco Bell",
+      "city": "Saint Cloud",
+      "state": "MN",
+      "price": 10.99
+    },
+    {
       "store_number": "016318",
       "name": "Taco Bell",
       "city": "Hutchinson",
@@ -239,16 +247,19 @@
       "city": "Rogers",
       "state": "MN",
       "price": 10.99
-    },
-    {
-      "store_number": "004850",
-      "name": "Taco Bell",
-      "city": "Maple Grove",
-      "state": "MN",
-      "price": 10.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "016822",
+      "store_name": "Taco Bell",
+      "city": "Saint Cloud",
+      "state": "MN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 10.99,
+      "observed_at": "2026-12-24T22:14:29.412243+00:00"
+    },
     {
       "store_number": "031578",
       "store_name": "Taco Bell",
@@ -1221,7 +1232,7 @@
     }
   ],
   "activity_summary": {
-    "added": 74,
+    "added": 75,
     "removed": 23,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -1680,6 +1691,15 @@
       10.99,
       "Taco Bell",
       "Hutchinson",
+      "MN"
+    ],
+    [
+      "016822",
+      45.56805756390271,
+      -94.14128758860289,
+      10.99,
+      "Taco Bell",
+      "Saint Cloud",
       "MN"
     ],
     [

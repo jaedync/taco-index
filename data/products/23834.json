@@ -13,26 +13,22 @@
   "is_vegetarian": false,
   "is_meatless": false,
   "is_limited": false,
-  "peak_30d_pct": 41.1,
-  "recent_price_change_pct": -0.0414,
+  "peak_30d_pct": 40.9,
+  "recent_price_change_pct": null,
   "first_seen_at": "2026-09-28T21:33:17.701711+00:00",
   "availability_pct": 1.0,
   "price_stats": {
-    "avg": 2.01,
+    "avg": 2.0,
     "min": 2.0,
-    "max": 3.0,
+    "max": 2.0,
     "median": 2.0,
-    "std_dev": 0.11,
-    "store_count": 79
+    "std_dev": 0.0,
+    "store_count": 78
   },
   "histogram": [
     {
       "bucket": "$2.00",
       "count": 78
-    },
-    {
-      "bucket": "$3.00",
-      "count": 1
     }
   ],
   "state_prices": [
@@ -230,13 +226,6 @@
   ],
   "priciest_stores": [
     {
-      "store_number": "028626",
-      "name": "Taco Bell",
-      "city": "Durham",
-      "state": "NC",
-      "price": 3.0
-    },
-    {
       "store_number": "039533",
       "name": "Taco Bell",
       "city": "Staten Island",
@@ -298,9 +287,26 @@
       "city": "Oro Valley",
       "state": "AZ",
       "price": 2.0
+    },
+    {
+      "store_number": "031716",
+      "name": "Taco Bell",
+      "city": "Tucson",
+      "state": "AZ",
+      "price": 2.0
     }
   ],
   "price_changes": [
+    {
+      "store_number": "028626",
+      "store_name": "Taco Bell",
+      "city": "Durham",
+      "state": "NC",
+      "change_type": "item_removed",
+      "old_price": 3.0,
+      "new_price": null,
+      "observed_at": "2026-12-24T22:11:58.868654+00:00"
+    },
     {
       "store_number": "041480",
       "store_name": "Taco Bell",
@@ -172414,7 +172420,7 @@
   ],
   "activity_summary": {
     "added": 8596,
-    "removed": 8513,
+    "removed": 8514,
     "price_changed": 102,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -173124,15 +173130,6 @@
       "Taco Bell",
       "Staten Island",
       "NY"
-    ],
-    [
-      "028626",
-      35.90448065012129,
-      -78.94160410612062,
-      3.0,
-      "Taco Bell",
-      "Durham",
-      "NC"
     ]
   ],
   "retired_at": null,

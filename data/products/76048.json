@@ -18,12 +18,12 @@
   "first_seen_at": "2026-03-30T00:43:49.567170+00:00",
   "availability_pct": 0.3,
   "price_stats": {
-    "avg": 2.77,
+    "avg": 2.78,
     "min": 2.39,
     "max": 3.99,
     "median": 2.79,
-    "std_dev": 0.34,
-    "store_count": 26
+    "std_dev": 0.33,
+    "store_count": 27
   },
   "histogram": [
     {
@@ -44,7 +44,7 @@
     },
     {
       "bucket": "$2.89",
-      "count": 8
+      "count": 9
     },
     {
       "bucket": "$3.39",
@@ -58,8 +58,8 @@
   "state_prices": [
     {
       "state": "NC",
-      "avg_price": 2.83,
-      "store_count": 7
+      "avg_price": 2.84,
+      "store_count": 8
     }
   ],
   "nutrition": {
@@ -198,6 +198,13 @@
       "price": 2.89
     },
     {
+      "store_number": "029411",
+      "name": "Taco Bell",
+      "city": "Benson",
+      "state": "NC",
+      "price": 2.89
+    },
+    {
       "store_number": "041399",
       "name": "Taco Bell",
       "city": "Louisburg",
@@ -217,16 +224,19 @@
       "city": "South Hill",
       "state": "VA",
       "price": 2.89
-    },
-    {
-      "store_number": "029536",
-      "name": "Taco Bell / KFC",
-      "city": "Miami",
-      "state": "FL",
-      "price": 2.89
     }
   ],
   "price_changes": [
+    {
+      "store_number": "029411",
+      "store_name": "Taco Bell",
+      "city": "Benson",
+      "state": "NC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.89,
+      "observed_at": "2026-12-24T22:14:13.962594+00:00"
+    },
     {
       "store_number": "029323",
       "store_name": "Taco Bell / KFC",
@@ -1499,7 +1509,7 @@
     }
   ],
   "activity_summary": {
-    "added": 70,
+    "added": 71,
     "removed": 43,
     "price_changed": 14,
     "since": "2026-03-31T00:00:00+00:00"
@@ -1703,6 +1713,15 @@
       "NC"
     ],
     [
+      "029411",
+      35.51703677474721,
+      -78.56191411658494,
+      2.89,
+      "Taco Bell",
+      "Benson",
+      "NC"
+    ],
+    [
       "029412",
       35.919901991392784,
       -78.95752345027176,
@@ -1758,6 +1777,6 @@
     ]
   ],
   "retired_at": "2026-03-30T21:19:11.403388+00:00",
-  "last_seen_date": "2026-12-23",
+  "last_seen_date": "2026-12-24",
   "peak_availability_pct": 0.4
 }

@@ -14,19 +14,19 @@
   "peak_30d_pct": 0.1,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-10-15T20:35:01.500623+00:00",
-  "availability_pct": 0.0,
+  "availability_pct": 0.1,
   "price_stats": {
     "avg": 5.99,
     "min": 5.99,
     "max": 5.99,
     "median": 5.99,
     "std_dev": 0.0,
-    "store_count": 3
+    "store_count": 4
   },
   "histogram": [
     {
       "bucket": "$5.99",
-      "count": 3
+      "count": 4
     }
   ],
   "state_prices": [],
@@ -60,6 +60,13 @@
       "price": 5.99
     },
     {
+      "store_number": "029411",
+      "name": "Taco Bell",
+      "city": "Benson",
+      "state": "NC",
+      "price": 5.99
+    },
+    {
       "store_number": "029412",
       "name": "Taco Bell",
       "city": "Durham",
@@ -70,6 +77,7 @@
   "min_price_store_numbers": [
     "029401",
     "029404",
+    "029411",
     "029412"
   ],
   "priciest_stores": [
@@ -77,6 +85,13 @@
       "store_number": "029412",
       "name": "Taco Bell",
       "city": "Durham",
+      "state": "NC",
+      "price": 5.99
+    },
+    {
+      "store_number": "029411",
+      "name": "Taco Bell",
+      "city": "Benson",
       "state": "NC",
       "price": 5.99
     },
@@ -96,6 +111,16 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "029411",
+      "store_name": "Taco Bell",
+      "city": "Benson",
+      "state": "NC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 5.99,
+      "observed_at": "2026-12-24T22:14:13.962594+00:00"
+    },
     {
       "store_number": "029411",
       "store_name": "Taco Bell",
@@ -1448,7 +1473,7 @@
     }
   ],
   "activity_summary": {
-    "added": 69,
+    "added": 70,
     "removed": 66,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -1477,6 +1502,15 @@
       "NC"
     ],
     [
+      "029411",
+      35.51703677474721,
+      -78.56191411658494,
+      5.99,
+      "Taco Bell",
+      "Benson",
+      "NC"
+    ],
+    [
       "029412",
       35.919901991392784,
       -78.95752345027176,
@@ -1487,6 +1521,6 @@
     ]
   ],
   "retired_at": "2026-10-16T21:54:49.119716+00:00",
-  "last_seen_date": "2026-12-23",
+  "last_seen_date": "2026-12-24",
   "peak_availability_pct": 0.4
 }

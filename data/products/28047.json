@@ -16,17 +16,17 @@
   "first_seen_at": "2026-12-10T22:01:27.419989+00:00",
   "availability_pct": 0.4,
   "price_stats": {
-    "avg": 5.33,
+    "avg": 5.32,
     "min": 4.99,
     "max": 5.99,
     "median": 5.49,
     "std_dev": 0.3,
-    "store_count": 29
+    "store_count": 30
   },
   "histogram": [
     {
       "bucket": "$4.99",
-      "count": 11
+      "count": 12
     },
     {
       "bucket": "$5.49",
@@ -40,8 +40,8 @@
   "state_prices": [
     {
       "state": "NC",
-      "avg_price": 5.05,
-      "store_count": 9
+      "avg_price": 5.04,
+      "store_count": 10
     }
   ],
   "nutrition": {
@@ -116,17 +116,17 @@
       "price": 4.99
     },
     {
+      "store_number": "029411",
+      "name": "Taco Bell",
+      "city": "Benson",
+      "state": "NC",
+      "price": 4.99
+    },
+    {
       "store_number": "019680",
       "name": "Taco Bell / KFC",
       "city": "Stephens City",
       "state": "VA",
-      "price": 4.99
-    },
-    {
-      "store_number": "029412",
-      "name": "Taco Bell",
-      "city": "Durham",
-      "state": "NC",
       "price": 4.99
     }
   ],
@@ -139,6 +139,7 @@
     "041398",
     "041399",
     "029402",
+    "029411",
     "019680",
     "029412",
     "029483"
@@ -216,6 +217,16 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "029411",
+      "store_name": "Taco Bell",
+      "city": "Benson",
+      "state": "NC",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 4.99,
+      "observed_at": "2026-12-24T22:14:13.962594+00:00"
+    },
     {
       "store_number": "029323",
       "store_name": "Taco Bell / KFC",
@@ -1268,7 +1279,7 @@
     }
   ],
   "activity_summary": {
-    "added": 67,
+    "added": 68,
     "removed": 38,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -1348,6 +1359,15 @@
       4.99,
       "Taco Bell",
       "Creedmoor",
+      "NC"
+    ],
+    [
+      "029411",
+      35.51703677474721,
+      -78.56191411658494,
+      4.99,
+      "Taco Bell",
+      "Benson",
       "NC"
     ],
     [
@@ -1541,6 +1561,6 @@
     ]
   ],
   "retired_at": "2026-12-11T22:56:34.792792+00:00",
-  "last_seen_date": "2026-12-23",
+  "last_seen_date": "2026-12-24",
   "peak_availability_pct": 0.4
 }

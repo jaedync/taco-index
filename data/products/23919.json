@@ -11,7 +11,7 @@
   "is_vegetarian": false,
   "is_meatless": false,
   "is_limited": false,
-  "peak_30d_pct": 11.8,
+  "peak_30d_pct": 11.4,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-09-16T20:53:47.827567+00:00",
   "availability_pct": 1.1,
@@ -20,8 +20,8 @@
     "min": 2.69,
     "max": 3.49,
     "median": 2.99,
-    "std_dev": 0.22,
-    "store_count": 86
+    "std_dev": 0.21,
+    "store_count": 85
   },
   "histogram": [
     {
@@ -38,7 +38,7 @@
     },
     {
       "bucket": "$3.49",
-      "count": 4
+      "count": 3
     }
   ],
   "state_prices": [
@@ -196,13 +196,6 @@
   ],
   "priciest_stores": [
     {
-      "store_number": "028626",
-      "name": "Taco Bell",
-      "city": "Durham",
-      "state": "NC",
-      "price": 3.49
-    },
-    {
       "store_number": "021096",
       "name": "Taco Bell",
       "city": "Yorktown Heights",
@@ -264,9 +257,26 @@
       "city": "Orlando",
       "state": "FL",
       "price": 3.19
+    },
+    {
+      "store_number": "039599",
+      "name": "Taco Bell",
+      "city": "Orlando",
+      "state": "FL",
+      "price": 3.19
     }
   ],
   "price_changes": [
+    {
+      "store_number": "028626",
+      "store_name": "Taco Bell",
+      "city": "Durham",
+      "state": "NC",
+      "change_type": "item_removed",
+      "old_price": 3.49,
+      "new_price": null,
+      "observed_at": "2026-12-24T22:11:58.868654+00:00"
+    },
     {
       "store_number": "043117",
       "store_name": "Taco Bell",
@@ -250560,7 +250570,7 @@
   ],
   "activity_summary": {
     "added": 12462,
-    "removed": 12365,
+    "removed": 12366,
     "price_changed": 202,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -251333,15 +251343,6 @@
       "Taco Bell",
       "Yorktown Heights",
       "NY"
-    ],
-    [
-      "028626",
-      35.90448065012129,
-      -78.94160410612062,
-      3.49,
-      "Taco Bell",
-      "Durham",
-      "NC"
     ]
   ],
   "retired_at": null,

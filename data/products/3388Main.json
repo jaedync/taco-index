@@ -12,17 +12,17 @@
   "is_vegetarian": false,
   "is_meatless": false,
   "is_limited": false,
-  "peak_30d_pct": 82.4,
-  "recent_price_change_pct": 0.0321,
+  "peak_30d_pct": 82.3,
+  "recent_price_change_pct": null,
   "first_seen_at": "2026-10-15T20:33:00.966484+00:00",
   "availability_pct": 0.9,
   "price_stats": {
-    "avg": 4.47,
+    "avg": 4.46,
     "min": 4.19,
-    "max": 5.29,
+    "max": 4.79,
     "median": 4.59,
-    "std_dev": 0.2,
-    "store_count": 73
+    "std_dev": 0.17,
+    "store_count": 72
   },
   "histogram": [
     {
@@ -43,10 +43,6 @@
     },
     {
       "bucket": "$4.79",
-      "count": 1
-    },
-    {
-      "bucket": "$5.29",
       "count": 1
     }
   ],
@@ -182,13 +178,6 @@
   ],
   "priciest_stores": [
     {
-      "store_number": "028626",
-      "name": "Taco Bell",
-      "city": "Durham",
-      "state": "NC",
-      "price": 5.29
-    },
-    {
       "store_number": "026336",
       "name": "Taco Bell",
       "city": "Lost Hills",
@@ -250,9 +239,26 @@
       "city": "Tucson",
       "state": "AZ",
       "price": 4.59
+    },
+    {
+      "store_number": "037553",
+      "name": "Taco Bell",
+      "city": "Casa Grande",
+      "state": "AZ",
+      "price": 4.59
     }
   ],
   "price_changes": [
+    {
+      "store_number": "028626",
+      "store_name": "Taco Bell",
+      "city": "Durham",
+      "state": "NC",
+      "change_type": "item_removed",
+      "old_price": 5.29,
+      "new_price": null,
+      "observed_at": "2026-12-24T22:11:58.868654+00:00"
+    },
     {
       "store_number": "036263",
       "store_name": "Taco Bell",
@@ -251086,7 +251092,7 @@
   ],
   "activity_summary": {
     "added": 9510,
-    "removed": 9432,
+    "removed": 9433,
     "price_changed": 6141,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -251742,15 +251748,6 @@
       "Taco Bell",
       "Lost Hills",
       "CA"
-    ],
-    [
-      "028626",
-      35.90448065012129,
-      -78.94160410612062,
-      5.29,
-      "Taco Bell",
-      "Durham",
-      "NC"
     ]
   ],
   "retired_at": null,

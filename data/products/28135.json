@@ -12,16 +12,16 @@
   "is_meatless": false,
   "is_limited": false,
   "peak_30d_pct": 86.5,
-  "recent_price_change_pct": 0.0274,
+  "recent_price_change_pct": null,
   "first_seen_at": "2026-11-12T22:19:37.606268+00:00",
-  "availability_pct": 0.3,
+  "availability_pct": 0.2,
   "price_stats": {
-    "avg": 5.99,
+    "avg": 5.94,
     "min": 5.49,
-    "max": 6.99,
+    "max": 5.99,
     "median": 5.99,
-    "std_dev": 0.28,
-    "store_count": 20
+    "std_dev": 0.16,
+    "store_count": 19
   },
   "histogram": [
     {
@@ -31,10 +31,6 @@
     {
       "bucket": "$5.99",
       "count": 17
-    },
-    {
-      "bucket": "$6.99",
-      "count": 1
     }
   ],
   "state_prices": [
@@ -136,13 +132,6 @@
   ],
   "priciest_stores": [
     {
-      "store_number": "028626",
-      "name": "Taco Bell",
-      "city": "Durham",
-      "state": "NC",
-      "price": 6.99
-    },
-    {
       "store_number": "037571",
       "name": "Taco Bell",
       "city": "Casa Grande",
@@ -204,9 +193,26 @@
       "city": "Gilbert",
       "state": "AZ",
       "price": 5.99
+    },
+    {
+      "store_number": "037573",
+      "name": "Taco Bell",
+      "city": "Chandler",
+      "state": "AZ",
+      "price": 5.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "028626",
+      "store_name": "Taco Bell",
+      "city": "Durham",
+      "state": "NC",
+      "change_type": "item_removed",
+      "old_price": 6.99,
+      "new_price": null,
+      "observed_at": "2026-12-24T22:11:58.868654+00:00"
+    },
     {
       "store_number": "036263",
       "store_name": "Taco Bell",
@@ -169600,7 +169606,7 @@
   ],
   "activity_summary": {
     "added": 8468,
-    "removed": 8445,
+    "removed": 8446,
     "price_changed": 26,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -169779,15 +169785,6 @@
       "Taco Bell",
       "Casa Grande",
       "AZ"
-    ],
-    [
-      "028626",
-      35.90448065012129,
-      -78.94160410612062,
-      6.99,
-      "Taco Bell",
-      "Durham",
-      "NC"
     ]
   ],
   "retired_at": null,

@@ -12,17 +12,17 @@
   "is_vegetarian": false,
   "is_meatless": false,
   "is_limited": false,
-  "peak_30d_pct": 74.4,
-  "recent_price_change_pct": 0.0425,
+  "peak_30d_pct": 74.2,
+  "recent_price_change_pct": null,
   "first_seen_at": "2026-10-15T20:33:00.966484+00:00",
   "availability_pct": 0.9,
   "price_stats": {
-    "avg": 4.53,
+    "avg": 4.52,
     "min": 4.19,
-    "max": 5.29,
+    "max": 4.89,
     "median": 4.59,
-    "std_dev": 0.24,
-    "store_count": 74
+    "std_dev": 0.22,
+    "store_count": 73
   },
   "histogram": [
     {
@@ -44,10 +44,6 @@
     {
       "bucket": "$4.89",
       "count": 10
-    },
-    {
-      "bucket": "$5.29",
-      "count": 1
     }
   ],
   "state_prices": [
@@ -182,13 +178,6 @@
   ],
   "priciest_stores": [
     {
-      "store_number": "028626",
-      "name": "Taco Bell",
-      "city": "Durham",
-      "state": "NC",
-      "price": 5.29
-    },
-    {
       "store_number": "033366",
       "name": "Taco Bell",
       "city": "Forked River",
@@ -250,9 +239,26 @@
       "city": "Paterson",
       "state": "NJ",
       "price": 4.89
+    },
+    {
+      "store_number": "040567",
+      "name": "Taco Bell",
+      "city": "Staten Island",
+      "state": "NY",
+      "price": 4.89
     }
   ],
   "price_changes": [
+    {
+      "store_number": "028626",
+      "store_name": "Taco Bell",
+      "city": "Durham",
+      "state": "NC",
+      "change_type": "item_removed",
+      "old_price": 5.29,
+      "new_price": null,
+      "observed_at": "2026-12-24T22:11:58.868654+00:00"
+    },
     {
       "store_number": "036263",
       "store_name": "Taco Bell",
@@ -191116,7 +191122,7 @@
   ],
   "activity_summary": {
     "added": 9579,
-    "removed": 9500,
+    "removed": 9501,
     "price_changed": 7,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -191781,15 +191787,6 @@
       "Taco Bell",
       "Forked River",
       "NJ"
-    ],
-    [
-      "028626",
-      35.90448065012129,
-      -78.94160410612062,
-      5.29,
-      "Taco Bell",
-      "Durham",
-      "NC"
     ]
   ],
   "retired_at": null,
