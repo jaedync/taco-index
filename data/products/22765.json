@@ -22,12 +22,12 @@
     "max": 0.0,
     "median": 0.0,
     "std_dev": 0.0,
-    "store_count": 7736
+    "store_count": 7738
   },
   "histogram": [
     {
       "bucket": "$0.00",
-      "count": 7736
+      "count": 7738
     }
   ],
   "state_prices": [
@@ -54,7 +54,7 @@
     {
       "state": "VA",
       "avg_price": 0.0,
-      "store_count": 198
+      "store_count": 199
     },
     {
       "state": "UT",
@@ -99,7 +99,7 @@
     {
       "state": "OK",
       "avg_price": 0.0,
-      "store_count": 128
+      "store_count": 129
     },
     {
       "state": "OH",
@@ -179,7 +179,7 @@
     {
       "state": "MD",
       "avg_price": 0.0,
-      "store_count": 89
+      "store_count": 90
     },
     {
       "state": "MA",
@@ -259,7 +259,7 @@
     {
       "state": "CA",
       "avg_price": 0.0,
-      "store_count": 842
+      "store_count": 841
     },
     {
       "state": "AZ",
@@ -1025,6 +1025,7 @@
     "035323",
     "041979",
     "036238",
+    "039992",
     "036366",
     "035461",
     "036386",
@@ -3740,7 +3741,6 @@
     "041322",
     "003378",
     "037056",
-    "030789",
     "001089",
     "042922",
     "029404",
@@ -5225,6 +5225,7 @@
     "032207",
     "029719",
     "023184",
+    "030374",
     "030409",
     "021367",
     "018767",
@@ -8104,9 +8105,17 @@
     "043546",
     "043154",
     "042791",
-    "042668"
+    "042668",
+    "043119"
   ],
   "priciest_stores": [
+    {
+      "store_number": "043119",
+      "name": "Taco Bell",
+      "city": "Bixby",
+      "state": "OK",
+      "price": 0.0
+    },
     {
       "store_number": "042668",
       "name": "Taco Bell",
@@ -8169,16 +8178,49 @@
       "city": "Williamsburg",
       "state": "MI",
       "price": 0.0
-    },
-    {
-      "store_number": "043457",
-      "name": "Taco Bell",
-      "city": "Hart",
-      "state": "MI",
-      "price": 0.0
     }
   ],
   "price_changes": [
+    {
+      "store_number": "043119",
+      "store_name": "Taco Bell",
+      "city": "Bixby",
+      "state": "OK",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.0,
+      "observed_at": "2026-12-26T22:43:39.548232+00:00"
+    },
+    {
+      "store_number": "030374",
+      "store_name": "Taco Bell",
+      "city": "Manakin Sabot",
+      "state": "VA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.0,
+      "observed_at": "2026-12-26T22:42:38.147008+00:00"
+    },
+    {
+      "store_number": "030789",
+      "store_name": "Taco Bell",
+      "city": "San Jose",
+      "state": "CA",
+      "change_type": "item_removed",
+      "old_price": 0.0,
+      "new_price": null,
+      "observed_at": "2026-12-26T22:42:04.454172+00:00"
+    },
+    {
+      "store_number": "039992",
+      "store_name": "Taco Bell",
+      "city": "Dunkirk",
+      "state": "MD",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.0,
+      "observed_at": "2026-12-26T22:40:49.301792+00:00"
+    },
     {
       "store_number": "042668",
       "store_name": "Taco Bell",
@@ -24651,8 +24693,8 @@
     }
   ],
   "activity_summary": {
-    "added": 872,
-    "removed": 775,
+    "added": 875,
+    "removed": 776,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -30564,6 +30606,15 @@
       "Taco Bell",
       "Caldwell",
       "OH"
+    ],
+    [
+      "039992",
+      38.7171415,
+      -76.65687000000001,
+      0.0,
+      "Taco Bell",
+      "Dunkirk",
+      "MD"
     ],
     [
       "036366",
@@ -55001,15 +55052,6 @@
       "IA"
     ],
     [
-      "030789",
-      37.25353181538971,
-      -121.79807020727542,
-      0.0,
-      "Taco Bell",
-      "San Jose",
-      "CA"
-    ],
-    [
       "001089",
       32.83626582002558,
       -96.77328680457322,
@@ -68364,6 +68406,15 @@
       "Taco Bell",
       "Little Elm",
       "TX"
+    ],
+    [
+      "030374",
+      37.669918725603196,
+      -77.68028510565678,
+      0.0,
+      "Taco Bell",
+      "Manakin Sabot",
+      "VA"
     ],
     [
       "030409",
@@ -94284,6 +94335,15 @@
       "Taco Bell",
       "Pleasant Hill",
       "IA"
+    ],
+    [
+      "043119",
+      35.945448,
+      -95.898279,
+      0.0,
+      "Taco Bell",
+      "Bixby",
+      "OK"
     ]
   ],
   "retired_at": null,

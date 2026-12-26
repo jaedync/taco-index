@@ -17,12 +17,12 @@
   "first_seen_at": "2026-03-30T00:40:08.717341+00:00",
   "availability_pct": 5.7,
   "price_stats": {
-    "avg": 1.02,
+    "avg": 1.03,
     "min": 0.35,
     "max": 1.59,
     "median": 0.95,
     "std_dev": 0.22,
-    "store_count": 446
+    "store_count": 447
   },
   "histogram": [
     {
@@ -35,7 +35,7 @@
     },
     {
       "bucket": "$0.60",
-      "count": 4
+      "count": 3
     },
     {
       "bucket": "$0.70",
@@ -43,7 +43,7 @@
     },
     {
       "bucket": "$0.75",
-      "count": 6
+      "count": 5
     },
     {
       "bucket": "$0.79",
@@ -59,7 +59,7 @@
     },
     {
       "bucket": "$0.90",
-      "count": 154
+      "count": 155
     },
     {
       "bucket": "$0.95",
@@ -75,7 +75,7 @@
     },
     {
       "bucket": "$1.00",
-      "count": 85
+      "count": 86
     },
     {
       "bucket": "$1.10",
@@ -99,7 +99,7 @@
     },
     {
       "bucket": "$1.49",
-      "count": 64
+      "count": 65
     },
     {
       "bucket": "$1.59",
@@ -110,7 +110,7 @@
     {
       "state": "MI",
       "avg_price": 1.21,
-      "store_count": 115
+      "store_count": 116
     },
     {
       "state": "KY",
@@ -128,19 +128,19 @@
       "store_count": 12
     },
     {
+      "state": "IN",
+      "avg_price": 0.99,
+      "store_count": 46
+    },
+    {
       "state": "MO",
       "avg_price": 0.98,
       "store_count": 21
     },
     {
-      "state": "IN",
-      "avg_price": 0.98,
-      "store_count": 46
-    },
-    {
       "state": "OH",
       "avg_price": 0.97,
-      "store_count": 55
+      "store_count": 56
     },
     {
       "state": "CO",
@@ -179,8 +179,8 @@
     },
     {
       "state": "WI",
-      "avg_price": 0.85,
-      "store_count": 18
+      "avg_price": 0.86,
+      "store_count": 17
     },
     {
       "state": "SC",
@@ -239,13 +239,6 @@
       "price": 0.6
     },
     {
-      "store_number": "002076",
-      "name": "Taco Bell",
-      "city": "Griffith",
-      "state": "IN",
-      "price": 0.6
-    },
-    {
       "store_number": "028282",
       "name": "Taco Bell",
       "city": "Lindale",
@@ -270,6 +263,13 @@
       "store_number": "036432",
       "name": "Taco Bell",
       "city": "Waukesha",
+      "state": "WI",
+      "price": 0.75
+    },
+    {
+      "store_number": "038991",
+      "name": "Taco Bell",
+      "city": "West Milwaukee",
       "state": "WI",
       "price": 0.75
     }
@@ -350,6 +350,56 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "002962",
+      "store_name": "Taco Bell",
+      "city": "Mooresville",
+      "state": "IN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.0,
+      "observed_at": "2026-12-26T22:43:32.317544+00:00"
+    },
+    {
+      "store_number": "002076",
+      "store_name": "Taco Bell",
+      "city": "Griffith",
+      "state": "IN",
+      "change_type": "item_removed",
+      "old_price": 0.6,
+      "new_price": null,
+      "observed_at": "2026-12-26T22:43:24.492299+00:00"
+    },
+    {
+      "store_number": "033772",
+      "store_name": "Taco Bell",
+      "city": "Cincinnati",
+      "state": "OH",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.9,
+      "observed_at": "2026-12-26T22:41:44.863951+00:00"
+    },
+    {
+      "store_number": "031989",
+      "store_name": "Taco Bell",
+      "city": "Mukwonago",
+      "state": "WI",
+      "change_type": "item_removed",
+      "old_price": 0.75,
+      "new_price": null,
+      "observed_at": "2026-12-26T22:41:38.743722+00:00"
+    },
+    {
+      "store_number": "024150",
+      "store_name": "Taco Bell",
+      "city": "Troy",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.49,
+      "observed_at": "2026-12-26T22:41:28.079227+00:00"
+    },
     {
       "store_number": "002962",
       "store_name": "Taco Bell",
@@ -28672,8 +28722,8 @@
     }
   ],
   "activity_summary": {
-    "added": 1544,
-    "removed": 1287,
+    "added": 1547,
+    "removed": 1289,
     "price_changed": 1,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -28728,15 +28778,6 @@
       "MI"
     ],
     [
-      "002076",
-      41.55041772431128,
-      -87.42604627157561,
-      0.6,
-      "Taco Bell",
-      "Griffith",
-      "IN"
-    ],
-    [
       "028282",
       32.47074087402652,
       -95.38950781189637,
@@ -28779,15 +28820,6 @@
       0.75,
       "Taco Bell",
       "West Milwaukee",
-      "WI"
-    ],
-    [
-      "031989",
-      42.85274601272283,
-      -88.32411825656885,
-      0.75,
-      "Taco Bell",
-      "Mukwonago",
       "WI"
     ],
     [
@@ -29716,6 +29748,15 @@
       "Taco Bell",
       "Loogootee",
       "IN"
+    ],
+    [
+      "033772",
+      39.09510529629385,
+      -84.26601648330683,
+      0.9,
+      "Taco Bell",
+      "Cincinnati",
+      "OH"
     ],
     [
       "016942",
@@ -31149,6 +31190,15 @@
       "OH"
     ],
     [
+      "002962",
+      39.6072694673047,
+      -86.3743892553282,
+      1.0,
+      "Taco Bell",
+      "Mooresville",
+      "IN"
+    ],
+    [
       "009485",
       29.886782637649915,
       -95.64334856895925,
@@ -32490,6 +32540,15 @@
       "MI"
     ],
     [
+      "024150",
+      42.594206469177095,
+      -83.09059249092847,
+      1.49,
+      "Taco Bell",
+      "Troy",
+      "MI"
+    ],
+    [
       "002469",
       42.72207167534047,
       -84.42434675529506,
@@ -32698,6 +32757,6 @@
     ]
   ],
   "retired_at": "2026-04-16T21:12:51.589918+00:00",
-  "last_seen_date": "2026-12-25",
+  "last_seen_date": "2026-12-26",
   "peak_availability_pct": 13.6
 }
