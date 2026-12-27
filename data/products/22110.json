@@ -17,13 +17,17 @@
   "availability_pct": 99.8,
   "price_stats": {
     "avg": 2.05,
-    "min": 1.59,
+    "min": 0.99,
     "max": 5.79,
     "median": 1.99,
-    "std_dev": 0.2,
-    "store_count": 7784
+    "std_dev": 0.21,
+    "store_count": 7786
   },
   "histogram": [
+    {
+      "bucket": "$0.99",
+      "count": 1
+    },
     {
       "bucket": "$1.59",
       "count": 1
@@ -42,7 +46,7 @@
     },
     {
       "bucket": "$1.89",
-      "count": 913
+      "count": 912
     },
     {
       "bucket": "$1.99",
@@ -66,7 +70,7 @@
     },
     {
       "bucket": "$2.19",
-      "count": 1160
+      "count": 1161
     },
     {
       "bucket": "$2.20",
@@ -137,6 +141,10 @@
       "count": 9
     },
     {
+      "bucket": "$2.85",
+      "count": 1
+    },
+    {
       "bucket": "$2.89",
       "count": 7
     },
@@ -190,7 +198,7 @@
     {
       "state": "NY",
       "avg_price": 2.38,
-      "store_count": 256
+      "store_count": 257
     },
     {
       "state": "MA",
@@ -260,7 +268,7 @@
     {
       "state": "PA",
       "avg_price": 2.08,
-      "store_count": 207
+      "store_count": 208
     },
     {
       "state": "WA",
@@ -270,7 +278,7 @@
     {
       "state": "NV",
       "avg_price": 2.06,
-      "store_count": 88
+      "store_count": 89
     },
     {
       "state": "VA",
@@ -285,7 +293,7 @@
     {
       "state": "MI",
       "avg_price": 2.03,
-      "store_count": 352
+      "store_count": 353
     },
     {
       "state": "ID",
@@ -353,14 +361,14 @@
       "store_count": 130
     },
     {
-      "state": "IN",
-      "avg_price": 1.99,
-      "store_count": 262
-    },
-    {
       "state": "UT",
       "avg_price": 1.99,
       "store_count": 66
+    },
+    {
+      "state": "IN",
+      "avg_price": 1.98,
+      "store_count": 262
     },
     {
       "state": "NM",
@@ -380,7 +388,7 @@
     {
       "state": "TX",
       "avg_price": 1.96,
-      "store_count": 710
+      "store_count": 708
     },
     {
       "state": "KY",
@@ -449,6 +457,13 @@
   },
   "cheapest_stores": [
     {
+      "store_number": "043006",
+      "name": "Taco Bell",
+      "city": "Indianapolis",
+      "state": "IN",
+      "price": 0.99
+    },
+    {
       "store_number": "031484",
       "name": "Taco Bell",
       "city": "Window Rock",
@@ -510,17 +525,10 @@
       "city": "Superior",
       "state": "WI",
       "price": 1.69
-    },
-    {
-      "store_number": "032302",
-      "name": "Taco Bell",
-      "city": "Brookings",
-      "state": "SD",
-      "price": 1.69
     }
   ],
   "min_price_store_numbers": [
-    "031484"
+    "043006"
   ],
   "priciest_stores": [
     {
@@ -595,6 +603,96 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "041889",
+      "store_name": "Taco Bell",
+      "city": "Commerce Township",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.19,
+      "observed_at": "2026-12-27T22:47:59.394413+00:00"
+    },
+    {
+      "store_number": "043270",
+      "store_name": "Taco Bell",
+      "city": "Las Vegas",
+      "state": "NV",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.99,
+      "observed_at": "2026-12-27T22:47:59.300478+00:00"
+    },
+    {
+      "store_number": "042126",
+      "store_name": "Taco Bell",
+      "city": "Defuniak Springs",
+      "state": "FL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.99,
+      "observed_at": "2026-12-27T22:47:07.752234+00:00"
+    },
+    {
+      "store_number": "042841",
+      "store_name": "Taco Bell",
+      "city": "Cape Coral",
+      "state": "FL",
+      "change_type": "item_removed",
+      "old_price": 1.99,
+      "new_price": null,
+      "observed_at": "2026-12-27T22:47:03.459352+00:00"
+    },
+    {
+      "store_number": "032693",
+      "store_name": "Taco Bell",
+      "city": "Amarillo",
+      "state": "TX",
+      "change_type": "item_removed",
+      "old_price": 1.89,
+      "new_price": null,
+      "observed_at": "2026-12-27T22:46:19.989682+00:00"
+    },
+    {
+      "store_number": "027030",
+      "store_name": "Taco Bell",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.85,
+      "observed_at": "2026-12-27T22:46:15.388440+00:00"
+    },
+    {
+      "store_number": "030979",
+      "store_name": "Taco Bell",
+      "city": "Cranberry",
+      "state": "PA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.99,
+      "observed_at": "2026-12-27T22:45:51.028504+00:00"
+    },
+    {
+      "store_number": "035719",
+      "store_name": "Taco Bell",
+      "city": "Houston",
+      "state": "TX",
+      "change_type": "item_removed",
+      "old_price": 1.99,
+      "new_price": null,
+      "observed_at": "2026-12-27T22:45:29.900195+00:00"
+    },
+    {
+      "store_number": "043006",
+      "store_name": "Taco Bell",
+      "city": "Indianapolis",
+      "state": "IN",
+      "change_type": "price_change",
+      "old_price": 1.99,
+      "new_price": 0.99,
+      "observed_at": "2026-12-27T22:45:05.792584+00:00"
+    },
     {
       "store_number": "043119",
       "store_name": "Taco Bell",
@@ -39567,9 +39665,9 @@
     }
   ],
   "activity_summary": {
-    "added": 689,
-    "removed": 559,
-    "price_changed": 2649,
+    "added": 694,
+    "removed": 562,
+    "price_changed": 2650,
     "since": "2026-03-31T00:00:00+00:00"
   },
   "calories_from_menu": 180,
@@ -39577,6 +39675,15 @@
   "calories_max": 180,
   "combo_groups": [],
   "map_data": [
+    [
+      "043006",
+      39.79695284567275,
+      -86.01268830428725,
+      0.99,
+      "Taco Bell",
+      "Indianapolis",
+      "IN"
+    ],
     [
       "031484",
       35.66402882084004,
@@ -46884,15 +46991,6 @@
       "Taco Bell",
       "Milwaukee",
       "WI"
-    ],
-    [
-      "032693",
-      35.17874201974116,
-      -101.84826124728201,
-      1.89,
-      "Taco Bell",
-      "Amarillo",
-      "TX"
     ],
     [
       "041572",
@@ -54599,15 +54697,6 @@
       "IN"
     ],
     [
-      "043006",
-      39.79695284567275,
-      -86.01268830428725,
-      1.99,
-      "Taco Bell",
-      "Indianapolis",
-      "IN"
-    ],
-    [
       "043148",
       33.51436354486988,
       -81.71513920100077,
@@ -59798,15 +59887,6 @@
       1.99,
       "Taco Bell",
       "Pasadena",
-      "TX"
-    ],
-    [
-      "035719",
-      29.870273123255537,
-      -95.32849110198185,
-      1.99,
-      "Taco Bell",
-      "Houston",
       "TX"
     ],
     [
@@ -65694,6 +65774,15 @@
       "Taco Bell",
       "Batesville",
       "MS"
+    ],
+    [
+      "030979",
+      41.35070675163961,
+      -79.71409273889348,
+      1.99,
+      "Taco Bell",
+      "Cranberry",
+      "PA"
     ],
     [
       "015954",
@@ -81842,15 +81931,6 @@
       "NM"
     ],
     [
-      "042841",
-      26.621883702519558,
-      -81.94119036197668,
-      1.99,
-      "Taco Bell",
-      "Cape Coral",
-      "FL"
-    ],
-    [
       "034392",
       38.97159635996853,
       -94.77385729551315,
@@ -83109,6 +83189,15 @@
       "Taco Bell",
       "Aurora",
       "CO"
+    ],
+    [
+      "042126",
+      30.701080181738643,
+      -86.12210662608975,
+      1.99,
+      "Taco Bell",
+      "Defuniak Springs",
+      "FL"
     ],
     [
       "027506",
@@ -91146,6 +91235,15 @@
       "Taco Bell",
       "Bixby",
       "OK"
+    ],
+    [
+      "043270",
+      36.1440442,
+      -115.1858392,
+      1.99,
+      "Taco Bell",
+      "Las Vegas",
+      "NV"
     ],
     [
       "037042",
@@ -102812,6 +102910,15 @@
       "IA"
     ],
     [
+      "041889",
+      42.5575855,
+      -83.4409897,
+      2.19,
+      "Taco Bell",
+      "Commerce Township",
+      "MI"
+    ],
+    [
       "022913",
       34.07034639873041,
       -118.44414984633126,
@@ -108408,6 +108515,15 @@
       "Taco Bell",
       "Ridgecrest",
       "CA"
+    ],
+    [
+      "027030",
+      44.69667752083952,
+      -73.48421312819836,
+      2.85,
+      "Taco Bell",
+      "Plattsburgh",
+      "NY"
     ],
     [
       "041634",

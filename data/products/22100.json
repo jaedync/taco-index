@@ -21,12 +21,12 @@
     "max": 5.79,
     "median": 1.99,
     "std_dev": 0.2,
-    "store_count": 7793
+    "store_count": 7795
   },
   "histogram": [
     {
       "bucket": "$0.99",
-      "count": 1
+      "count": 2
     },
     {
       "bucket": "$1.59",
@@ -50,7 +50,7 @@
     },
     {
       "bucket": "$1.99",
-      "count": 4525
+      "count": 4524
     },
     {
       "bucket": "$2.00",
@@ -70,7 +70,7 @@
     },
     {
       "bucket": "$2.19",
-      "count": 1159
+      "count": 1160
     },
     {
       "bucket": "$2.20",
@@ -145,6 +145,10 @@
       "count": 14
     },
     {
+      "bucket": "$2.85",
+      "count": 1
+    },
+    {
       "bucket": "$2.89",
       "count": 21
     },
@@ -186,7 +190,7 @@
     {
       "state": "NY",
       "avg_price": 2.37,
-      "store_count": 257
+      "store_count": 258
     },
     {
       "state": "MA",
@@ -261,7 +265,7 @@
     {
       "state": "NV",
       "avg_price": 2.07,
-      "store_count": 88
+      "store_count": 89
     },
     {
       "state": "WA",
@@ -281,7 +285,7 @@
     {
       "state": "MI",
       "avg_price": 2.03,
-      "store_count": 352
+      "store_count": 353
     },
     {
       "state": "ID",
@@ -301,7 +305,7 @@
     {
       "state": "FL",
       "avg_price": 2.01,
-      "store_count": 455
+      "store_count": 454
     },
     {
       "state": "NE",
@@ -350,7 +354,7 @@
     },
     {
       "state": "IN",
-      "avg_price": 1.99,
+      "avg_price": 1.98,
       "store_count": 262
     },
     {
@@ -445,6 +449,13 @@
   },
   "cheapest_stores": [
     {
+      "store_number": "043006",
+      "name": "Taco Bell",
+      "city": "Indianapolis",
+      "state": "IN",
+      "price": 0.99
+    },
+    {
       "store_number": "003056",
       "name": "Taco Bell",
       "city": "Whittier",
@@ -506,16 +517,10 @@
       "city": "Sioux Falls",
       "state": "SD",
       "price": 1.69
-    },
-    {
-      "store_number": "042672",
-      "name": "Taco Bell",
-      "city": "Ramsey",
-      "state": "MN",
-      "price": 1.69
     }
   ],
   "min_price_store_numbers": [
+    "043006",
     "003056"
   ],
   "priciest_stores": [
@@ -591,6 +596,56 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "041889",
+      "store_name": "Taco Bell",
+      "city": "Commerce Township",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.19,
+      "observed_at": "2026-12-27T22:47:59.394413+00:00"
+    },
+    {
+      "store_number": "043270",
+      "store_name": "Taco Bell",
+      "city": "Las Vegas",
+      "state": "NV",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.99,
+      "observed_at": "2026-12-27T22:47:59.300478+00:00"
+    },
+    {
+      "store_number": "042841",
+      "store_name": "Taco Bell",
+      "city": "Cape Coral",
+      "state": "FL",
+      "change_type": "item_removed",
+      "old_price": 1.99,
+      "new_price": null,
+      "observed_at": "2026-12-27T22:47:03.459352+00:00"
+    },
+    {
+      "store_number": "027030",
+      "store_name": "Taco Bell",
+      "city": "Plattsburgh",
+      "state": "NY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.85,
+      "observed_at": "2026-12-27T22:46:15.388440+00:00"
+    },
+    {
+      "store_number": "043006",
+      "store_name": "Taco Bell",
+      "city": "Indianapolis",
+      "state": "IN",
+      "change_type": "price_change",
+      "old_price": 1.99,
+      "new_price": 0.99,
+      "observed_at": "2026-12-27T22:45:05.792584+00:00"
+    },
     {
       "store_number": "043119",
       "store_name": "Taco Bell",
@@ -33753,9 +33808,9 @@
     }
   ],
   "activity_summary": {
-    "added": 386,
-    "removed": 248,
-    "price_changed": 2682,
+    "added": 389,
+    "removed": 249,
+    "price_changed": 2683,
     "since": "2026-03-31T00:00:00+00:00"
   },
   "calories_from_menu": 170,
@@ -33763,6 +33818,15 @@
   "calories_max": 170,
   "combo_groups": [],
   "map_data": [
+    [
+      "043006",
+      39.79695284567275,
+      -86.01268830428725,
+      0.99,
+      "Taco Bell",
+      "Indianapolis",
+      "IN"
+    ],
     [
       "003056",
       33.98985419924158,
@@ -49049,15 +49113,6 @@
       "043007",
       39.85505652122834,
       -86.24080654485579,
-      1.99,
-      "Taco Bell",
-      "Indianapolis",
-      "IN"
-    ],
-    [
-      "043006",
-      39.79695284567275,
-      -86.01268830428725,
       1.99,
       "Taco Bell",
       "Indianapolis",
@@ -76172,15 +76227,6 @@
       "NM"
     ],
     [
-      "042841",
-      26.621883702519558,
-      -81.94119036197668,
-      1.99,
-      "Taco Bell",
-      "Cape Coral",
-      "FL"
-    ],
-    [
       "034392",
       38.97159635996853,
       -94.77385729551315,
@@ -85449,6 +85495,15 @@
       "Taco Bell",
       "Bixby",
       "OK"
+    ],
+    [
+      "043270",
+      36.1440442,
+      -115.1858392,
+      1.99,
+      "Taco Bell",
+      "Las Vegas",
+      "NV"
     ],
     [
       "037042",
@@ -97106,6 +97161,15 @@
       "IA"
     ],
     [
+      "041889",
+      42.5575855,
+      -83.4409897,
+      2.19,
+      "Taco Bell",
+      "Commerce Township",
+      "MI"
+    ],
+    [
       "022913",
       34.07034639873041,
       -118.44414984633126,
@@ -102710,6 +102774,15 @@
       2.84,
       "Taco Bell",
       "Bronx",
+      "NY"
+    ],
+    [
+      "027030",
+      44.69667752083952,
+      -73.48421312819836,
+      2.85,
+      "Taco Bell",
+      "Plattsburgh",
       "NY"
     ],
     [
