@@ -15,14 +15,14 @@
   "peak_30d_pct": 0.4,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-05-21T21:04:35.819716+00:00",
-  "availability_pct": 0.4,
+  "availability_pct": 0.3,
   "price_stats": {
     "avg": 5.9,
     "min": 5.49,
     "max": 6.99,
     "median": 5.99,
     "std_dev": 0.41,
-    "store_count": 28
+    "store_count": 27
   },
   "histogram": [
     {
@@ -31,7 +31,7 @@
     },
     {
       "bucket": "$5.99",
-      "count": 14
+      "count": 13
     },
     {
       "bucket": "$6.29",
@@ -198,13 +198,6 @@
       "price": 5.99
     },
     {
-      "store_number": "019680",
-      "name": "Taco Bell / KFC",
-      "city": "Stephens City",
-      "state": "VA",
-      "price": 5.99
-    },
-    {
       "store_number": "029411",
       "name": "Taco Bell",
       "city": "Benson",
@@ -217,9 +210,26 @@
       "city": "Creedmoor",
       "state": "NC",
       "price": 5.99
+    },
+    {
+      "store_number": "017415",
+      "name": "Taco Bell / KFC",
+      "city": "Moriarty",
+      "state": "NM",
+      "price": 5.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "019680",
+      "store_name": "Taco Bell / KFC",
+      "city": "Stephens City",
+      "state": "VA",
+      "change_type": "item_removed",
+      "old_price": 5.99,
+      "new_price": null,
+      "observed_at": "2026-12-28T21:55:10.981543+00:00"
+    },
     {
       "store_number": "029354",
       "store_name": "Taco Bell",
@@ -2023,7 +2033,7 @@
   ],
   "activity_summary": {
     "added": 104,
-    "removed": 76,
+    "removed": 77,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -2213,15 +2223,6 @@
       "NC"
     ],
     [
-      "019680",
-      39.08047189154303,
-      -78.21409679707143,
-      5.99,
-      "Taco Bell / KFC",
-      "Stephens City",
-      "VA"
-    ],
-    [
       "029412",
       35.919901991392784,
       -78.95752345027176,
@@ -2286,6 +2287,6 @@
     ]
   ],
   "retired_at": "2026-05-22T21:46:22.117822+00:00",
-  "last_seen_date": "2026-12-27",
+  "last_seen_date": "2026-12-28",
   "peak_availability_pct": 0.4
 }

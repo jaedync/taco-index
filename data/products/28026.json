@@ -22,12 +22,12 @@
     "max": 1.99,
     "median": 1.99,
     "std_dev": 0.0,
-    "store_count": 103
+    "store_count": 104
   },
   "histogram": [
     {
       "bucket": "$1.99",
-      "count": 103
+      "count": 104
     }
   ],
   "state_prices": [
@@ -226,9 +226,17 @@
     "030934",
     "032393",
     "036431",
-    "004642"
+    "004642",
+    "023076"
   ],
   "priciest_stores": [
+    {
+      "store_number": "023076",
+      "name": "Taco Bell",
+      "city": "Gillette",
+      "state": "WY",
+      "price": 1.99
+    },
     {
       "store_number": "004642",
       "name": "Taco Bell",
@@ -291,16 +299,19 @@
       "city": "Crosby",
       "state": "TX",
       "price": 1.99
-    },
-    {
-      "store_number": "029687",
-      "name": "Taco Bell",
-      "city": "Missouri City",
-      "state": "TX",
-      "price": 1.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "023076",
+      "store_name": "Taco Bell",
+      "city": "Gillette",
+      "state": "WY",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.99,
+      "observed_at": "2026-12-28T21:53:04.565823+00:00"
+    },
     {
       "store_number": "035719",
       "store_name": "Taco Bell",
@@ -2053,7 +2064,7 @@
     }
   ],
   "activity_summary": {
-    "added": 139,
+    "added": 140,
     "removed": 36,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -2989,6 +3000,15 @@
       "Taco Bell",
       "Davie",
       "FL"
+    ],
+    [
+      "023076",
+      44.27674039801169,
+      -105.49467977546311,
+      1.99,
+      "Taco Bell",
+      "Gillette",
+      "WY"
     ]
   ],
   "retired_at": null,

@@ -22,7 +22,7 @@
     "max": 1.59,
     "median": 0.95,
     "std_dev": 0.22,
-    "store_count": 444
+    "store_count": 443
   },
   "histogram": [
     {
@@ -59,15 +59,11 @@
     },
     {
       "bucket": "$0.90",
-      "count": 154
+      "count": 155
     },
     {
       "bucket": "$0.95",
       "count": 48
-    },
-    {
-      "bucket": "$0.98",
-      "count": 1
     },
     {
       "bucket": "$0.99",
@@ -99,7 +95,7 @@
     },
     {
       "bucket": "$1.49",
-      "count": 64
+      "count": 63
     },
     {
       "bucket": "$1.59",
@@ -110,7 +106,7 @@
     {
       "state": "MI",
       "avg_price": 1.21,
-      "store_count": 115
+      "store_count": 114
     },
     {
       "state": "KY",
@@ -130,7 +126,7 @@
     {
       "state": "IN",
       "avg_price": 0.99,
-      "store_count": 44
+      "store_count": 45
     },
     {
       "state": "MO",
@@ -350,6 +346,36 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "028909",
+      "store_name": "Taco Bell",
+      "city": "Indianapolis",
+      "state": "IN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.9,
+      "observed_at": "2026-12-28T21:53:31.249942+00:00"
+    },
+    {
+      "store_number": "031450",
+      "store_name": "Taco Bell",
+      "city": "Pleasant Hill",
+      "state": "CA",
+      "change_type": "item_removed",
+      "old_price": 0.98,
+      "new_price": null,
+      "observed_at": "2026-12-28T21:53:24.763066+00:00"
+    },
+    {
+      "store_number": "001795",
+      "store_name": "Taco Bell",
+      "city": "Westland",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 1.49,
+      "new_price": null,
+      "observed_at": "2026-12-28T21:52:26.493674+00:00"
+    },
     {
       "store_number": "028909",
       "store_name": "Taco Bell",
@@ -28772,8 +28798,8 @@
     }
   ],
   "activity_summary": {
-    "added": 1548,
-    "removed": 1293,
+    "added": 1549,
+    "removed": 1295,
     "price_changed": 1,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -29861,6 +29887,15 @@
       "Taco Bell",
       "Sturgis",
       "MI"
+    ],
+    [
+      "028909",
+      39.693524271197724,
+      -86.14933316411225,
+      0.9,
+      "Taco Bell",
+      "Indianapolis",
+      "IN"
     ],
     [
       "026065",
@@ -30995,15 +31030,6 @@
       "Taco Bell",
       "Virginia Beach",
       "VA"
-    ],
-    [
-      "031450",
-      37.981232772108676,
-      -122.06749427858549,
-      0.98,
-      "Taco Bell",
-      "Pleasant Hill",
-      "CA"
     ],
     [
       "036262",
@@ -32410,15 +32436,6 @@
       "MI"
     ],
     [
-      "001795",
-      42.30977693893683,
-      -83.34892281415368,
-      1.49,
-      "Taco Bell",
-      "Westland",
-      "MI"
-    ],
-    [
       "003527",
       42.4539779488215,
       -83.12952697277069,
@@ -32780,6 +32797,6 @@
     ]
   ],
   "retired_at": "2026-04-16T21:12:51.589918+00:00",
-  "last_seen_date": "2026-12-27",
+  "last_seen_date": "2026-12-28",
   "peak_availability_pct": 13.6
 }

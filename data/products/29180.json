@@ -24,19 +24,19 @@
     "max": 10.99,
     "median": 10.99,
     "std_dev": 0.0,
-    "store_count": 61
+    "store_count": 60
   },
   "histogram": [
     {
       "bucket": "$10.99",
-      "count": 61
+      "count": 60
     }
   ],
   "state_prices": [
     {
       "state": "FL",
       "avg_price": 10.99,
-      "store_count": 61
+      "store_count": 60
     }
   ],
   "nutrition": {
@@ -83,13 +83,6 @@
       "price": 10.99
     },
     {
-      "store_number": "027981",
-      "name": "Taco Bell",
-      "city": "Winter Park",
-      "state": "FL",
-      "price": 10.99
-    },
-    {
       "store_number": "028353",
       "name": "Taco Bell",
       "city": "Leesburg",
@@ -123,6 +116,13 @@
       "city": "Ocala",
       "state": "FL",
       "price": 10.99
+    },
+    {
+      "store_number": "022589",
+      "name": "Taco Bell",
+      "city": "Sanford",
+      "state": "FL",
+      "price": 10.99
     }
   ],
   "min_price_store_numbers": [
@@ -130,7 +130,6 @@
     "039587",
     "030349",
     "042941",
-    "027981",
     "028353",
     "022833",
     "023299",
@@ -163,10 +162,9 @@
     "027985",
     "030999",
     "042942",
+    "042928",
     "023291",
     "023300",
-    "034163",
-    "042971",
     "036021",
     "041964",
     "027983",
@@ -186,9 +184,17 @@
     "030277",
     "027989",
     "027977",
-    "034162"
+    "034162",
+    "040450"
   ],
   "priciest_stores": [
+    {
+      "store_number": "040450",
+      "name": "Taco Bell",
+      "city": "Deltona",
+      "state": "FL",
+      "price": 10.99
+    },
     {
       "store_number": "034162",
       "name": "Taco Bell",
@@ -251,16 +257,59 @@
       "city": "Oviedo",
       "state": "FL",
       "price": 10.99
-    },
-    {
-      "store_number": "023289",
-      "name": "Taco Bell",
-      "city": "West Melbourne",
-      "state": "FL",
-      "price": 10.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "042971",
+      "store_name": "Taco Bell",
+      "city": "Palm Coast",
+      "state": "FL",
+      "change_type": "item_removed",
+      "old_price": 10.99,
+      "new_price": null,
+      "observed_at": "2026-12-28T21:55:28.085091+00:00"
+    },
+    {
+      "store_number": "034163",
+      "store_name": "Taco Bell",
+      "city": "Saint Cloud",
+      "state": "FL",
+      "change_type": "item_removed",
+      "old_price": 10.99,
+      "new_price": null,
+      "observed_at": "2026-12-28T21:55:28.048251+00:00"
+    },
+    {
+      "store_number": "042928",
+      "store_name": "Taco Bell",
+      "city": "Palm Coast",
+      "state": "FL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 10.99,
+      "observed_at": "2026-12-28T21:55:17.479043+00:00"
+    },
+    {
+      "store_number": "027981",
+      "store_name": "Taco Bell",
+      "city": "Winter Park",
+      "state": "FL",
+      "change_type": "item_removed",
+      "old_price": 10.99,
+      "new_price": null,
+      "observed_at": "2026-12-28T21:53:05.999188+00:00"
+    },
+    {
+      "store_number": "040450",
+      "store_name": "Taco Bell",
+      "city": "Deltona",
+      "state": "FL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 10.99,
+      "observed_at": "2026-12-28T21:50:51.897717+00:00"
+    },
     {
       "store_number": "027979",
       "store_name": "Taco Bell",
@@ -5013,8 +5062,8 @@
     }
   ],
   "activity_summary": {
-    "added": 268,
-    "removed": 207,
+    "added": 270,
+    "removed": 210,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -5088,15 +5137,6 @@
       10.99,
       "Taco Bell",
       "Ocala",
-      "FL"
-    ],
-    [
-      "027981",
-      28.592285615286603,
-      -81.36473536491394,
-      10.99,
-      "Taco Bell",
-      "Winter Park",
       "FL"
     ],
     [
@@ -5388,6 +5428,15 @@
       "FL"
     ],
     [
+      "042928",
+      29.5540650252999,
+      -81.22845753097863,
+      10.99,
+      "Taco Bell",
+      "Palm Coast",
+      "FL"
+    ],
+    [
       "023291",
       28.186290819898744,
       -80.59330917430088,
@@ -5403,24 +5452,6 @@
       10.99,
       "Taco Bell",
       "Palm Bay",
-      "FL"
-    ],
-    [
-      "034163",
-      28.24668494787806,
-      -81.24437438517288,
-      10.99,
-      "Taco Bell",
-      "Saint Cloud",
-      "FL"
-    ],
-    [
-      "042971",
-      29.475060096911534,
-      -81.2211965854139,
-      10.99,
-      "Taco Bell",
-      "Palm Coast",
       "FL"
     ],
     [
@@ -5601,6 +5632,15 @@
       10.99,
       "Taco Bell",
       "Kissimmee",
+      "FL"
+    ],
+    [
+      "040450",
+      28.90509965811052,
+      -81.24532156786813,
+      10.99,
+      "Taco Bell",
+      "Deltona",
       "FL"
     ]
   ],
