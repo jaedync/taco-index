@@ -17,33 +17,33 @@
   "first_seen_at": "2026-09-17T21:51:06.559598+00:00",
   "availability_pct": 0.7,
   "price_stats": {
-    "avg": 3.53,
+    "avg": 3.52,
     "min": 3.49,
     "max": 3.99,
     "median": 3.49,
-    "std_dev": 0.13,
-    "store_count": 56
+    "std_dev": 0.12,
+    "store_count": 53
   },
   "histogram": [
     {
       "bucket": "$3.49",
-      "count": 52
+      "count": 50
     },
     {
       "bucket": "$3.99",
-      "count": 4
+      "count": 3
     }
   ],
   "state_prices": [
     {
       "state": "NV",
-      "avg_price": 3.82,
-      "store_count": 6
+      "avg_price": 3.79,
+      "store_count": 5
     },
     {
       "state": "MI",
       "avg_price": 3.49,
-      "store_count": 50
+      "store_count": 48
     }
   ],
   "nutrition": {
@@ -73,6 +73,13 @@
       "name": "Taco Bell",
       "city": "Las Vegas",
       "state": "NV",
+      "price": 3.49
+    },
+    {
+      "store_number": "041112",
+      "name": "Taco Bell",
+      "city": "Saginaw",
+      "state": "MI",
       "price": 3.49
     },
     {
@@ -123,18 +130,12 @@
       "city": "Frankenmuth",
       "state": "MI",
       "price": 3.49
-    },
-    {
-      "store_number": "036386",
-      "name": "Taco Bell",
-      "city": "Durand",
-      "state": "MI",
-      "price": 3.49
     }
   ],
   "min_price_store_numbers": [
     "031907",
     "031880",
+    "041112",
     "041637",
     "041686",
     "041173",
@@ -158,7 +159,6 @@
     "039688",
     "042630",
     "001288",
-    "024659",
     "020292",
     "033304",
     "003386",
@@ -172,9 +172,7 @@
     "031824",
     "015733",
     "002883",
-    "003620",
     "022688",
-    "021032",
     "033319",
     "042645",
     "029864",
@@ -198,13 +196,6 @@
       "store_number": "031919",
       "name": "Taco Bell",
       "city": "North Las Vegas",
-      "state": "NV",
-      "price": 3.99
-    },
-    {
-      "store_number": "031889",
-      "name": "Taco Bell",
-      "city": "Las Vegas",
       "state": "NV",
       "price": 3.99
     },
@@ -256,9 +247,66 @@
       "city": "Davison",
       "state": "MI",
       "price": 3.49
+    },
+    {
+      "store_number": "002780",
+      "name": "Taco Bell",
+      "city": "Burton",
+      "state": "MI",
+      "price": 3.49
     }
   ],
   "price_changes": [
+    {
+      "store_number": "021032",
+      "store_name": "Taco Bell",
+      "city": "Essexville",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 3.49,
+      "new_price": null,
+      "observed_at": "2026-12-30T22:23:19.653533+00:00"
+    },
+    {
+      "store_number": "003620",
+      "store_name": "Taco Bell",
+      "city": "Owosso",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 3.49,
+      "new_price": null,
+      "observed_at": "2026-12-30T22:22:56.866605+00:00"
+    },
+    {
+      "store_number": "031889",
+      "store_name": "Taco Bell",
+      "city": "Las Vegas",
+      "state": "NV",
+      "change_type": "item_removed",
+      "old_price": 3.99,
+      "new_price": null,
+      "observed_at": "2026-12-30T22:22:20.197277+00:00"
+    },
+    {
+      "store_number": "024659",
+      "store_name": "Taco Bell",
+      "city": "Standish",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 3.49,
+      "new_price": null,
+      "observed_at": "2026-12-30T22:22:08.922307+00:00"
+    },
+    {
+      "store_number": "041112",
+      "store_name": "Taco Bell",
+      "city": "Saginaw",
+      "state": "MI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.49,
+      "observed_at": "2026-12-30T22:20:24.518109+00:00"
+    },
     {
       "store_number": "004704",
       "store_name": "Taco Bell",
@@ -3841,8 +3889,8 @@
     }
   ],
   "activity_summary": {
-    "added": 207,
-    "removed": 151,
+    "added": 208,
+    "removed": 155,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -3868,6 +3916,15 @@
       "Taco Bell",
       "Las Vegas",
       "NV"
+    ],
+    [
+      "041112",
+      43.4506,
+      -83.9772,
+      3.49,
+      "Taco Bell",
+      "Saginaw",
+      "MI"
     ],
     [
       "041637",
@@ -4077,15 +4134,6 @@
       "MI"
     ],
     [
-      "024659",
-      43.97696638556908,
-      -83.96027517238967,
-      3.49,
-      "Taco Bell",
-      "Standish",
-      "MI"
-    ],
-    [
       "020292",
       42.978966183555215,
       -83.69260767105516,
@@ -4203,30 +4251,12 @@
       "MI"
     ],
     [
-      "003620",
-      42.997815292161384,
-      -84.16901139119805,
-      3.49,
-      "Taco Bell",
-      "Owosso",
-      "MI"
-    ],
-    [
       "022688",
       43.61408570630718,
       -84.21416777378909,
       3.49,
       "Taco Bell",
       "Midland",
-      "MI"
-    ],
-    [
-      "021032",
-      43.593737876766774,
-      -83.83880227804184,
-      3.49,
-      "Taco Bell",
-      "Essexville",
       "MI"
     ],
     [
@@ -4325,15 +4355,6 @@
       -115.30858985209709,
       3.99,
       "Taco Bell - Live M\u00e1s Caf\u00e9",
-      "Las Vegas",
-      "NV"
-    ],
-    [
-      "031889",
-      36.170379698646684,
-      -115.06270853569731,
-      3.99,
-      "Taco Bell",
       "Las Vegas",
       "NV"
     ],

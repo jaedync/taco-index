@@ -22,12 +22,12 @@
     "max": 10.99,
     "median": 10.99,
     "std_dev": 0.0,
-    "store_count": 53
+    "store_count": 52
   },
   "histogram": [
     {
       "bucket": "$10.99",
-      "count": 53
+      "count": 52
     }
   ],
   "state_prices": [
@@ -53,6 +53,13 @@
   },
   "cheapest_stores": [
     {
+      "store_number": "041269",
+      "name": "Taco Bell",
+      "city": "Roseville",
+      "state": "MN",
+      "price": 10.99
+    },
+    {
       "store_number": "040891",
       "name": "Taco Bell",
       "city": "Lakeville",
@@ -70,13 +77,6 @@
       "store_number": "041832",
       "name": "Taco Bell",
       "city": "Saint Croix Falls",
-      "state": "WI",
-      "price": 10.99
-    },
-    {
-      "store_number": "037062",
-      "name": "Taco Bell",
-      "city": "Rice Lake",
       "state": "WI",
       "price": 10.99
     },
@@ -124,10 +124,10 @@
     }
   ],
   "min_price_store_numbers": [
+    "041269",
     "040891",
     "041989",
     "041832",
-    "037062",
     "036439",
     "042672",
     "035897",
@@ -148,7 +148,6 @@
     "016189",
     "005470",
     "003370",
-    "005580",
     "004672",
     "004907",
     "003308",
@@ -251,6 +250,36 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "005580",
+      "store_name": "Taco Bell",
+      "city": "Northfield",
+      "state": "MN",
+      "change_type": "item_removed",
+      "old_price": 10.99,
+      "new_price": null,
+      "observed_at": "2026-12-30T22:22:18.486896+00:00"
+    },
+    {
+      "store_number": "037062",
+      "store_name": "Taco Bell",
+      "city": "Rice Lake",
+      "state": "WI",
+      "change_type": "item_removed",
+      "old_price": 10.99,
+      "new_price": null,
+      "observed_at": "2026-12-30T22:21:10.313341+00:00"
+    },
+    {
+      "store_number": "041269",
+      "store_name": "Taco Bell",
+      "city": "Roseville",
+      "state": "MN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 10.99,
+      "observed_at": "2026-12-30T22:20:23.645776+00:00"
+    },
     {
       "store_number": "002395",
       "store_name": "Taco Bell",
@@ -1243,8 +1272,8 @@
     }
   ],
   "activity_summary": {
-    "added": 76,
-    "removed": 23,
+    "added": 77,
+    "removed": 25,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -1291,6 +1320,15 @@
   ],
   "map_data": [
     [
+      "041269",
+      45.021568,
+      -93.173593,
+      10.99,
+      "Taco Bell",
+      "Roseville",
+      "MN"
+    ],
+    [
       "040891",
       44.6494,
       -93.2988,
@@ -1315,15 +1353,6 @@
       10.99,
       "Taco Bell",
       "Saint Croix Falls",
-      "WI"
-    ],
-    [
-      "037062",
-      45.47765908183094,
-      -91.73469021466224,
-      10.99,
-      "Taco Bell",
-      "Rice Lake",
       "WI"
     ],
     [
@@ -1504,15 +1533,6 @@
       10.99,
       "Taco Bell",
       "Minneapolis",
-      "MN"
-    ],
-    [
-      "005580",
-      44.4555733058754,
-      -93.16455735707052,
-      10.99,
-      "Taco Bell",
-      "Northfield",
       "MN"
     ],
     [

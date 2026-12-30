@@ -18,9 +18,9 @@
     "avg": 1.21,
     "min": 0.69,
     "max": 7.99,
-    "median": 1.07,
+    "median": 1.09,
     "std_dev": 0.46,
-    "store_count": 626
+    "store_count": 629
   },
   "histogram": [
     {
@@ -41,7 +41,7 @@
     },
     {
       "bucket": "$1.00",
-      "count": 2
+      "count": 3
     },
     {
       "bucket": "$1.05",
@@ -65,7 +65,7 @@
     },
     {
       "bucket": "$1.39",
-      "count": 2
+      "count": 3
     },
     {
       "bucket": "$1.42",
@@ -109,7 +109,7 @@
     },
     {
       "bucket": "$2.29",
-      "count": 1
+      "count": 2
     },
     {
       "bucket": "$2.59",
@@ -139,7 +139,12 @@
     {
       "state": "WA",
       "avg_price": 1.41,
-      "store_count": 101
+      "store_count": 102
+    },
+    {
+      "state": "VA",
+      "avg_price": 1.41,
+      "store_count": 6
     },
     {
       "state": "MI",
@@ -162,11 +167,6 @@
       "store_count": 7
     },
     {
-      "state": "VA",
-      "avg_price": 1.23,
-      "store_count": 5
-    },
-    {
       "state": "NY",
       "avg_price": 1.21,
       "store_count": 18
@@ -184,7 +184,12 @@
     {
       "state": "IL",
       "avg_price": 1.11,
-      "store_count": 27
+      "store_count": 28
+    },
+    {
+      "state": "ND",
+      "avg_price": 0.99,
+      "store_count": 7
     },
     {
       "state": "KS",
@@ -192,24 +197,19 @@
       "store_count": 26
     },
     {
-      "state": "ND",
-      "avg_price": 0.99,
-      "store_count": 6
-    },
-    {
       "state": "WI",
       "avg_price": 0.93,
-      "store_count": 36
+      "store_count": 35
     },
     {
       "state": "SD",
-      "avg_price": 0.8,
-      "store_count": 14
+      "avg_price": 0.81,
+      "store_count": 13
     },
     {
       "state": "MN",
       "avg_price": 0.8,
-      "store_count": 81
+      "store_count": 82
     },
     {
       "state": "WY",
@@ -322,6 +322,13 @@
       "price": 2.59
     },
     {
+      "store_number": "039982",
+      "name": "Taco Bell / Pizza Hut",
+      "city": "Sterling",
+      "state": "VA",
+      "price": 2.29
+    },
+    {
       "store_number": "018454",
       "name": "Taco Bell",
       "city": "Sherman Oaks",
@@ -369,16 +376,79 @@
       "city": "Merced",
       "state": "CA",
       "price": 2.09
-    },
-    {
-      "store_number": "040476",
-      "name": "Taco Bell",
-      "city": "Glendale",
-      "state": "AZ",
-      "price": 2.09
     }
   ],
   "price_changes": [
+    {
+      "store_number": "037476",
+      "store_name": "Taco Bell",
+      "city": "Tomah",
+      "state": "WI",
+      "change_type": "item_removed",
+      "old_price": 0.99,
+      "new_price": null,
+      "observed_at": "2026-12-30T22:22:55.337739+00:00"
+    },
+    {
+      "store_number": "037587",
+      "store_name": "Taco Bell",
+      "city": "Fargo",
+      "state": "ND",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.99,
+      "observed_at": "2026-12-30T22:22:53.785731+00:00"
+    },
+    {
+      "store_number": "036198",
+      "store_name": "Taco Bell / Pizza Hut",
+      "city": "Bourbonnais",
+      "state": "IL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.0,
+      "observed_at": "2026-12-30T22:22:02.956709+00:00"
+    },
+    {
+      "store_number": "020000",
+      "store_name": "Taco Bell",
+      "city": "Woodbury",
+      "state": "MN",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.79,
+      "observed_at": "2026-12-30T22:21:44.256566+00:00"
+    },
+    {
+      "store_number": "032302",
+      "store_name": "Taco Bell",
+      "city": "Brookings",
+      "state": "SD",
+      "change_type": "item_removed",
+      "old_price": 0.79,
+      "new_price": null,
+      "observed_at": "2026-12-30T22:21:39.997864+00:00"
+    },
+    {
+      "store_number": "042281",
+      "store_name": "Taco Bell",
+      "city": "Sequim",
+      "state": "WA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.39,
+      "observed_at": "2026-12-29T22:44:22.464901+00:00"
+    },
+    {
+      "store_number": "039982",
+      "store_name": "Taco Bell / Pizza Hut",
+      "city": "Sterling",
+      "state": "VA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.29,
+      "observed_at": "2026-12-29T22:42:44.082163+00:00"
+    },
     {
       "store_number": "023490",
       "store_name": "Taco Bell",
@@ -7511,8 +7581,8 @@
     }
   ],
   "activity_summary": {
-    "added": 349,
-    "removed": 351,
+    "added": 354,
+    "removed": 353,
     "price_changed": 13,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -7729,15 +7799,6 @@
       "OR"
     ],
     [
-      "032302",
-      44.3165094626829,
-      -96.76214107575599,
-      0.79,
-      "Taco Bell",
-      "Brookings",
-      "SD"
-    ],
-    [
       "003333",
       44.83625565575253,
       -93.28936994075775,
@@ -7807,6 +7868,15 @@
       0.79,
       "Taco Bell",
       "Brooklyn Park",
+      "MN"
+    ],
+    [
+      "020000",
+      44.93724288682697,
+      -92.93562819361878,
+      0.79,
+      "Taco Bell",
+      "Woodbury",
       "MN"
     ],
     [
@@ -9511,6 +9581,15 @@
       "CA"
     ],
     [
+      "037587",
+      46.84582059415593,
+      -96.79920741612162,
+      0.99,
+      "Taco Bell",
+      "Fargo",
+      "ND"
+    ],
+    [
       "019919",
       38.3714997294763,
       -97.62719986638527,
@@ -9518,15 +9597,6 @@
       "Taco Bell",
       "McPherson",
       "KS"
-    ],
-    [
-      "037476",
-      44.01736238142925,
-      -90.5027894632616,
-      0.99,
-      "Taco Bell",
-      "Tomah",
-      "WI"
     ],
     [
       "031328",
@@ -10121,6 +10191,15 @@
       "Taco Bell",
       "Papillion",
       "NE"
+    ],
+    [
+      "036198",
+      41.15874989811457,
+      -87.88639877738206,
+      1.0,
+      "Taco Bell / Pizza Hut",
+      "Bourbonnais",
+      "IL"
     ],
     [
       "036203",
@@ -11606,6 +11685,15 @@
       "Taco Bell",
       "Weed",
       "CA"
+    ],
+    [
+      "042281",
+      48.077085551853656,
+      -123.08886878197882,
+      1.39,
+      "Taco Bell",
+      "Sequim",
+      "WA"
     ],
     [
       "030914",
@@ -13136,6 +13224,15 @@
       "Taco Bell",
       "Sherman Oaks",
       "CA"
+    ],
+    [
+      "039982",
+      38.99937550605122,
+      -77.40590885281563,
+      2.29,
+      "Taco Bell / Pizza Hut",
+      "Sterling",
+      "VA"
     ],
     [
       "032759",

@@ -22,12 +22,12 @@
     "max": 1.99,
     "median": 1.99,
     "std_dev": 0.0,
-    "store_count": 104
+    "store_count": 105
   },
   "histogram": [
     {
       "bucket": "$1.99",
-      "count": 104
+      "count": 105
     }
   ],
   "state_prices": [
@@ -227,9 +227,17 @@
     "032393",
     "036431",
     "004642",
-    "023076"
+    "023076",
+    "038828"
   ],
   "priciest_stores": [
+    {
+      "store_number": "038828",
+      "name": "Taco Bell",
+      "city": "Madras",
+      "state": "OR",
+      "price": 1.99
+    },
     {
       "store_number": "023076",
       "name": "Taco Bell",
@@ -292,16 +300,19 @@
       "city": "Houston",
       "state": "TX",
       "price": 1.99
-    },
-    {
-      "store_number": "036522",
-      "name": "Taco Bell",
-      "city": "Crosby",
-      "state": "TX",
-      "price": 1.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "038828",
+      "store_name": "Taco Bell",
+      "city": "Madras",
+      "state": "OR",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.99,
+      "observed_at": "2026-12-30T22:22:15.085900+00:00"
+    },
     {
       "store_number": "023076",
       "store_name": "Taco Bell",
@@ -2064,7 +2075,7 @@
     }
   ],
   "activity_summary": {
-    "added": 140,
+    "added": 141,
     "removed": 36,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -3009,6 +3020,15 @@
       "Taco Bell",
       "Gillette",
       "WY"
+    ],
+    [
+      "038828",
+      44.63555134070558,
+      -121.13039374351501,
+      1.99,
+      "Taco Bell",
+      "Madras",
+      "OR"
     ]
   ],
   "retired_at": null,

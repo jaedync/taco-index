@@ -20,7 +20,7 @@
     "max": 2.49,
     "median": 2.49,
     "std_dev": 0.29,
-    "store_count": 86
+    "store_count": 87
   },
   "histogram": [
     {
@@ -33,7 +33,7 @@
     },
     {
       "bucket": "$2.49",
-      "count": 63
+      "count": 64
     }
   ],
   "state_prices": [
@@ -128,6 +128,13 @@
   ],
   "priciest_stores": [
     {
+      "store_number": "042809",
+      "name": "Taco Bell",
+      "city": "Waynesboro",
+      "state": "PA",
+      "price": 2.49
+    },
+    {
       "store_number": "042202",
       "name": "Taco Bell",
       "city": "Winchester",
@@ -189,16 +196,19 @@
       "city": "Midlothian",
       "state": "VA",
       "price": 2.49
-    },
-    {
-      "store_number": "019680",
-      "name": "Taco Bell / KFC",
-      "city": "Stephens City",
-      "state": "VA",
-      "price": 2.49
     }
   ],
   "price_changes": [
+    {
+      "store_number": "042809",
+      "store_name": "Taco Bell",
+      "city": "Waynesboro",
+      "state": "PA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 2.49,
+      "observed_at": "2026-12-30T22:24:20.716760+00:00"
+    },
     {
       "store_number": "026049",
       "store_name": "Taco Bell",
@@ -1111,7 +1121,7 @@
     }
   ],
   "activity_summary": {
-    "added": 15,
+    "added": 16,
     "removed": 13,
     "price_changed": 63,
     "since": "2026-03-31T00:00:00+00:00"
@@ -1894,6 +1904,15 @@
       "Taco Bell",
       "Winchester",
       "VA"
+    ],
+    [
+      "042809",
+      39.7391080577,
+      -77.5351075064,
+      2.49,
+      "Taco Bell",
+      "Waynesboro",
+      "PA"
     ]
   ],
   "retired_at": null,
