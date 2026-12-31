@@ -11,21 +11,21 @@
   "is_meatless": false,
   "is_limited": false,
   "peak_30d_pct": 0.1,
-  "recent_price_change_pct": null,
+  "recent_price_change_pct": 0.0265,
   "first_seen_at": "2026-03-30T00:40:07.895910+00:00",
   "availability_pct": 0.1,
   "price_stats": {
-    "avg": 2.45,
+    "avg": 2.52,
     "min": 2.19,
     "max": 2.79,
-    "median": 2.29,
-    "std_dev": 0.31,
-    "store_count": 5
+    "median": 2.54,
+    "std_dev": 0.32,
+    "store_count": 4
   },
   "histogram": [
     {
       "bucket": "$2.19",
-      "count": 2
+      "count": 1
     },
     {
       "bucket": "$2.29",
@@ -44,13 +44,6 @@
       "name": "Taco Bell",
       "city": "Denver",
       "state": "CO",
-      "price": 2.19
-    },
-    {
-      "store_number": "037107",
-      "name": "Taco Bell",
-      "city": "Chicago",
-      "state": "IL",
       "price": 2.19
     },
     {
@@ -76,8 +69,7 @@
     }
   ],
   "min_price_store_numbers": [
-    "039656",
-    "037107"
+    "039656"
   ],
   "priciest_stores": [
     {
@@ -102,13 +94,6 @@
       "price": 2.29
     },
     {
-      "store_number": "037107",
-      "name": "Taco Bell",
-      "city": "Chicago",
-      "state": "IL",
-      "price": 2.19
-    },
-    {
       "store_number": "039656",
       "name": "Taco Bell",
       "city": "Denver",
@@ -117,6 +102,16 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "037107",
+      "store_name": "Taco Bell",
+      "city": "Chicago",
+      "state": "IL",
+      "change_type": "item_removed",
+      "old_price": 2.19,
+      "new_price": null,
+      "observed_at": "2026-12-31T22:11:16.458702+00:00"
+    },
     {
       "store_number": "035462",
       "store_name": "Taco Bell Cantina",
@@ -620,7 +615,7 @@
   ],
   "activity_summary": {
     "added": 23,
-    "removed": 27,
+    "removed": 28,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -637,15 +632,6 @@
       "Taco Bell",
       "Denver",
       "CO"
-    ],
-    [
-      "037107",
-      41.885381169916705,
-      -87.62653447509841,
-      2.19,
-      "Taco Bell",
-      "Chicago",
-      "IL"
     ],
     [
       "040658",

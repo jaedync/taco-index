@@ -18,12 +18,12 @@
   "first_seen_at": "2026-03-30T00:43:49.567170+00:00",
   "availability_pct": 0.3,
   "price_stats": {
-    "avg": 3.66,
+    "avg": 3.65,
     "min": 3.19,
     "max": 4.99,
     "median": 3.59,
-    "std_dev": 0.39,
-    "store_count": 24
+    "std_dev": 0.38,
+    "store_count": 25
   },
   "histogram": [
     {
@@ -33,6 +33,10 @@
     {
       "bucket": "$3.29",
       "count": 5
+    },
+    {
+      "bucket": "$3.39",
+      "count": 1
     },
     {
       "bucket": "$3.49",
@@ -127,6 +131,13 @@
       "price": 3.29
     },
     {
+      "store_number": "019680",
+      "name": "Taco Bell / KFC",
+      "city": "Stephens City",
+      "state": "VA",
+      "price": 3.39
+    },
+    {
       "store_number": "039755",
       "name": "Taco Bell / KFC",
       "city": "Nags Head",
@@ -139,13 +150,6 @@
       "city": "Osceola",
       "state": "IA",
       "price": 3.49
-    },
-    {
-      "store_number": "024051",
-      "name": "Taco Bell",
-      "city": "Albuquerque",
-      "state": "NM",
-      "price": 3.59
     }
   ],
   "min_price_store_numbers": [
@@ -225,6 +229,16 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "019680",
+      "store_name": "Taco Bell / KFC",
+      "city": "Stephens City",
+      "state": "VA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 3.39,
+      "observed_at": "2026-12-31T22:11:01.829161+00:00"
+    },
     {
       "store_number": "019680",
       "store_name": "Taco Bell / KFC",
@@ -1347,7 +1361,7 @@
     }
   ],
   "activity_summary": {
-    "added": 64,
+    "added": 65,
     "removed": 39,
     "price_changed": 9,
     "since": "2026-03-31T00:00:00+00:00"
@@ -1432,6 +1446,15 @@
       "Taco Bell / KFC",
       "Ithaca",
       "MI"
+    ],
+    [
+      "019680",
+      39.08047189154303,
+      -78.21409679707143,
+      3.39,
+      "Taco Bell / KFC",
+      "Stephens City",
+      "VA"
     ],
     [
       "039755",
@@ -1588,6 +1611,6 @@
     ]
   ],
   "retired_at": "2026-03-30T21:19:11.403388+00:00",
-  "last_seen_date": "2026-12-30",
+  "last_seen_date": "2026-12-31",
   "peak_availability_pct": 0.3
 }

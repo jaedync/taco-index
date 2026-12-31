@@ -20,12 +20,12 @@
     "max": 0.0,
     "median": 0.0,
     "std_dev": 0.0,
-    "store_count": 3528
+    "store_count": 3526
   },
   "histogram": [
     {
       "bucket": "$0.00",
-      "count": 3528
+      "count": 3526
     }
   ],
   "state_prices": [
@@ -47,7 +47,7 @@
     {
       "state": "VA",
       "avg_price": 0.0,
-      "store_count": 48
+      "store_count": 47
     },
     {
       "state": "UT",
@@ -102,12 +102,12 @@
     {
       "state": "NV",
       "avg_price": 0.0,
-      "store_count": 75
+      "store_count": 74
     },
     {
       "state": "NM",
       "avg_price": 0.0,
-      "store_count": 28
+      "store_count": 29
     },
     {
       "state": "NE",
@@ -147,7 +147,7 @@
     {
       "state": "MI",
       "avg_price": 0.0,
-      "store_count": 198
+      "store_count": 197
     },
     {
       "state": "MD",
@@ -177,7 +177,7 @@
     {
       "state": "IL",
       "avg_price": 0.0,
-      "store_count": 119
+      "store_count": 118
     },
     {
       "state": "ID",
@@ -202,7 +202,7 @@
     {
       "state": "FL",
       "avg_price": 0.0,
-      "store_count": 253
+      "store_count": 254
     },
     {
       "state": "DC",
@@ -2331,6 +2331,7 @@
     "030753",
     "019307",
     "031320",
+    "017092",
     "029468",
     "036378",
     "036120",
@@ -2875,7 +2876,6 @@
     "043076",
     "031449",
     "032892",
-    "031906",
     "019615",
     "034417",
     "003499",
@@ -3785,7 +3785,6 @@
     "043122",
     "040016",
     "042886",
-    "024656",
     "042423",
     "042740",
     "037586",
@@ -3846,12 +3845,18 @@
     "043423",
     "040426",
     "043261",
-    "043252",
     "043232",
-    "043161",
-    "043518"
+    "043518",
+    "040357"
   ],
   "priciest_stores": [
+    {
+      "store_number": "040357",
+      "name": "Taco Bell",
+      "city": "Albuquerque",
+      "state": "NM",
+      "price": 0.0
+    },
     {
       "store_number": "043518",
       "name": "Taco Bell",
@@ -3860,24 +3865,10 @@
       "price": 0.0
     },
     {
-      "store_number": "043161",
-      "name": "Taco Bell",
-      "city": "Chicago",
-      "state": "IL",
-      "price": 0.0
-    },
-    {
       "store_number": "043232",
       "name": "Taco Bell",
       "city": "Trenton",
       "state": "OH",
-      "price": 0.0
-    },
-    {
-      "store_number": "043252",
-      "name": "Taco Bell",
-      "city": "Virginia Beach",
-      "state": "VA",
       "price": 0.0
     },
     {
@@ -3921,9 +3912,76 @@
       "city": "Hart",
       "state": "MI",
       "price": 0.0
+    },
+    {
+      "store_number": "043645",
+      "name": "Taco Bell",
+      "city": "Pinconning",
+      "state": "MI",
+      "price": 0.0
     }
   ],
   "price_changes": [
+    {
+      "store_number": "043252",
+      "store_name": "Taco Bell",
+      "city": "Virginia Beach",
+      "state": "VA",
+      "change_type": "item_removed",
+      "old_price": 0.0,
+      "new_price": null,
+      "observed_at": "2026-12-31T22:11:21.660651+00:00"
+    },
+    {
+      "store_number": "043161",
+      "store_name": "Taco Bell",
+      "city": "Chicago",
+      "state": "IL",
+      "change_type": "item_removed",
+      "old_price": 0.0,
+      "new_price": null,
+      "observed_at": "2026-12-31T22:11:21.652257+00:00"
+    },
+    {
+      "store_number": "040357",
+      "store_name": "Taco Bell",
+      "city": "Albuquerque",
+      "state": "NM",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.0,
+      "observed_at": "2026-12-31T22:11:21.507257+00:00"
+    },
+    {
+      "store_number": "031906",
+      "store_name": "Taco Bell",
+      "city": "Fernley",
+      "state": "NV",
+      "change_type": "item_removed",
+      "old_price": 0.0,
+      "new_price": null,
+      "observed_at": "2026-12-31T22:10:43.078163+00:00"
+    },
+    {
+      "store_number": "017092",
+      "store_name": "Taco Bell",
+      "city": "Hollywood",
+      "state": "FL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 0.0,
+      "observed_at": "2026-12-31T22:10:22.675829+00:00"
+    },
+    {
+      "store_number": "024656",
+      "store_name": "Taco Bell",
+      "city": "Bay City",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 0.0,
+      "new_price": null,
+      "observed_at": "2026-12-31T22:10:04.362651+00:00"
+    },
     {
       "store_number": "043518",
       "store_name": "Taco Bell",
@@ -18256,8 +18314,8 @@
     }
   ],
   "activity_summary": {
-    "added": 707,
-    "removed": 726,
+    "added": 709,
+    "removed": 730,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -36348,6 +36406,15 @@
       "WA"
     ],
     [
+      "017092",
+      26.047776949174274,
+      -80.15904445947854,
+      0.0,
+      "Taco Bell",
+      "Hollywood",
+      "FL"
+    ],
+    [
       "029468",
       40.38700628687298,
       -111.91746756439898,
@@ -41242,15 +41309,6 @@
       "Taco Bell",
       "Wilmington",
       "OH"
-    ],
-    [
-      "031906",
-      39.60734480415909,
-      -119.2220602392526,
-      0.0,
-      "Taco Bell",
-      "Fernley",
-      "NV"
     ],
     [
       "019615",
@@ -49434,15 +49492,6 @@
       "FL"
     ],
     [
-      "024656",
-      43.624051946489736,
-      -83.8913225918077,
-      0.0,
-      "Taco Bell",
-      "Bay City",
-      "MI"
-    ],
-    [
       "042423",
       35.39264,
       -82.50225,
@@ -49983,15 +50032,6 @@
       "OK"
     ],
     [
-      "043252",
-      36.8745449,
-      -76.1340203,
-      0.0,
-      "Taco Bell",
-      "Virginia Beach",
-      "VA"
-    ],
-    [
       "043232",
       39.48099,
       -84.471446,
@@ -50001,15 +50041,6 @@
       "OH"
     ],
     [
-      "043161",
-      41.8677022,
-      -87.6264382,
-      0.0,
-      "Taco Bell",
-      "Chicago",
-      "IL"
-    ],
-    [
       "043518",
       29.88879,
       -95.58111,
@@ -50017,6 +50048,15 @@
       "Taco Bell",
       "Jersey Village",
       "TX"
+    ],
+    [
+      "040357",
+      35.0553,
+      -106.741,
+      0.0,
+      "Taco Bell",
+      "Albuquerque",
+      "NM"
     ]
   ],
   "retired_at": null,

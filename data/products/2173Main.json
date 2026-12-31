@@ -22,12 +22,12 @@
     "max": 4.59,
     "median": 4.59,
     "std_dev": 0.0,
-    "store_count": 3
+    "store_count": 2
   },
   "histogram": [
     {
       "bucket": "$4.59",
-      "count": 3
+      "count": 2
     }
   ],
   "state_prices": [],
@@ -59,28 +59,13 @@
       "city": "Otisville",
       "state": "MI",
       "price": 4.59
-    },
-    {
-      "store_number": "001288",
-      "name": "Taco Bell",
-      "city": "Saginaw",
-      "state": "MI",
-      "price": 4.59
     }
   ],
   "min_price_store_numbers": [
     "041640",
-    "041637",
-    "001288"
+    "041637"
   ],
   "priciest_stores": [
-    {
-      "store_number": "001288",
-      "name": "Taco Bell",
-      "city": "Saginaw",
-      "state": "MI",
-      "price": 4.59
-    },
     {
       "store_number": "041637",
       "name": "Taco Bell",
@@ -97,6 +82,16 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "001288",
+      "store_name": "Taco Bell",
+      "city": "Saginaw",
+      "state": "MI",
+      "change_type": "item_removed",
+      "old_price": 4.59,
+      "new_price": null,
+      "observed_at": "2026-12-31T22:09:56.112338+00:00"
+    },
     {
       "store_number": "001288",
       "store_name": "Taco Bell",
@@ -2500,7 +2495,7 @@
   ],
   "activity_summary": {
     "added": 122,
-    "removed": 118,
+    "removed": 119,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -2525,15 +2520,6 @@
       4.59,
       "Taco Bell",
       "Otisville",
-      "MI"
-    ],
-    [
-      "001288",
-      43.43724058123171,
-      -84.01602655649185,
-      4.59,
-      "Taco Bell",
-      "Saginaw",
       "MI"
     ]
   ],

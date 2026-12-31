@@ -12,29 +12,29 @@
   "is_vegetarian": false,
   "is_meatless": false,
   "is_limited": false,
-  "peak_30d_pct": 1.2,
+  "peak_30d_pct": 1.3,
   "recent_price_change_pct": null,
   "first_seen_at": "2026-09-17T21:50:59.600476+00:00",
-  "availability_pct": 1.3,
+  "availability_pct": 1.4,
   "price_stats": {
     "avg": 1.99,
     "min": 1.99,
     "max": 1.99,
     "median": 1.99,
     "std_dev": 0.0,
-    "store_count": 105
+    "store_count": 107
   },
   "histogram": [
     {
       "bucket": "$1.99",
-      "count": 105
+      "count": 107
     }
   ],
   "state_prices": [
     {
       "state": "TX",
       "avg_price": 1.99,
-      "store_count": 98
+      "store_count": 99
     }
   ],
   "nutrition": {
@@ -195,6 +195,7 @@
     "042839",
     "022614",
     "032962",
+    "041184",
     "041076",
     "041183",
     "034701",
@@ -228,9 +229,17 @@
     "036431",
     "004642",
     "023076",
-    "038828"
+    "038828",
+    "037062"
   ],
   "priciest_stores": [
+    {
+      "store_number": "037062",
+      "name": "Taco Bell",
+      "city": "Rice Lake",
+      "state": "WI",
+      "price": 1.99
+    },
     {
       "store_number": "038828",
       "name": "Taco Bell",
@@ -293,16 +302,29 @@
       "city": "New Caney",
       "state": "TX",
       "price": 1.99
-    },
-    {
-      "store_number": "035751",
-      "name": "Taco Bell",
-      "city": "Houston",
-      "state": "TX",
-      "price": 1.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "041184",
+      "store_name": "Taco Bell",
+      "city": "Sugar Land",
+      "state": "TX",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.99,
+      "observed_at": "2026-12-31T22:11:15.478249+00:00"
+    },
+    {
+      "store_number": "037062",
+      "store_name": "Taco Bell",
+      "city": "Rice Lake",
+      "state": "WI",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.99,
+      "observed_at": "2026-12-31T22:08:59.234378+00:00"
+    },
     {
       "store_number": "038828",
       "store_name": "Taco Bell",
@@ -2075,7 +2097,7 @@
     }
   ],
   "activity_summary": {
-    "added": 141,
+    "added": 143,
     "removed": 36,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -2725,6 +2747,15 @@
       "TX"
     ],
     [
+      "041184",
+      29.60120401718626,
+      -95.68243950605392,
+      1.99,
+      "Taco Bell",
+      "Sugar Land",
+      "TX"
+    ],
+    [
       "041076",
       29.811252518306187,
       -95.39983928203583,
@@ -3029,6 +3060,15 @@
       "Taco Bell",
       "Madras",
       "OR"
+    ],
+    [
+      "037062",
+      45.47765908183094,
+      -91.73469021466224,
+      1.99,
+      "Taco Bell",
+      "Rice Lake",
+      "WI"
     ]
   ],
   "retired_at": null,
