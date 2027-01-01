@@ -22,12 +22,12 @@
     "max": 1.99,
     "median": 1.99,
     "std_dev": 0.0,
-    "store_count": 107
+    "store_count": 108
   },
   "histogram": [
     {
       "bucket": "$1.99",
-      "count": 107
+      "count": 108
     }
   ],
   "state_prices": [
@@ -230,9 +230,17 @@
     "004642",
     "023076",
     "038828",
-    "037062"
+    "037062",
+    "036202"
   ],
   "priciest_stores": [
+    {
+      "store_number": "036202",
+      "name": "Taco Bell",
+      "city": "De Kalb",
+      "state": "IL",
+      "price": 1.99
+    },
     {
       "store_number": "037062",
       "name": "Taco Bell",
@@ -295,16 +303,19 @@
       "city": "Houston",
       "state": "TX",
       "price": 1.99
-    },
-    {
-      "store_number": "041587",
-      "name": "Taco Bell",
-      "city": "New Caney",
-      "state": "TX",
-      "price": 1.99
     }
   ],
   "price_changes": [
+    {
+      "store_number": "036202",
+      "store_name": "Taco Bell",
+      "city": "De Kalb",
+      "state": "IL",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 1.99,
+      "observed_at": "2027-01-01T21:59:10.993334+00:00"
+    },
     {
       "store_number": "041184",
       "store_name": "Taco Bell",
@@ -2097,7 +2108,7 @@
     }
   ],
   "activity_summary": {
-    "added": 143,
+    "added": 144,
     "removed": 36,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
@@ -3069,6 +3080,15 @@
       "Taco Bell",
       "Rice Lake",
       "WI"
+    ],
+    [
+      "036202",
+      41.93122582781383,
+      -88.77646085429252,
+      1.99,
+      "Taco Bell",
+      "De Kalb",
+      "IL"
     ]
   ],
   "retired_at": null,

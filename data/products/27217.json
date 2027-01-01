@@ -25,12 +25,12 @@
     "max": 3.19,
     "median": 2.99,
     "std_dev": 0.05,
-    "store_count": 17
+    "store_count": 16
   },
   "histogram": [
     {
       "bucket": "$2.99",
-      "count": 16
+      "count": 15
     },
     {
       "bucket": "$3.19",
@@ -102,13 +102,6 @@
       "price": 2.99
     },
     {
-      "store_number": "042969",
-      "name": "Taco Bell",
-      "city": "Greenville",
-      "state": "SC",
-      "price": 2.99
-    },
-    {
       "store_number": "042920",
       "name": "Taco Bell",
       "city": "Palatka",
@@ -128,6 +121,13 @@
       "city": "Jensen Beach",
       "state": "FL",
       "price": 2.99
+    },
+    {
+      "store_number": "042913",
+      "name": "Taco Bell",
+      "city": "Jacksonville",
+      "state": "FL",
+      "price": 2.99
     }
   ],
   "min_price_store_numbers": [
@@ -137,7 +137,6 @@
     "042882",
     "042883",
     "042845",
-    "042969",
     "042920",
     "042909",
     "042893",
@@ -221,6 +220,16 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "042969",
+      "store_name": "Taco Bell",
+      "city": "Greenville",
+      "state": "SC",
+      "change_type": "item_removed",
+      "old_price": 2.99,
+      "new_price": null,
+      "observed_at": "2027-01-01T21:58:19.236832+00:00"
+    },
     {
       "store_number": "042945",
       "store_name": "Taco Bell",
@@ -2644,7 +2653,7 @@
   ],
   "activity_summary": {
     "added": 87,
-    "removed": 128,
+    "removed": 129,
     "price_changed": 27,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -2706,15 +2715,6 @@
       "Taco Bell",
       "La Belle",
       "FL"
-    ],
-    [
-      "042969",
-      34.86043053340967,
-      -82.26812408121077,
-      2.99,
-      "Taco Bell",
-      "Greenville",
-      "SC"
     ],
     [
       "042920",
@@ -2808,6 +2808,6 @@
     ]
   ],
   "retired_at": "2026-09-17T21:58:01.992326+00:00",
-  "last_seen_date": "2026-12-31",
+  "last_seen_date": "2027-01-01",
   "peak_availability_pct": 1.1
 }

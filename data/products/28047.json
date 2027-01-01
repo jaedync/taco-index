@@ -20,8 +20,8 @@
     "min": 4.99,
     "max": 5.99,
     "median": 5.49,
-    "std_dev": 0.3,
-    "store_count": 30
+    "std_dev": 0.31,
+    "store_count": 29
   },
   "histogram": [
     {
@@ -30,7 +30,7 @@
     },
     {
       "bucket": "$5.49",
-      "count": 16
+      "count": 15
     },
     {
       "bucket": "$5.99",
@@ -74,13 +74,6 @@
       "price": 4.99
     },
     {
-      "store_number": "029401",
-      "name": "Taco Bell / KFC",
-      "city": "South Hill",
-      "state": "VA",
-      "price": 4.99
-    },
-    {
       "store_number": "029482",
       "name": "Taco Bell",
       "city": "Pittsboro",
@@ -92,6 +85,13 @@
       "name": "Taco Bell",
       "city": "Garner",
       "state": "NC",
+      "price": 4.99
+    },
+    {
+      "store_number": "020974",
+      "name": "Taco Bell / KFC",
+      "city": "King George",
+      "state": "VA",
       "price": 4.99
     },
     {
@@ -133,9 +133,9 @@
   "min_price_store_numbers": [
     "029536",
     "029354",
-    "029401",
     "029482",
     "029404",
+    "020974",
     "041398",
     "041399",
     "029402",
@@ -217,6 +217,36 @@
     }
   ],
   "price_changes": [
+    {
+      "store_number": "020974",
+      "store_name": "Taco Bell / KFC",
+      "city": "King George",
+      "state": "VA",
+      "change_type": "item_added",
+      "old_price": null,
+      "new_price": 4.99,
+      "observed_at": "2027-01-01T21:58:04.695142+00:00"
+    },
+    {
+      "store_number": "021493",
+      "store_name": "Taco Bell / KFC",
+      "city": "Harrodsburg",
+      "state": "KY",
+      "change_type": "item_removed",
+      "old_price": 5.49,
+      "new_price": null,
+      "observed_at": "2027-01-01T21:57:59.518170+00:00"
+    },
+    {
+      "store_number": "029401",
+      "store_name": "Taco Bell / KFC",
+      "city": "South Hill",
+      "state": "VA",
+      "change_type": "item_removed",
+      "old_price": 4.99,
+      "new_price": null,
+      "observed_at": "2027-01-01T21:57:53.096746+00:00"
+    },
     {
       "store_number": "019680",
       "store_name": "Taco Bell / KFC",
@@ -1299,8 +1329,8 @@
     }
   ],
   "activity_summary": {
-    "added": 69,
-    "removed": 39,
+    "added": 70,
+    "removed": 41,
     "price_changed": 0,
     "since": "2026-03-31T00:00:00+00:00"
   },
@@ -1328,15 +1358,6 @@
       "NC"
     ],
     [
-      "029401",
-      36.72095995536841,
-      -78.11828226665455,
-      4.99,
-      "Taco Bell / KFC",
-      "South Hill",
-      "VA"
-    ],
-    [
       "029482",
       35.7458677872077,
       -79.16668369436593,
@@ -1353,6 +1374,15 @@
       "Taco Bell",
       "Garner",
       "NC"
+    ],
+    [
+      "020974",
+      38.33900959254854,
+      -77.0779993920587,
+      4.99,
+      "Taco Bell / KFC",
+      "King George",
+      "VA"
     ],
     [
       "041398",
@@ -1461,15 +1491,6 @@
       "Taco Bell",
       "Albuquerque",
       "NM"
-    ],
-    [
-      "021493",
-      37.75330172495423,
-      -84.84560079742943,
-      5.49,
-      "Taco Bell / KFC",
-      "Harrodsburg",
-      "KY"
     ],
     [
       "004173",
@@ -1581,6 +1602,6 @@
     ]
   ],
   "retired_at": "2026-12-11T22:56:34.792792+00:00",
-  "last_seen_date": "2026-12-31",
+  "last_seen_date": "2027-01-01",
   "peak_availability_pct": 0.4
 }
